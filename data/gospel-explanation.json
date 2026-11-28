@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-28",
-  "gospelReference": "لو 10 / 21 - 24",
-  "model": "Editorial review",
-  "generatedAt": "2026-11-28T07:50:00Z",
+  "date": "2026-11-29",
+  "gospelReference": "لو 1 / 39 - 45",
+  "model": "Qwen3 4B · locally run",
+  "generatedAt": "2026-11-28T23:15:47.266Z",
   "english": {
-    "whatHappened": "Jesus rejoices in the Holy Spirit and thanks the Father for revealing his truth to the little ones rather than to those who consider themselves wise. He explains his unique relationship with the Father and tells his disciples how blessed they are to witness what prophets and kings longed to see and hear.",
-    "jesusTeaches": "Knowing God is a gift, not an achievement earned through intelligence or status. Jesus reveals the Father to us and invites us to receive his teaching with humble, trusting hearts.",
-    "liveToday": "Make time to listen to the Gospel with an open heart. Be willing to learn from others, admit what you do not know, and thank God for the opportunity to know Jesus.",
-    "prayer": "Lord Jesus, give me a humble heart that welcomes your word. Help me know the Father through you and appreciate the gift of faith. Amen."
+    "whatHappened": "Mary hurried to a town in Judah and went to the house of Zechariah. She greeted Elizabeth, and when Elizabeth heard her greeting, the baby in her womb jumped. Elizabeth was filled with the Holy Spirit and praised Mary, saying she was blessed because she was the mother of her Lord.",
+    "jesusTeaches": "Jesus shows that when a person’s life is connected to God’s plan, it brings joy and blessing. Elizabeth’s reaction shows that God’s work in one person can affect others deeply, especially when it involves the Holy Spirit.",
+    "liveToday": "When you feel God’s presence in your life, share your joy with someone else. Listen gently to others and be open to how their lives might be connected to God’s work.",
+    "prayer": "Lord, help me see how my life connects with others. May I share your joy and be a place of blessing for those around me."
   },
   "arabic": {
-    "whatHappened": "يفرح يسوع بالروح القدس ويشكر الآب لأنه كشف حقائقه للبسطاء والأطفال، وأخفاها عن الحكماء والفهماء. ثم يوضح علاقته الفريدة بالآب، ويخبر تلاميذه أنهم نالوا نعمة رؤية وسماع ما تمنّى الأنبياء والملوك أن يروه ويسمعوه.",
-    "jesusTeaches": "يعلّمنا يسوع أن معرفة الله نعمة، وليست نتيجة الذكاء أو المكانة الاجتماعية. فالابن يكشف لنا الآب ويدعونا إلى قبول كلمته بقلب متواضع وواثق.",
-    "liveToday": "خصّص وقتًا لسماع الإنجيل بقلب منفتح. تقبّل أن تتعلّم من الآخرين، واعترف بما لا تعرفه، واشكر الله على نعمة معرفة يسوع.",
-    "prayer": "يا رب يسوع، امنحني قلبًا متواضعًا يقبل كلمتك. ساعدني على معرفة الآب من خلالك، وعلى تقدير نعمة الإيمان. آمين."
+    "whatHappened": "ماري سارت سريعاً إلى قرية في جودا وذهبت إلى بيت زكريا. فلقد وَجَّهَتْ لِإِلِيزابيث، وعندما سمعت إيليزابيث هذِه الْحَدِيث، قَرَّرَ الْبَيْتُ فِي وَجْدِهَا. فكَانَ إيليزابيث مُلْتَفَّةً بِالْكَرِيمِ وَقَالَتْ: أَنَا مُبَارَكَةٌ لِأَنِّي أُمُّ رَبِّي.",
+    "jesusTeaches": "يُعْلِنُ يَسُوُّسُ أنَّ إِذَا كَانَ حَيَاتُكَ مُتَّصِلاً بِخَطَّةِ اللهِ، يَأْتِيَ السَّعَادَةُ وَالْبَرَكَةُ. وَتَعَرَّضَتِ إيليزابيث لِكَرَامَةِ اللهِ فِي أَحَدِ الْإِنْسَانِ، وَهَذَا يَأْتِي بِالْأَثَرِ الْكَبِيرِ عَلَى الْأَشْخَصِيَّاتِ، خَصَّصًا إِذَا كَانَ فِي الْكَرِيمِ.",
+    "liveToday": "إِذَا شَعَرْتَ بِحَضْرِ اللهِ فِي حَيَاتِكَ، فَشَارِكْ سَعَادَتَكَ بِأَحَدِ الْأَشْخَصِ. وَلِتَسْمَعَ بِالْكَرَامَةِ لِأَحَدِكَ وَتَكُونَ مُفَرَّقَةً لِكَيْ يَعْرِفَ كَيْفَ حَيَاتُهُ مُتَّصِلاً بِخَطَّةِ اللهِ.",
+    "prayer": "رَبِّ، اِعْلَمْ لِي كَيْ أَعْرِفَ كَيْفَ حَيَاتِي مُتَّصِلَةٌ بِالْأَشْخَصِ. اِعْلَمْ لِأَشْرِكَ سَعَادَتَكَ وَأَكُونَ مَكَانَ بَرَكَةٍ لِلْمَحَلِّ الْمَجْدِيِّ مَعِي."
   }
 }
