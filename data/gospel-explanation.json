@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-29",
-  "gospelReference": "لو 1 / 39 - 45",
+  "date": "2026-11-30",
+  "gospelReference": "لو 1 / 46 - 56",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-11-28T23:15:47.266Z",
+  "generatedAt": "2026-11-30T05:10:22.575Z",
   "english": {
-    "whatHappened": "Mary hurried to a town in Judah and went to the house of Zechariah. She greeted Elizabeth, and when Elizabeth heard her greeting, the baby in her womb jumped. Elizabeth was filled with the Holy Spirit and praised Mary, saying she was blessed because she was the mother of her Lord.",
-    "jesusTeaches": "Jesus shows that when a person’s life is connected to God’s plan, it brings joy and blessing. Elizabeth’s reaction shows that God’s work in one person can affect others deeply, especially when it involves the Holy Spirit.",
-    "liveToday": "When you feel God’s presence in your life, share your joy with someone else. Listen gently to others and be open to how their lives might be connected to God’s work.",
-    "prayer": "Lord, help me see how my life connects with others. May I share your joy and be a place of blessing for those around me."
+    "whatHappened": "Mary says that her soul magnifies the Lord and her spirit rejoices in God her Savior because he has looked at her humble state. She explains that from now on, all generations will call her blessed since God has done great things for her. She mentions how God has scattered the proud, lifted up the humble, filled the hungry, and sent the rich away empty. After speaking these words, Mary stayed with her about three months and then returned home.",
+    "jesusTeaches": "Jesus shows through Mary’s words that God’s mercy and power are active in the world, especially for those who are humble and in need. He teaches that God’s favor reaches those who trust in Him, even when they are poor or overlooked.",
+    "liveToday": "Today, you can try to see God’s kindness in small ways, like helping someone who is struggling or sharing your blessings with others. You can also reflect on how God might be working in your life right now.",
+    "prayer": "Lord, help me to see Your mercy in the people around me. May I be a humble servant who brings comfort to others, just as Mary did. Amen."
   },
   "arabic": {
-    "whatHappened": "ماري سارت سريعاً إلى قرية في جودا وذهبت إلى بيت زكريا. فلقد وَجَّهَتْ لِإِلِيزابيث، وعندما سمعت إيليزابيث هذِه الْحَدِيث، قَرَّرَ الْبَيْتُ فِي وَجْدِهَا. فكَانَ إيليزابيث مُلْتَفَّةً بِالْكَرِيمِ وَقَالَتْ: أَنَا مُبَارَكَةٌ لِأَنِّي أُمُّ رَبِّي.",
-    "jesusTeaches": "يُعْلِنُ يَسُوُّسُ أنَّ إِذَا كَانَ حَيَاتُكَ مُتَّصِلاً بِخَطَّةِ اللهِ، يَأْتِيَ السَّعَادَةُ وَالْبَرَكَةُ. وَتَعَرَّضَتِ إيليزابيث لِكَرَامَةِ اللهِ فِي أَحَدِ الْإِنْسَانِ، وَهَذَا يَأْتِي بِالْأَثَرِ الْكَبِيرِ عَلَى الْأَشْخَصِيَّاتِ، خَصَّصًا إِذَا كَانَ فِي الْكَرِيمِ.",
-    "liveToday": "إِذَا شَعَرْتَ بِحَضْرِ اللهِ فِي حَيَاتِكَ، فَشَارِكْ سَعَادَتَكَ بِأَحَدِ الْأَشْخَصِ. وَلِتَسْمَعَ بِالْكَرَامَةِ لِأَحَدِكَ وَتَكُونَ مُفَرَّقَةً لِكَيْ يَعْرِفَ كَيْفَ حَيَاتُهُ مُتَّصِلاً بِخَطَّةِ اللهِ.",
-    "prayer": "رَبِّ، اِعْلَمْ لِي كَيْ أَعْرِفَ كَيْفَ حَيَاتِي مُتَّصِلَةٌ بِالْأَشْخَصِ. اِعْلَمْ لِأَشْرِكَ سَعَادَتَكَ وَأَكُونَ مَكَانَ بَرَكَةٍ لِلْمَحَلِّ الْمَجْدِيِّ مَعِي."
+    "whatHappened": "مريم تقول: 'لقد ارتفعت روحُي في رحمة الله، وعَظَمَتْ نفسي في مَلَكِي. فَلَمَّا رَأَى اللهُ لِيَعْلَمَ مَجْدَهُ في حَدِّي، أَعْلَمُ أنَّكَ سَتَعْلَمُ لِكُلِّ أَزْوَاجِكَ أَنَّكَ مَلَكٌ مَجْدٌ. وَلَمَّا رَأَى اللهُ يَدْعُو الْمَجْدَ، يَرْفَعُ الْمَجْدَ، يَجْمَعُ الْفَقَرَ، وَيَأْخُذُ الْمَلَكَ فَمَنْ يَعْلَمُ فَيَعْلَمُ'، فَبَعْدَ ذَلِكَ، تَعَلَّقَتْ مريم معها ثَلَاثَةُ أَيَّامٍ، ثُمَّ عَادَتْ لِلْمَدِينَةِ.",
+    "jesusTeaches": "يُعْلَنُ لِلْمَجْدِ وَالْعَطَاءِ فِي الْأَرْضِ، وَخَاصَّةً لِلْمَجْدِ الْمَجْدِيِّ. يُعْلَنُ أَنَّ الْمَجْدَ يَتَّخِذُ الْمَجْدَ الْمَجْدِيَّ، وَيَعْلَمُ الْمَجْدَ لِمَنْ يُعْلَمُ فِي الْمَجْدِ.",
+    "liveToday": "اليوم، يمكنك أن تَرَى رحمة الله في أشياء صغيرة، مثل مساعدة شخص يعاني أو شارك في مَجْدِكَ مع الآخرين. يمكنك أيضًا أن تَعْلَمَ كيف يُعْلَنُ الله في حياتك الآن.",
+    "prayer": "اللَّهُمَّ اعْلَمْ لِي أَنْ أَرَى رَحْمَتَكَ فِي الْأَحْدَادِ. اعْلَمْ لِي أَنْ أَكُونَ خَادِمًا مَجْدِيًّا يُعْلَنُ الْمَجْدَ لِلْأَحْدَادِ، كَمَرِيَمَ. آمِين."
   }
 }
