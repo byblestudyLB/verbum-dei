@@ -16,3 +16,6 @@ assert.throws(()=>getEnglishPassage("Matthew 13:59"));
 assert.throws(()=>getEnglishPassage("Matthew 13:58-54"));
 assert.throws(()=>getEnglishPassage("Unknown 1:1"));
 console.log("Validated local WEB: "+files.length+" books, "+chapters+" chapters, "+verses+" verses; today's exact passages and invalid references.");
+
+import { convertReference } from "../netlify/functions/olm-reference.js";
+for (const [input, expected] of [["اف 1 / 15 - 23","Ephesians 1:15-23"],["أف ١ / ١٥ - ٢٣","Ephesians 1:15-23"],["لو 1 / 46 - 56","Luke 1:46-56"],["روم 1 / 1 - 4","Romans 1:1-4"]]) { assert.equal(convertReference(input), expected); assert.ok(getEnglishPassage(expected).text); }
