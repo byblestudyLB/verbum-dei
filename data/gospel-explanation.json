@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-01",
-  "gospelReference": "لو 10 / 38 - 42",
+  "date": "2026-12-02",
+  "gospelReference": "لو 19 / 1 - 10",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-01T03:34:54.599Z",
+  "generatedAt": "2026-12-02T15:44:27.472Z",
   "english": {
-    "whatHappened": "Jesus enters a village where Martha welcomes him into her home. Martha has a sister named Mary who sits with Jesus and listens to his teachings. Martha is busy with many tasks and becomes upset, asking Jesus to tell her sister to help her. Jesus responds that Martha is too worried about many things, but Mary has chosen the good part that will last forever.",
-    "jesusTeaches": "Jesus shows that focusing on what matters most—listening to him and learning—brings lasting peace, while being too busy with tasks without purpose can cause stress. He encourages choosing the right priorities so that what truly counts stays with us.",
-    "liveToday": "Take a moment to pause and listen to what matters most in your life, like learning from others or spending time with Jesus. Let go of tasks that don’t bring peace and focus on what truly helps you grow.",
-    "prayer": "Jesus, help me see what truly matters. Teach me to listen and choose the good part that lasts, not the things that make me anxious. Amen."
+    "whatHappened": "Jesus walked through Jericho. Zacchaeus, a rich tax collector who was short, climbed a sycamore tree to see Jesus because he couldn't get through the crowd. Jesus called him down and said he would stay at Zacchaeus's house. People complained that Jesus was staying with a sinner. Zacchaeus promised to give half his wealth to the poor and repay four times any wrongs he had done. Jesus said salvation had come to Zacchaeus's house because he was a son of Abraham.",
+    "jesusTeaches": "Jesus shows that even sinners can be saved through his love. He invites people to change their lives by being generous and honest with others. Zacchaeus's promise to help the poor and correct his mistakes shows how Jesus seeks those who are lost.",
+    "liveToday": "Today, try to be generous with your time or resources by helping someone in need. Also, if you've done something wrong, consider how you can make it right without blaming others.",
+    "prayer": "Jesus, you see us when we try to hide. Help us to be honest and kind, just as you did with Zacchaeus. May we share your love with others."
   },
   "arabic": {
-    "whatHappened": "يُدخل يسوع قرية، وترحَّمَت مَرْtha على وَضْعِه في بَيْتِها. وَلَمَّا كانت مَرْtha تَحْتَجِبُ لِمَرْيَمِ ابْنَةِ أَخِيَّةِ، فَتَجَلَّى مَرْيَمُ مَعَ يَسُوعِ وَتَسْمَعُ كَلَامَهُ. وَكَانَ مَرْtha مُتَعَلَّقَةً بِكَثِيرٍ مِنَ الْأَمْرَاتِ، فَتَحَمَّلَتْ وَتَسْأَلُ يَسُوعَ أَنْ يَقُولَ لِأَخِيَّةِهِ أَنْ تَسْتَعْمِلَ فِي مَرْحَلَةِهَا. فَقَالَ يَسُوعُ: لَكِنَّ مَرْtha، أَنْتِ مُتَعَلَّقَةٌ بِكَثِيرٍ مِنَ الْأَمْرَاتِ، وَمَرْيَمُ اخْتَرَتْ الْمَجْدَ الَّذِي يَدُومُ لِلْأَزْمَةِ.",
-    "jesusTeaches": "يُعْلِمُ يَسُوعُ أَنَّ الْمَشْرُوعَ الَّذِي يَعْمَلُهُ الْمَشْرُوعُ الْمَعْرُوفُ، هُوَ الْمَشْرُوعُ الَّذِي يَعْمَلُهُ الْمَشْرُوعُ الْمَعْرُوفُ، يُعَلِّمُكَ وَيُعَلِّمُكَ، وَيَدُومُ عَلَى الْمَشْرُوعِ. وَإِنْ كَانَتِ الْمَشْرُوعَ الْمَعْرُوفُ يَعْمَلُهُ بِكَثِيرٍ مِنَ الْأَمْرَاتِ، فَيَعْرِضُ عَلَى الْمَشْرُوعِ. يُحَدِّدُ يَسُوعُ أَنَّكَ تَخْتَرَ الْمَشْرُوعَ الْمَعْرُوفَ لِكَيْ يَدُومَ عَلَى الْمَشْرُوعِ.",
-    "liveToday": "لِتَتَّبِعَ لِدَقِيقَةٍ وَتَسْمَعَ مَا يَعْمَلُهُ فِي حَيَاتِكَ، كَمَعْرُوفٍ لِلْمَشْرُوعِ أَوَّلَ مَعْرُوفٍ لِيَسُوعِ. وَلْتَخْرِجَ مِنَ الْأَمْرَاتِ الَّتِي لَا تَعْمَلُ عَلَى الْمَشْرُوعِ وَتَعْمَلَ عَلَى مَا يَعْمَلُ عَلَى الْمَشْرُوعِ.",
-    "prayer": "يَسُوعُ، اِعْلَمْ لِي مَا يَعْمَلُ فِي حَيَاتِي. اِعْلَمْ لِي أَنْ أَسْمَعَ وَأَخْتَرَ الْمَجْدَ الَّذِي يَدُومُ، وَلَا أَعْمَلَ عَلَى الْأَمْرَاتِ الَّتِي تَعْرِضُ عَلَى الْمَشْرُوعِ. آمِينَ."
+    "whatHappened": "يَمشي يَسُوعُ في جَرِيْحُو. زَكَّاُوسُ، رَجُلٌ غَنِيٌّ يُعَدِّدُ الْمَدَّةَ وَيَكْبُدُ الْجَسَدَ، ارْتَقَى لِيَرَى يَسُوعَ فِي شَجَرَةِ السِّكَمَةِ لِيَلْمَحَ فِي الْجَمْعِ. قَالَ يَسُوعُ لَهُ: سَأَكُونُ فِي بَيْتِ زَكَّاُوسَ. قَالَ أَحَدُ الْأَشْخَصَاء: يَسُوعُ يَكُونُ فِي بَيْتِ مَرْجُوٍّ. زَكَّاُوسُ عَلَّقَ أَنَّهُ سَيُعَدِّدُ نِصْفَ مَالِهِ لِلْفَقِيرِ وَيُعَوِّضُ أَرْبَعَ أَمْرَاتِهِ الَّتِي كَانَ يَعْمَلُ فِيهَا. قَالَ يَسُوعُ: سَلَّمَتْ لِزَكَّاُوسَ بَيْتُهُ لِأَنَّهُ يَكُونُ ابْنًا لِعَبْرَةٍ.",
+    "jesusTeaches": "يَشْرَحُ يَسُوعُ أَنَّ الْمَرْجُوَاتِ يُنَقَّى بِحُبِّهِ. يُعَلِّمُ أَنَّكَ تَحْدِثُ حَيَاتَكَ بِالْعَدَدِ وَالْصِّدْقِ. وَعَلَّقَ زَكَّاُوسُ بِالْعَدَدِ لِلْفَقِيرِ وَالْعَدْلِ فِي أَمْرِهِ يُشَرِّعُ كَيْفَ يَسُوعُ يَحْتَاجُ لِمَنْ يَكُونُ فِي الْخَسَرَةِ.",
+    "liveToday": "أَحْدَثْ لِكُمْ عَدَدًا لِلْفَقِيرِ أَوْ مَالٍ بِمَسَاءِ الْحَيَاةِ. وَإِذَا كَانَتْ لَكَ أَمْرٌ خَطِيَّةٌ، فَعَلَّقْ كَيْفَ تَعْدِلُهُ بِالْصِّدْقِ لَمَنْ يَعْمَلُ فِيهِ.",
+    "prayer": "يَسُوعُ، تَرَى نَحْنُ لِمَنْ يَكْتُبُ فِي الْخَلْقِ. اِسْتَعْمِلْ لِنَكُونَ صِدْقَاءً وَمَعْرُوفَاءً، كَمَا كَانَ يَسُوعُ لِزَكَّاُوسَ. اِسْتَعْمِلْ لِنَشْرِكَ حُبَّكَ لِلْأَحْدَادِ."
   }
 }
