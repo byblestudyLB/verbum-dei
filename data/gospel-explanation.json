@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-04",
-  "gospelReference": "مر 7 / 24 - 30",
+  "date": "2026-12-05",
+  "gospelReference": "لو 5 / 27 - 32",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-04T19:05:28.226Z",
+  "generatedAt": "2026-12-05T01:35:25.836Z",
   "english": {
-    "whatHappened": "Jesus left the area and went to Tyre and Sidon. He entered a house where he didn’t want anyone to know him, but people still noticed him. A woman from a Syrophoenician background came to him because her daughter was possessed by a demon. She begged Jesus to help her, but he first said that children should be fed before taking care of her daughter. She replied that even dogs eat crumbs from the table, so Jesus told her to go, and the demon left her daughter.",
-    "jesusTeaches": "Jesus shows that helping others requires understanding their needs. He teaches that even the smallest help can be meaningful, like a dog eating crumbs. This shows that compassion should be given to everyone, no matter their background.",
-    "liveToday": "When someone is struggling, try to listen to their needs first. Offer small help, like sharing a little bit of what you have, without expecting much in return.",
-    "prayer": "Lord Jesus, help us see that even small acts of kindness can bring healing. Teach us to share what we have with others, especially those who are far from us."
+    "whatHappened": "Jesus saw a tax collector named Levi sitting at his office. He called Levi to follow him, and Levi left everything to join Jesus. Later, Levi hosted a big feast for Jesus at his home, where many tax collectors and others were eating and drinking with them. Some religious leaders complained that Jesus was eating with sinners, but Jesus explained that he came to call those who need repentance, not the already righteous.",
+    "jesusTeaches": "Jesus shows that he comes to help people who are lost or need change, not those who already think they are good. He says that just like sick people need a doctor, those who are far from God need his healing and guidance.",
+    "liveToday": "When you feel like you need help or are struggling, reach out to someone who can support you. Share your story gently with a friend or family member who might understand.",
+    "prayer": "Lord, help me see when I need your grace. Show me how to be kind to those who are lost, and guide me to share your love with them."
   },
   "arabic": {
-    "whatHappened": "جَاءَ يَسُوعُ مِنَ المَكانِ وَاتَّخَذَ مَكانًا فِي تِيْرَ وَسِيدُونَ. فَأَدخلَ مَزَارِعَةً لِيَكُونَ مَعَهُ أَحَدٌ لَيْسَ يَعْرِفُهُ، لَكِنَّ النَّاسَ كَانُوا يَرَوُونَهُ. فَأَتَى لَهُ امرَأَةٌ مِنَ السُّيْرُوفِينِيْكِيَّةِ لِأَنَّ ابْنَتَهَا مَلْحَقَةٌ بِشَرِّيَّةٍ. فَقَالَتْ لَهُ: اِعْلَمْ لِيَسْتَعْمِلَ لِيَسْتَعْمِلَ، لَكِنَّ يَسُوعَ قَالَ أَوَّلًا: اِعْلَمْ أَنَّ الْأَنْفُسَ الْأَنْفُسَ لَيْسَ يَكْتُبُونَ. فَقَالَتْ: أَيْضًا، يَعْلَمُ أَنَّ الْكَلْبَ يَتَمَلَّقُ مِنَ الْمَلْحَمَةِ، فَقَالَ لَهَا: اِعْلَمْ، وَالْشَّرِّيَّةُ خَرَجَتْ مِنْ ابْنَتِهَا.",
-    "jesusTeaches": "يَشْرِفُ يَسُوعُ أَنَّ مَسَاعِدَةَ الآخَرِينَ تَحْتَاجُ لِيَعْرِفَ اسْتِعْمَالَهُمْ. يُعْلِمُ أَنَّ مَسَاعَدَةً صَغِيرَةً كَانَتْ مَعْنَى، كَمَا يَتَمَلَّقُ الْكَلْبُ مِنَ الْمَلْحَمَةِ. هَذَا يُعْلِمُ أَنَّ الْعَطَاءَ يَجِبُ لِكُلِّ فَرْدٍ، لَا مَدَّةً لِلْمَجْدِ.",
-    "liveToday": "إِذَا كَانَ أَحَدٌ يَعْرِفُ أَنَّهُ يَعْرِفُ، فَلْتَسْمَعَ لِحَاجَتِهِ أَوَّلًا. فَلْتَعْطِي لَهُ مَسَاعَدَةً صَغِيرَةً، كَمَا تَشْرِي لَهُ قَلِيلًا مِنَ الْمَالِ، لَا تَتَعَرَّضَ لِكَثْرَةٍ.",
-    "prayer": "رَبَّ يَسُوعُ، اِعْلَمْ لَنَا أَنَّ مَسَاعَدَةً صَغِيرَةً تَحْمِلُ عِلَّةً. اِعْلَمْ لَنَا أَنَّ نَحْنُ نَشْرِي مَا نَحْنُ يَعْرِفُهُ لِلْأَحَدِ، خَصَّصًا لِلَّذِينَ يَعْرِفُونَ أَنَّهُمْ لَيْسَ يَعْرِفُونَ."
+    "whatHappened": "رَأَى يَسُوُّسَ رَجُلًا يُقَدِّمُ الْضِّرَّةَ يُسَمِّيُهُ لِيَفْرَغَ لِيَتَّخِذَهُ. فَأَلْقَى لِيَتَّخِذَهُ، وَأَرْسَلَهُ لِيَتَّخِذَهُ. لَاحِقًا، أَعْرَضَ لِيَتَّخِذَهُ فِي بَيْتِهِ فِي عَدَدِ الْمَرْءِ وَالْمَرْءِ الَّذِي يَعْرِضُونَ عَلَى الْمَرْءِ الْمَرْءِ، وَكَثِيرٌ مِنَ الْمَرْءِ الْمَرْءِ يَعْرِضُونَ عَلَى الْمَرْءِ الْمَرْءِ. وَكَانَ الْمَرْءُ الْمَرْءُ يَقُولُ لِيَسُوُّسَ أَنَّهُ يَأْكُلُ مَعَ الْمَرْءِ الْمَرْءِ الْمَرْءِ، فَأَخْبَرَ يَسُوُّسَ أَنَّهُ يَأْتِي لِيَدْعُوَ الْمَرْءَ الْمَرْءَ الَّذِي لَا يَعْرِضُ عَلَى الْمَرْءِ الْمَرْءِ، لَا الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ.",
+    "jesusTeaches": "يَسُوُّسَ يُعْلِمُ أَنَّهُ يَأْتِي لِيَسَاعِدَ الْمَرْءَ الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ، لَا الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ. يَقُولُ: كَأَنَّ الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ يَحْتَاجُ لِلْمَدَّةِ، فَهَذَا الْمَرْءُ يَحْتَاجُ لِلْمَدَّةِ وَالْهُدَى.",
+    "liveToday": "إِذَا اِحْتَاجَتْ لِمَسَاعَدَةٍ أَوْ تَعَرَّضَتْ لِلْمَسَاعَدَةِ، اِرْجِعْ لِمَنْ يَسَاعِدُكَ. اِشْرِكْ فِي قَصَّتِكَ بِرَجُلٍ أَوْ أَمْرَاءٍ يَعْرِفُونَ.",
+    "prayer": "رَبَّنَا، اِعْلَمْ لِيَعْرِفَ أَنَّنِي أَحْتَاجُ لِرَحْمَتِكَ. اِعْلَمْ لِيَعْرِفَ كَيْفَ أَكُونُ مَعْرُوفًا لِلْمَرْءِ الْمَرْءِ، وَارْجِعْ لِيَشْرَكَ فِي مَحَبَّتِكَ."
   }
 }
