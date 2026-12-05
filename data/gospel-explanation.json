@@ -1,18 +1,18 @@
 {
   "date": "2026-12-05",
   "gospelReference": "لو 5 / 27 - 32",
-  "model": "Qwen3 4B · locally run",
+  "model": "Qwen3 4B · locally run; editorial correction",
   "generatedAt": "2026-12-05T01:35:25.836Z",
   "english": {
     "whatHappened": "Jesus saw a tax collector named Levi sitting at his office. He called Levi to follow him, and Levi left everything to join Jesus. Later, Levi hosted a big feast for Jesus at his home, where many tax collectors and others were eating and drinking with them. Some religious leaders complained that Jesus was eating with sinners, but Jesus explained that he came to call those who need repentance, not the already righteous.",
     "jesusTeaches": "Jesus shows that he comes to help people who are lost or need change, not those who already think they are good. He says that just like sick people need a doctor, those who are far from God need his healing and guidance.",
-    "liveToday": "When you feel like you need help or are struggling, reach out to someone who can support you. Share your story gently with a friend or family member who might understand.",
+    "liveToday": "Recognize your need for God's mercy. Take a step toward repentance and reconciliation, and welcome others with kindness rather than judging them.",
     "prayer": "Lord, help me see when I need your grace. Show me how to be kind to those who are lost, and guide me to share your love with them."
   },
   "arabic": {
-    "whatHappened": "رَأَى يَسُوُّسَ رَجُلًا يُقَدِّمُ الْضِّرَّةَ يُسَمِّيُهُ لِيَفْرَغَ لِيَتَّخِذَهُ. فَأَلْقَى لِيَتَّخِذَهُ، وَأَرْسَلَهُ لِيَتَّخِذَهُ. لَاحِقًا، أَعْرَضَ لِيَتَّخِذَهُ فِي بَيْتِهِ فِي عَدَدِ الْمَرْءِ وَالْمَرْءِ الَّذِي يَعْرِضُونَ عَلَى الْمَرْءِ الْمَرْءِ، وَكَثِيرٌ مِنَ الْمَرْءِ الْمَرْءِ يَعْرِضُونَ عَلَى الْمَرْءِ الْمَرْءِ. وَكَانَ الْمَرْءُ الْمَرْءُ يَقُولُ لِيَسُوُّسَ أَنَّهُ يَأْكُلُ مَعَ الْمَرْءِ الْمَرْءِ الْمَرْءِ، فَأَخْبَرَ يَسُوُّسَ أَنَّهُ يَأْتِي لِيَدْعُوَ الْمَرْءَ الْمَرْءَ الَّذِي لَا يَعْرِضُ عَلَى الْمَرْءِ الْمَرْءِ، لَا الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ.",
-    "jesusTeaches": "يَسُوُّسَ يُعْلِمُ أَنَّهُ يَأْتِي لِيَسَاعِدَ الْمَرْءَ الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ، لَا الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ. يَقُولُ: كَأَنَّ الْمَرْءَ الَّذِي يَعْرِضُ عَلَى الْمَرْءِ يَحْتَاجُ لِلْمَدَّةِ، فَهَذَا الْمَرْءُ يَحْتَاجُ لِلْمَدَّةِ وَالْهُدَى.",
-    "liveToday": "إِذَا اِحْتَاجَتْ لِمَسَاعَدَةٍ أَوْ تَعَرَّضَتْ لِلْمَسَاعَدَةِ، اِرْجِعْ لِمَنْ يَسَاعِدُكَ. اِشْرِكْ فِي قَصَّتِكَ بِرَجُلٍ أَوْ أَمْرَاءٍ يَعْرِفُونَ.",
-    "prayer": "رَبَّنَا، اِعْلَمْ لِيَعْرِفَ أَنَّنِي أَحْتَاجُ لِرَحْمَتِكَ. اِعْلَمْ لِيَعْرِفَ كَيْفَ أَكُونُ مَعْرُوفًا لِلْمَرْءِ الْمَرْءِ، وَارْجِعْ لِيَشْرَكَ فِي مَحَبَّتِكَ."
+    "whatHappened": "رأى يسوع لاوي جالسًا في مكان جباية الضرائب، فدعاه إلى اتّباعه. ترك لاوي كل شيء وتبع يسوع، ثم أقام له وليمة كبيرة في بيته. فتذمّر الفريسيون والكتبة لأن يسوع وتلاميذه يأكلون مع العشّارين والخطأة. فأوضح يسوع أنه جاء ليدعو الخطأة إلى التوبة، كما يحتاج المرضى إلى الطبيب.",
+    "jesusTeaches": "يكشف يسوع رحمة الله تجاه الخطأة. فهو لا يبرّر الخطيئة، بل يدعو الإنسان إلى التوبة ويمنحه الرجاء في حياة جديدة. ونحن جميعًا بحاجة إلى نعمته ورحمته.",
+    "liveToday": "اعترف بحاجتك إلى رحمة الله، وابتعد عن إدانة الآخرين. خذ خطوة نحو التوبة والمصالحة، واستقبل من يحتاج إلى المحبة والمساعدة.",
+    "prayer": "يا رب يسوع، ساعدني على التوبة وقبول رحمتك، وعلّمني أن أنظر إلى الآخرين بمحبة وأن أتبعك بأمانة. آمين."
   }
 }
