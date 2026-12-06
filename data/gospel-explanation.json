@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-06",
-  "gospelReference": "لو 1 / 57 - 66",
+  "date": "2026-12-07",
+  "gospelReference": "لو 1 / 67 - 80",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-06T00:47:14.945Z",
+  "generatedAt": "2026-12-06T22:50:29.002Z",
   "english": {
-    "whatHappened": "Elizabeth, who was pregnant with John the Baptist, gave birth to a son. Her neighbors and family heard that God had shown great mercy to her and were happy with her. On the eighth day, they came to name the baby, but his mother said he should be called John instead of Zacharias’s name. They tried to convince her, but she insisted, so they wrote 'John' on a tablet. When they did, his mouth opened and he began speaking, blessing God. Everyone around them was afraid, and people in Judea talked about this child’s special nature.",
-    "jesusTeaches": "Jesus shows that God’s mercy and power are active in everyday life. When a child is born with a special purpose, it brings joy and wonder to others. The passage reminds us that God’s plans can surprise us and that we should trust in His guidance.",
-    "liveToday": "When you feel unsure about a decision, ask God for wisdom. Share your hopes and fears with someone you trust, and be open to how God might guide you.",
-    "prayer": "Lord, help me see the small moments where Your mercy works. When I feel lost, remind me that You are with me and that Your plan is good. Amen."
+    "whatHappened": "Zacharias, the father of John the Baptist, was filled with the Holy Spirit and began to prophesy. He spoke about God’s promise to save his people through a child who would prepare the way for Jesus. This child would bring salvation, mercy, and the promise of God’s covenant to Israel. Zacharias grew strong in spirit and lived in the desert until he appeared publicly to Israel.",
+    "jesusTeaches": "God’s promise of salvation comes through a child who prepares the way for Jesus. This child brings hope and mercy to those in darkness, guiding people toward peace through God’s love and covenant. The child’s mission is to help others find forgiveness and a path to God.",
+    "liveToday": "Share kindness with someone who feels lost or afraid. Offer gentle words of hope when you see others struggling. Remember that God’s mercy is always available to those who seek Him.",
+    "prayer": "Lord, help us see the light of your mercy in the darkness. Guide us to walk with hope and kindness, just as you prepared the way for your Son. Amen."
   },
   "arabic": {
-    "whatHappened": "إيليزابيث، التي كانت حاملًا بيت جون، وضعت طفلًا. أصدقاؤها وعائلتها سمعوا أن الله قد أظهر رحمة عظيمة لها وهم سعداء. في الثامن من اليوم، أتى الجميع لينمّي الطفل، لكنها قالت إنه يجب أن يُسمّى جون بدلًا من اسم زكريا. حاولوا إقناعها، لكنها أصرت، فكتبوا «جون» على ورقة. عندما كتبوا ذلك، افتحت فم الطفل وبدأ يُذكّر الله.",
-    "jesusTeaches": "يُظهر يسوع أن رحمة الله وقوته تُعَمَّل في الحياة اليومية. عندما يُولَد طفل بغرض خاص، يُضيء السعادة والدهشة في الآخرين. يذكّر النص أن خطط الله قد تُفاجئنا، ونَبْدَأ بثقة في إرشاده.",
-    "liveToday": "عندما تشعر بضيق في اتخاذ قرار، اطلب من الله الحكمة. شارك أحلامك ومخاوفك مع شخص تثق به، وكن مفتوحًا لطريقة الله التي تُرشدك.",
-    "prayer": "اللهم، اجعلني أرى اللحظات الصغيرة التي تُعَمَّل فيها رحمةك. عندما أشعر بالضياع، اذكرني أنك معّي وأن خططك جيدة. آمين."
+    "whatHappened": "زَكَرِيَّا، والدِّ يُوحَنَّا البَطَنِي، شَرِعَ بِالْحَقِّ الْمَسِيحِيِّ وَأَنْبَأَ عَنْ وَعْدِ اللهِ بِإِنْجَازِ أَحَدِ الْمَلَكَاتِ لِيُعَلَّمَ الْمَسِيحَ. هَذَا الْأَحَدُ يُعَلِّمُ الْمَسِيحَ وَيُعَلِّمُ الْمَسِيحَ الْمَسَاءَ وَالْعَفْوَ وَالْوَعْدَ الْمَسِيحِيِّ لِلْإِسْرَائِيلِ. زَكَرِيَّا اسْتَقَرَّ فِي الْغَيْبِ حَتَّى يَرْجِعُ فِي الْإِسْرَائِيلِ.",
+    "jesusTeaches": "وَعْدُ اللهِ بِالْإِنْجَازِ يَعْلَمُ بِأَحَدٍ يَعْلَمُ الْمَسِيحَ. هَذَا الْأَحَدُ يُعَلِّمُ الْمَسِيحَ الْمَسَاءَ وَالْعَفْوَ لِمَنْ يَعْرِضُ فِي الظُّلْمَةِ، وَيَدْعُو الْإِنْسَانَ إِلَى الْسَّلَامِ بِحُبِّ اللهِ وَالْوَعْدِ. مَسْعَلَةُ هَذَا الْأَحَدِ هِيَ مَسَاعَدَةُ الْإِنْسَانِ فِي إِعْطَاءِ الْعَفْوِ وَالْمَسَاءَ إِلَى اللهِ.",
+    "liveToday": "شَرِّكَ الْعَفْوَ لِمَنْ يَعْرِضُ فِي الْظُّلْمَةِ أَوْ يَخَافُ. اِعْطِ الْكَلِمَاتِ الْمَسَاءَ لِمَنْ يَعْرِضُ فِي الْمَسَاءِ. اِذْكُرْ أَنَّ الْعَفْوَ يَكُونُ مَعَ الْإِنْسَانِ لِمَنْ يَسْتَعْمِلُ اللهَ.",
+    "prayer": "رَبَّنَا، اِعْلَمْ لَنَا نُورَ الْعَفْوِ فِي الظُّلْمَةِ. اِعْلَمْ لَنَا الْمَسَاءَ وَالْكَرَمَ، كَمَا أَعْلَمَ الْمَسِيحَ لِرَبِّكَ. آمِينَ."
   }
 }
