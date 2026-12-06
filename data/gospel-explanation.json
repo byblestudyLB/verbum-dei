@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-05",
-  "gospelReference": "لو 5 / 27 - 32",
-  "model": "Qwen3 4B · locally run; editorial correction",
-  "generatedAt": "2026-12-05T01:35:25.836Z",
+  "date": "2026-12-06",
+  "gospelReference": "لو 1 / 57 - 66",
+  "model": "Qwen3 4B · locally run",
+  "generatedAt": "2026-12-06T00:47:14.945Z",
   "english": {
-    "whatHappened": "Jesus saw a tax collector named Levi sitting at his office. He called Levi to follow him, and Levi left everything to join Jesus. Later, Levi hosted a big feast for Jesus at his home, where many tax collectors and others were eating and drinking with them. Some religious leaders complained that Jesus was eating with sinners, but Jesus explained that he came to call those who need repentance, not the already righteous.",
-    "jesusTeaches": "Jesus shows that he comes to help people who are lost or need change, not those who already think they are good. He says that just like sick people need a doctor, those who are far from God need his healing and guidance.",
-    "liveToday": "Recognize your need for God's mercy. Take a step toward repentance and reconciliation, and welcome others with kindness rather than judging them.",
-    "prayer": "Lord, help me see when I need your grace. Show me how to be kind to those who are lost, and guide me to share your love with them."
+    "whatHappened": "Elizabeth, who was pregnant with John the Baptist, gave birth to a son. Her neighbors and family heard that God had shown great mercy to her and were happy with her. On the eighth day, they came to name the baby, but his mother said he should be called John instead of Zacharias’s name. They tried to convince her, but she insisted, so they wrote 'John' on a tablet. When they did, his mouth opened and he began speaking, blessing God. Everyone around them was afraid, and people in Judea talked about this child’s special nature.",
+    "jesusTeaches": "Jesus shows that God’s mercy and power are active in everyday life. When a child is born with a special purpose, it brings joy and wonder to others. The passage reminds us that God’s plans can surprise us and that we should trust in His guidance.",
+    "liveToday": "When you feel unsure about a decision, ask God for wisdom. Share your hopes and fears with someone you trust, and be open to how God might guide you.",
+    "prayer": "Lord, help me see the small moments where Your mercy works. When I feel lost, remind me that You are with me and that Your plan is good. Amen."
   },
   "arabic": {
-    "whatHappened": "رأى يسوع لاوي جالسًا في مكان جباية الضرائب، فدعاه إلى اتّباعه. ترك لاوي كل شيء وتبع يسوع، ثم أقام له وليمة كبيرة في بيته. فتذمّر الفريسيون والكتبة لأن يسوع وتلاميذه يأكلون مع العشّارين والخطأة. فأوضح يسوع أنه جاء ليدعو الخطأة إلى التوبة، كما يحتاج المرضى إلى الطبيب.",
-    "jesusTeaches": "يكشف يسوع رحمة الله تجاه الخطأة. فهو لا يبرّر الخطيئة، بل يدعو الإنسان إلى التوبة ويمنحه الرجاء في حياة جديدة. ونحن جميعًا بحاجة إلى نعمته ورحمته.",
-    "liveToday": "اعترف بحاجتك إلى رحمة الله، وابتعد عن إدانة الآخرين. خذ خطوة نحو التوبة والمصالحة، واستقبل من يحتاج إلى المحبة والمساعدة.",
-    "prayer": "يا رب يسوع، ساعدني على التوبة وقبول رحمتك، وعلّمني أن أنظر إلى الآخرين بمحبة وأن أتبعك بأمانة. آمين."
+    "whatHappened": "إيليزابيث، التي كانت حاملًا بيت جون، وضعت طفلًا. أصدقاؤها وعائلتها سمعوا أن الله قد أظهر رحمة عظيمة لها وهم سعداء. في الثامن من اليوم، أتى الجميع لينمّي الطفل، لكنها قالت إنه يجب أن يُسمّى جون بدلًا من اسم زكريا. حاولوا إقناعها، لكنها أصرت، فكتبوا «جون» على ورقة. عندما كتبوا ذلك، افتحت فم الطفل وبدأ يُذكّر الله.",
+    "jesusTeaches": "يُظهر يسوع أن رحمة الله وقوته تُعَمَّل في الحياة اليومية. عندما يُولَد طفل بغرض خاص، يُضيء السعادة والدهشة في الآخرين. يذكّر النص أن خطط الله قد تُفاجئنا، ونَبْدَأ بثقة في إرشاده.",
+    "liveToday": "عندما تشعر بضيق في اتخاذ قرار، اطلب من الله الحكمة. شارك أحلامك ومخاوفك مع شخص تثق به، وكن مفتوحًا لطريقة الله التي تُرشدك.",
+    "prayer": "اللهم، اجعلني أرى اللحظات الصغيرة التي تُعَمَّل فيها رحمةك. عندما أشعر بالضياع، اذكرني أنك معّي وأن خططك جيدة. آمين."
   }
 }
