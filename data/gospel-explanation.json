@@ -1,18 +1,18 @@
 {
   "date": "2026-12-07",
   "gospelReference": "لو 1 / 67 - 80",
-  "model": "Qwen3 4B · locally run",
+  "model": "Manually reviewed bilingual reflection",
   "generatedAt": "2026-12-06T22:50:29.002Z",
   "english": {
-    "whatHappened": "Zacharias, the father of John the Baptist, was filled with the Holy Spirit and began to prophesy. He spoke about God’s promise to save his people through a child who would prepare the way for Jesus. This child would bring salvation, mercy, and the promise of God’s covenant to Israel. Zacharias grew strong in spirit and lived in the desert until he appeared publicly to Israel.",
-    "jesusTeaches": "God’s promise of salvation comes through a child who prepares the way for Jesus. This child brings hope and mercy to those in darkness, guiding people toward peace through God’s love and covenant. The child’s mission is to help others find forgiveness and a path to God.",
-    "liveToday": "Share kindness with someone who feels lost or afraid. Offer gentle words of hope when you see others struggling. Remember that God’s mercy is always available to those who seek Him.",
-    "prayer": "Lord, help us see the light of your mercy in the darkness. Guide us to walk with hope and kindness, just as you prepared the way for your Son. Amen."
+    "whatHappened": "Filled with the Holy Spirit, Zechariah blesses God for visiting and redeeming his people and fulfilling his covenant. He then addresses his son John, who will prepare the way of the Lord and announce forgiveness. The passage ends with John growing strong in spirit and living in the wilderness until his public ministry.",
+    "jesusTeaches": "The prophecy points to Jesus as the promised Savior. John is his forerunner, not the source of salvation. God's tender mercy brings light to those in darkness and guides our feet into the way of peace.",
+    "liveToday": "Prepare a place for Christ in your life through prayer, repentance and reconciliation. Offer hope to someone who is struggling.",
+    "prayer": "Lord Jesus, thank you for your mercy. Help us turn toward you and walk in your peace. Amen."
   },
   "arabic": {
-    "whatHappened": "زَكَرِيَّا، والدِّ يُوحَنَّا البَطَنِي، شَرِعَ بِالْحَقِّ الْمَسِيحِيِّ وَأَنْبَأَ عَنْ وَعْدِ اللهِ بِإِنْجَازِ أَحَدِ الْمَلَكَاتِ لِيُعَلَّمَ الْمَسِيحَ. هَذَا الْأَحَدُ يُعَلِّمُ الْمَسِيحَ وَيُعَلِّمُ الْمَسِيحَ الْمَسَاءَ وَالْعَفْوَ وَالْوَعْدَ الْمَسِيحِيِّ لِلْإِسْرَائِيلِ. زَكَرِيَّا اسْتَقَرَّ فِي الْغَيْبِ حَتَّى يَرْجِعُ فِي الْإِسْرَائِيلِ.",
-    "jesusTeaches": "وَعْدُ اللهِ بِالْإِنْجَازِ يَعْلَمُ بِأَحَدٍ يَعْلَمُ الْمَسِيحَ. هَذَا الْأَحَدُ يُعَلِّمُ الْمَسِيحَ الْمَسَاءَ وَالْعَفْوَ لِمَنْ يَعْرِضُ فِي الظُّلْمَةِ، وَيَدْعُو الْإِنْسَانَ إِلَى الْسَّلَامِ بِحُبِّ اللهِ وَالْوَعْدِ. مَسْعَلَةُ هَذَا الْأَحَدِ هِيَ مَسَاعَدَةُ الْإِنْسَانِ فِي إِعْطَاءِ الْعَفْوِ وَالْمَسَاءَ إِلَى اللهِ.",
-    "liveToday": "شَرِّكَ الْعَفْوَ لِمَنْ يَعْرِضُ فِي الْظُّلْمَةِ أَوْ يَخَافُ. اِعْطِ الْكَلِمَاتِ الْمَسَاءَ لِمَنْ يَعْرِضُ فِي الْمَسَاءِ. اِذْكُرْ أَنَّ الْعَفْوَ يَكُونُ مَعَ الْإِنْسَانِ لِمَنْ يَسْتَعْمِلُ اللهَ.",
-    "prayer": "رَبَّنَا، اِعْلَمْ لَنَا نُورَ الْعَفْوِ فِي الظُّلْمَةِ. اِعْلَمْ لَنَا الْمَسَاءَ وَالْكَرَمَ، كَمَا أَعْلَمَ الْمَسِيحَ لِرَبِّكَ. آمِينَ."
+    "whatHappened": "امتلأ زكريا من الروح القدس وبارك الله لأنه افتقد شعبه وافتداه ووفى بعهده. ثم خاطب ابنه يوحنا المعمدان الذي سيهيّئ طريق الرب ويعلن مغفرة الخطايا. ويختتم النص بنمو يوحنا وتقوّيه بالروح وإقامته في البرية حتى بدء رسالته العلنية.",
+    "jesusTeaches": "تشير نبوءة زكريا إلى يسوع المسيح، المخلّص الموعود. أما يوحنا فهو السابق الذي يهيّئ طريق الرب، وليس مصدر الخلاص. برحمة الله ينير المسيح ظلمات حياتنا ويهدي خطواتنا إلى طريق السلام.",
+    "liveToday": "هيّئ مكانًا للمسيح في حياتك بالصلاة والتوبة والمصالحة. وامنح الرجاء لمن يمرّ بصعوبة.",
+    "prayer": "يا رب يسوع، نشكرك على رحمتك. ساعدنا على الرجوع إليك والسير في طريق سلامك. آمين."
   }
 }
