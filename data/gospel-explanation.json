@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-07",
-  "gospelReference": "لو 1 / 67 - 80",
-  "model": "Manually reviewed bilingual reflection",
-  "generatedAt": "2026-12-06T22:50:29.002Z",
+  "date": "2026-12-08",
+  "gospelReference": "متّى 11 / 11 - 15",
+  "model": "Qwen3 4B · locally run",
+  "generatedAt": "2026-12-07T23:55:50.878Z",
   "english": {
-    "whatHappened": "Filled with the Holy Spirit, Zechariah blesses God for visiting and redeeming his people and fulfilling his covenant. He then addresses his son John, who will prepare the way of the Lord and announce forgiveness. The passage ends with John growing strong in spirit and living in the wilderness until his public ministry.",
-    "jesusTeaches": "The prophecy points to Jesus as the promised Savior. John is his forerunner, not the source of salvation. God's tender mercy brings light to those in darkness and guides our feet into the way of peace.",
-    "liveToday": "Prepare a place for Christ in your life through prayer, repentance and reconciliation. Offer hope to someone who is struggling.",
-    "prayer": "Lord Jesus, thank you for your mercy. Help us turn toward you and walk in your peace. Amen."
+    "whatHappened": "Jesus says that John the Baptist is very important, but someone in the Kingdom of Heaven is even more important than him. He explains that from John’s time until now, the Kingdom of Heaven has been taken by those who are strong and forceful. Jesus also says that all the prophets and the law pointed to John, and if people are ready to accept it, John is the one who will come before Elijah.",
+    "jesusTeaches": "Jesus teaches that the Kingdom of Heaven is not something that happens easily—it needs people who are strong and willing to take action. He shows that John the Baptist was a key figure who prepared the way for others, but the most important people in God’s plan are those who are humble and ready to follow.",
+    "liveToday": "Today, you can try to be someone who helps others see the Kingdom of Heaven by being kind and patient. You can also ask yourself if you are ready to follow God’s plan without being too proud.",
+    "prayer": "Lord Jesus, help me to be strong but not too proud, and to see others as important as I am. May I be a helper for those who need me, just like John the Baptist. Amen."
   },
   "arabic": {
-    "whatHappened": "امتلأ زكريا من الروح القدس وبارك الله لأنه افتقد شعبه وافتداه ووفى بعهده. ثم خاطب ابنه يوحنا المعمدان الذي سيهيّئ طريق الرب ويعلن مغفرة الخطايا. ويختتم النص بنمو يوحنا وتقوّيه بالروح وإقامته في البرية حتى بدء رسالته العلنية.",
-    "jesusTeaches": "تشير نبوءة زكريا إلى يسوع المسيح، المخلّص الموعود. أما يوحنا فهو السابق الذي يهيّئ طريق الرب، وليس مصدر الخلاص. برحمة الله ينير المسيح ظلمات حياتنا ويهدي خطواتنا إلى طريق السلام.",
-    "liveToday": "هيّئ مكانًا للمسيح في حياتك بالصلاة والتوبة والمصالحة. وامنح الرجاء لمن يمرّ بصعوبة.",
-    "prayer": "يا رب يسوع، نشكرك على رحمتك. ساعدنا على الرجوع إليك والسير في طريق سلامك. آمين."
+    "whatHappened": "يقول يسوع أن يوحنا المُعَلَّق يُعَدُّ مهمًا، لكن شخص في مملكة السَّماوات يُعَدُّ أكثر أهمية منَّه. يشرح أن المَلْكَةَ السَّماوية اُتَّخذت من قبل من يُجَدِّدون القُوَّةَ وَيَجْتَمِعُونَ. يُوضِّح أيضًا أن جميع الرُّوَيَّاتِ والْحَقِّ أشاروا إلى يوحنا، وإذا كان الناس مستعدين لِتَلْقَى ذلك، فَيُعَدُّ يوحنا من يَجِبُ أن يَعْتَبِدَ قبل إيليا.",
+    "jesusTeaches": "يُعلِّم يسوع أن مملكة السَّماوات ليست شَيْءًا يَتَحَدَّى بِسَلاَمٍ، بل تحتاج إلى أشخاص قُوَّةٍ وَمُعَلَّقٍ في العمل. يُظهر أن يوحنا المُعَلَّق كان شخصًا رئيسيًّا يُعَدُّ لِتَعْمَلَ الآخَرُونَ، لكن الأشخاص الأهم في خطة الله هم من يَعْرِفُونَ الْخَضَرَ وَيَعْمَلُونَ بِالْخَضَرَ.",
+    "liveToday": "اليوم، يمكنك جَرِّب أن تَعْمَلَ كَمَن يَسْاعِدُ الآخَرَ يَرَى مَلْكَةَ السَّماوات بِالْخَيْرِ وَالْصَّبْرِ. يمكنك أيضًا سَؤَالَ نَفْسَكَ: هل أنت مستعدين لِتَتَّبِعَ خطة الله دون أن تَكُونَ فخَّرًا؟",
+    "prayer": "اللَّهُ يَسُوعُ، اِسْتَعِدْ لِأَنْ أَكُونُ قَوَّةً لَكِنْ لَا أَكُونُ فَخَّرًا، وَأَرَى الآخَرَ كَمَنْ يَعْتَبِدُ كَأَنِي. اِسْتَعِدْ لِأَنْ أَكُونَ مَسَاعِدًا لِمَنْ يَحْتَاجُونَ، كَيُوحنا المُعَلَّق. آمِين."
   }
 }
