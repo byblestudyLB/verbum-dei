@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-08",
-  "gospelReference": "متّى 11 / 11 - 15",
+  "date": "2026-12-09",
+  "gospelReference": "متّى 17 / 9 - 13",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-07T23:55:50.878Z",
+  "generatedAt": "2026-12-09T00:08:06.283Z",
   "english": {
-    "whatHappened": "Jesus says that John the Baptist is very important, but someone in the Kingdom of Heaven is even more important than him. He explains that from John’s time until now, the Kingdom of Heaven has been taken by those who are strong and forceful. Jesus also says that all the prophets and the law pointed to John, and if people are ready to accept it, John is the one who will come before Elijah.",
-    "jesusTeaches": "Jesus teaches that the Kingdom of Heaven is not something that happens easily—it needs people who are strong and willing to take action. He shows that John the Baptist was a key figure who prepared the way for others, but the most important people in God’s plan are those who are humble and ready to follow.",
-    "liveToday": "Today, you can try to be someone who helps others see the Kingdom of Heaven by being kind and patient. You can also ask yourself if you are ready to follow God’s plan without being too proud.",
-    "prayer": "Lord Jesus, help me to be strong but not too proud, and to see others as important as I am. May I be a helper for those who need me, just like John the Baptist. Amen."
+    "whatHappened": "After coming down from the mountain, Jesus tells his disciples not to share what they saw until after he rises from the dead. The disciples ask why the scribes say Elijah must come first, and Jesus explains that Elijah has already come (as John the Baptist) but was not recognized by people. He says that just as Elijah was misunderstood, the Son of Man will also suffer.",
+    "jesusTeaches": "Jesus shows that sometimes people’s expectations about the future are wrong. Elijah (John the Baptist) came but was not understood by those who needed him. The Son of Man (Jesus) will also face suffering, just as Elijah was treated by others.",
+    "liveToday": "When you see someone who seems to be a ‘prophet’ or leader but isn’t understood by others, try to listen gently and help them be seen clearly. Also, when you feel you might suffer for your faith, remember that Jesus is already with you.",
+    "prayer": "Lord Jesus, help us see the people you send to us clearly. Teach us to listen with kindness when others don’t understand. May we follow you with hope, even when it’s hard."
   },
   "arabic": {
-    "whatHappened": "يقول يسوع أن يوحنا المُعَلَّق يُعَدُّ مهمًا، لكن شخص في مملكة السَّماوات يُعَدُّ أكثر أهمية منَّه. يشرح أن المَلْكَةَ السَّماوية اُتَّخذت من قبل من يُجَدِّدون القُوَّةَ وَيَجْتَمِعُونَ. يُوضِّح أيضًا أن جميع الرُّوَيَّاتِ والْحَقِّ أشاروا إلى يوحنا، وإذا كان الناس مستعدين لِتَلْقَى ذلك، فَيُعَدُّ يوحنا من يَجِبُ أن يَعْتَبِدَ قبل إيليا.",
-    "jesusTeaches": "يُعلِّم يسوع أن مملكة السَّماوات ليست شَيْءًا يَتَحَدَّى بِسَلاَمٍ، بل تحتاج إلى أشخاص قُوَّةٍ وَمُعَلَّقٍ في العمل. يُظهر أن يوحنا المُعَلَّق كان شخصًا رئيسيًّا يُعَدُّ لِتَعْمَلَ الآخَرُونَ، لكن الأشخاص الأهم في خطة الله هم من يَعْرِفُونَ الْخَضَرَ وَيَعْمَلُونَ بِالْخَضَرَ.",
-    "liveToday": "اليوم، يمكنك جَرِّب أن تَعْمَلَ كَمَن يَسْاعِدُ الآخَرَ يَرَى مَلْكَةَ السَّماوات بِالْخَيْرِ وَالْصَّبْرِ. يمكنك أيضًا سَؤَالَ نَفْسَكَ: هل أنت مستعدين لِتَتَّبِعَ خطة الله دون أن تَكُونَ فخَّرًا؟",
-    "prayer": "اللَّهُ يَسُوعُ، اِسْتَعِدْ لِأَنْ أَكُونُ قَوَّةً لَكِنْ لَا أَكُونُ فَخَّرًا، وَأَرَى الآخَرَ كَمَنْ يَعْتَبِدُ كَأَنِي. اِسْتَعِدْ لِأَنْ أَكُونَ مَسَاعِدًا لِمَنْ يَحْتَاجُونَ، كَيُوحنا المُعَلَّق. آمِين."
+    "whatHappened": "بعد أن قام Jesus من الجبل، قال لعُمَّاله: لا تُفَرِّغوا ما رأىتم حتى يَرْجِعَ من الأموات. سَأَلَتِ العُمَّالُ لِمَ يَقولُ الكُتَّابُ أنَّ يُوحَنَ يَجيِّدُ أولًا؟ فَأَخْبَرَ يَسُوُّس: يُوحَنَ قَدْ جَاءَ (كَيُوحَنَ الْبَطْنِي) لَكِنَّهُ لَمْ يُعْرَفَ بَعْدَ أَنَّهُ يَحْتَاجُ. وَيَقُولُ: كَمَا لَمْ يُعْرَفَ يُوحَنَ، سَيَعْرَفُ الْمَلَكُ الْمَسِيَّةُ الْمَرْجَعَةُ.",
+    "jesusTeaches": "يُشَرِّعُ يَسُوُّس أنَّ أَحَدَ الْأَمْرَاتِ الْمَرْجَعَةِ لِلْمَرْجَعَةِ هُوَ خَطَأٌ. يُوحَنَ الْبَطْنِي قَدْ جَاءَ لَكِنَّهُ لَمْ يُعْرَفَ بِالْأَشْخَصِينَ. وَالْمَلَكُ الْمَسِيَّةُ (يَسُوُّس) سَيَعْرَفُ الْمَرْجَعَةَ كَمَا عُرِفَ يُوحَنَ.",
+    "liveToday": "إذا رأيتَ شخصًا يَظْهَرُ كَمُعْتَبَرٍ أو قَدِيمٍ لَكِنَّهُ لَمْ يُعْرَفَ بَعْدَ أَنَّهُ يَحْتَاجُ، فَحَاولْ تَعْرِيفُهُ بِصَوْتٍ لَطِيفٍ وَمَسَّهُ بِالْحِكْمَةِ. وَإذا شعرتَ أَنَّكَ سَتَعْرَفُ الْمَرْجَعَةَ لِلْعَقْلِ، فَذَكَرْ أَنَّ يَسُوُّسَ هُوَ مَعَكَ.",
+    "prayer": "رَبَّ يَسُوُّس، اِعْلَمْ لَنَا الْأَشْخَصِينَ الَّذِينَ أَرْسَلْتَ لَنَا. اِعْلَمْ لَنَا أَنَّ نَقْرَأَ بِلَطْفٍ إِذَا لَمْ يَعْرَفُونَ. اِعْلَمْ لَنَا أَنَّ نَتَّبِعَكَ بِالْحَيَاةِ، وَلَكِنَّهُ يَعْرِفُ الْمَرْجَعَةَ."
   }
 }
