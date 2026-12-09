@@ -1,18 +1,18 @@
 {
   "date": "2026-12-09",
   "gospelReference": "متّى 17 / 9 - 13",
-  "model": "Qwen3 4B · locally run",
+  "model": "Manually reviewed explanation",
   "generatedAt": "2026-12-09T00:08:06.283Z",
   "english": {
-    "whatHappened": "After coming down from the mountain, Jesus tells his disciples not to share what they saw until after he rises from the dead. The disciples ask why the scribes say Elijah must come first, and Jesus explains that Elijah has already come (as John the Baptist) but was not recognized by people. He says that just as Elijah was misunderstood, the Son of Man will also suffer.",
-    "jesusTeaches": "Jesus shows that sometimes people’s expectations about the future are wrong. Elijah (John the Baptist) came but was not understood by those who needed him. The Son of Man (Jesus) will also face suffering, just as Elijah was treated by others.",
-    "liveToday": "When you see someone who seems to be a ‘prophet’ or leader but isn’t understood by others, try to listen gently and help them be seen clearly. Also, when you feel you might suffer for your faith, remember that Jesus is already with you.",
-    "prayer": "Lord Jesus, help us see the people you send to us clearly. Teach us to listen with kindness when others don’t understand. May we follow you with hope, even when it’s hard."
+    "whatHappened": "As Jesus and his disciples descend the mountain after the Transfiguration, he tells them to keep the vision to themselves until the Son of Man rises from the dead. Asked about Elijah, Jesus explains that Elijah has already come and was not recognized. The disciples understand that he is speaking about John the Baptist.",
+    "jesusTeaches": "John the Baptist fulfilled the preparatory mission associated with Elijah. Jesus warns that the Son of Man will also suffer. The glory of the Transfiguration must be understood in the light of Christ’s suffering and resurrection.",
+    "liveToday": "Listen humbly to the call to repentance, even when it challenges your expectations. Trust Christ in difficulties and remember the hope of his resurrection.",
+    "prayer": "Lord Jesus, open our hearts to your word, help us turn toward you, and strengthen our hope in your resurrection. Amen."
   },
   "arabic": {
-    "whatHappened": "بعد أن قام Jesus من الجبل، قال لعُمَّاله: لا تُفَرِّغوا ما رأىتم حتى يَرْجِعَ من الأموات. سَأَلَتِ العُمَّالُ لِمَ يَقولُ الكُتَّابُ أنَّ يُوحَنَ يَجيِّدُ أولًا؟ فَأَخْبَرَ يَسُوُّس: يُوحَنَ قَدْ جَاءَ (كَيُوحَنَ الْبَطْنِي) لَكِنَّهُ لَمْ يُعْرَفَ بَعْدَ أَنَّهُ يَحْتَاجُ. وَيَقُولُ: كَمَا لَمْ يُعْرَفَ يُوحَنَ، سَيَعْرَفُ الْمَلَكُ الْمَسِيَّةُ الْمَرْجَعَةُ.",
-    "jesusTeaches": "يُشَرِّعُ يَسُوُّس أنَّ أَحَدَ الْأَمْرَاتِ الْمَرْجَعَةِ لِلْمَرْجَعَةِ هُوَ خَطَأٌ. يُوحَنَ الْبَطْنِي قَدْ جَاءَ لَكِنَّهُ لَمْ يُعْرَفَ بِالْأَشْخَصِينَ. وَالْمَلَكُ الْمَسِيَّةُ (يَسُوُّس) سَيَعْرَفُ الْمَرْجَعَةَ كَمَا عُرِفَ يُوحَنَ.",
-    "liveToday": "إذا رأيتَ شخصًا يَظْهَرُ كَمُعْتَبَرٍ أو قَدِيمٍ لَكِنَّهُ لَمْ يُعْرَفَ بَعْدَ أَنَّهُ يَحْتَاجُ، فَحَاولْ تَعْرِيفُهُ بِصَوْتٍ لَطِيفٍ وَمَسَّهُ بِالْحِكْمَةِ. وَإذا شعرتَ أَنَّكَ سَتَعْرَفُ الْمَرْجَعَةَ لِلْعَقْلِ، فَذَكَرْ أَنَّ يَسُوُّسَ هُوَ مَعَكَ.",
-    "prayer": "رَبَّ يَسُوُّس، اِعْلَمْ لَنَا الْأَشْخَصِينَ الَّذِينَ أَرْسَلْتَ لَنَا. اِعْلَمْ لَنَا أَنَّ نَقْرَأَ بِلَطْفٍ إِذَا لَمْ يَعْرَفُونَ. اِعْلَمْ لَنَا أَنَّ نَتَّبِعَكَ بِالْحَيَاةِ، وَلَكِنَّهُ يَعْرِفُ الْمَرْجَعَةَ."
+    "whatHappened": "فيما كان يسوع وتلاميذه نازلين من الجبل بعد التجلّي، أوصاهم ألّا يخبروا أحدًا بما رأوه حتى يقوم ابن الإنسان من بين الأموات. وسألوه عن مجيء إيليّا، فأوضح لهم أنّ إيليّا قد جاء ولم يعرفوه. وفهم التلاميذ أنّه كان يكلّمهم عن يوحنّا المعمدان.",
+    "jesusTeaches": "أتمّ يوحنّا المعمدان رسالة التهيئة المرتبطة بإيليّا. ويبيّن يسوع أنّ ابن الإنسان سيتألّم أيضًا. فلا يمكن فهم مجد التجلّي بمعزل عن آلام المسيح وقيامته.",
+    "liveToday": "لنصغِ بتواضع إلى دعوة التوبة، حتى عندما تتحدّى توقّعاتنا. ولنثق بالمسيح في الصعوبات، متذكّرين رجاء قيامته.",
+    "prayer": "يا ربّ يسوع، افتح قلوبنا لكلمتك، وساعدنا على العودة إليك، وثبّت رجاءنا بقيامتك. آمين."
   }
 }
