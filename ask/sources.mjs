@@ -162,9 +162,15 @@ export function createSourceLibrary({
     }
 
     if (!references.length && !sources.length) {
-      sources.push(...await searchBible(bible, parser.names, question, language));
-      if (language === "ar" && !sources.length && /\p{Script=Latin}{3}/u.test(question)) {
-        sources.push(...await searchBible(await loadBible("en"), parser.names, question, language));
+      const queryLanguage = questionLanguage(question, language);
+      const searchEdition = queryLanguage === language ? bible : await loadBible(queryLanguage);
+      const hits = await searchBible(searchEdition, parser.names, question, queryLanguage);
+      for (const hit of hits) {
+        const { book, chapter, first, last } = hit.passage;
+        const displayed = queryLanguage === language
+          ? hit
+          : makeExcerpt(book, chapter, first, last, bible, parser.names, language);
+        sources.push(displayed ?? hit);
       }
     }
 
@@ -248,6 +254,7 @@ function makeExcerpt(book, chapter, first, last, bible, names, language) {
   return {
     key: bible.edition + ":" + book + ":" + chapter + ":" + start + ":" + end,
     kind: "scripture",
+    passage: { book, chapter, first: Number(start), last: Number(end) },
     lang: arabic ? "ar" : "en",
     title: formatted,
     credit: arabic ? "فان دايك" : "World English Bible (Catholic)",
