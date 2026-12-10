@@ -261,7 +261,7 @@ jobs:
           echo "Could not verify complete OLM readings for today after 4 attempts."
           exit 1
 
-      - name: Restore public-domain Bible archives for Ask Verbum Dei
+      - name: Restore public-domain Bible sources for Ask Verbum Dei
         uses: actions/cache@v4
         with:
           path: ~/.cache/verbum-ask-bible-v1
@@ -276,6 +276,13 @@ jobs:
           tar -xOzf "$RUNNER_TEMP/mlc-ai-web-llm-0.2.89.tgz" package/lib/index.js > _site/ask/vendor/web-llm.mjs
           test -s _site/ask/vendor/web-llm.mjs
           node --check _site/ask/vendor/web-llm.mjs
+          npm pack @huggingface/transformers@3.8.1 --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
+          mkdir -p _site/ask/vendor/transformers
+          tar -xzf "$RUNNER_TEMP/huggingface-transformers-3.8.1.tgz" \
+            -C _site/ask/vendor/transformers --strip-components=2 --wildcards \
+            'package/dist/transformers.min.js' 'package/dist/ort-wasm-simd-threaded*'
+          test -s _site/ask/vendor/transformers/transformers.min.js
+          node --check _site/ask/vendor/transformers/transformers.min.js
           node scripts/check-ask.mjs _site/ask
 
       - name: Save today's explanation so later visitors reuse it
