@@ -246,7 +246,7 @@ jobs:
       - name: Assemble static website
         run: |
           mkdir -p _site/data
-          cp index.html app.js botData.js prayers.js saints.js style.css hymns.html manifest.webmanifest sw.js pwa.js offline.html _site/
+          cp index.html ask.html app.js botData.js prayers.js saints.js style.css hymns.html manifest.webmanifest sw.js pwa.js offline.html _site/
           mkdir -p _site/icons
           cp icons/app-icon.svg icons/icon-180.png icons/icon-192.png icons/icon-512.png _site/icons/
           for attempt in 1 2 3 4; do
@@ -376,3 +376,16 @@ jobs:
           echo "Live hymn page and menu could not be verified." >&2
           exit 1
 
+
+      - name: Verify live Ask Verbum Dei preview
+        run: |
+          for attempt in {1..8}; do
+            if curl -fsSL --max-time 20 "https://byblestudylb.github.io/verbum-dei/ask.html?verify=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" -o /tmp/ask-live.html &&
+               grep -Fq '<title>Ask Verbum Dei</title>' /tmp/ask-live.html &&
+               grep -Fq 'id="question-form"' /tmp/ask-live.html; then
+              echo "Verified live Ask Verbum Dei preview."
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
