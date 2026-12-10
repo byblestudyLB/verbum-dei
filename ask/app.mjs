@@ -1,16 +1,16 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=7";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=8";
 
 const COPY = {
   en: {
     searching: "Searching Scripture and Church sources…",
     found: "Open a reference below to check the source.",
-    related: "These sources may help you find an answer.",
+    related: "I couldn’t verify a direct explanation. You can read the related sources below.",
     noSources: "I couldn’t find a source that answers this. Try a specific name, belief, or Bible verse.",
     missingReference: "I couldn’t find that verse or passage. Check the book, chapter, and verse.",
     partial: "I found some references. Check the spelling or verse numbers of any that are missing.",
     missingDaily: "Today’s Maronite reading isn’t available yet. You can check the OLM calendar.",
     sourceFailure: "The sources couldn’t load. Please try again.",
-    enable: "Enable AI answers",
+    enable: "Enable AI passage search",
     cancel: "Cancel AI",
     off: "First use downloads a large model. AI runs on this device.",
     modelUnavailable: "This browser can search the sources. The AI model needs WebAssembly and web workers.",
@@ -23,23 +23,26 @@ const COPY = {
     modelError: "The model couldn’t start. Ask still works with the linked sources.",
     answerError: "The AI couldn’t check the answer. The related sources are below.",
     citations: "Sources",
-    excerpt: "AI-selected answer from the source",
+    excerpt: "Passage selected by AI",
+    explanation: "Explanation from Scripture",
+    relatedTeaching: "Related Church teaching",
+    dailyReading: "Today’s reading",
     sourceAnswer: "From the sources",
     matchingPassage: "Related passage",
     aiNote: "Check the source links for the wording and context.",
     olm: "Open the OLM calendar",
-    samples: ["Explain John 14:8", "Why do Catholics pray to saints?", "What is today’s Gospel?"]
+    samples: ["Who is Jesus?", "Explain John 14:8", "Explain Philippians 4:13", "What is today’s Gospel?"]
   },
   ar: {
     searching: "جارٍ البحث في الكتاب المقدّس ومصادر الكنيسة…",
     found: "افتح أحد المراجع أدناه للتحقّق من المصدر.",
-    related: "قد تساعدك هذه المصادر في العثور على جواب.",
+    related: "لم أتمكّن من التحقّق من شرح مباشر. يمكنك قراءة المصادر ذات الصلة أدناه.",
     noSources: "لم أجد مصدرًا يجيب عن هذا السؤال. جرّب اسمًا أو موضوعًا أو آية محدّدة.",
     missingReference: "لم أجد هذا النصّ. تحقّق من اسم السفر والإصحاح ورقم الآية.",
     partial: "وجدت بعض المراجع. تحقّق من كتابة المراجع الناقصة وأرقام آياتها.",
     missingDaily: "قراءة اليوم المارونيّة غير متاحة بعد. يمكنك الرجوع إلى الروزنامة الليتورجيّة.",
     sourceFailure: "تعذّر تحميل المصادر. حاول مرّة أخرى.",
-    enable: "فعّل الأجوبة بالذكاء الاصطناعي",
+    enable: "فعّل البحث بالذكاء الاصطناعي",
     cancel: "أوقف الذكاء الاصطناعي",
     off: "يُنزَّل النموذج عند الاستخدام الأوّل ويعمل على جهازك.",
     modelUnavailable: "يمكنك البحث في المصادر. يحتاج نموذج الذكاء الاصطناعي إلى متصفّح يدعم WebAssembly.",
@@ -52,12 +55,15 @@ const COPY = {
     modelError: "تعذّر تشغيل النموذج. يمكنك طرح أسئلتك وقراءة المصادر.",
     answerError: "تعذّر التحقّق من الجواب. يمكنك مراجعة المصادر ذات الصلة أدناه.",
     citations: "المصادر",
-    excerpt: "جواب اختاره الذكاء الاصطناعي من المصدر",
+    excerpt: "مقطع اختاره الذكاء الاصطناعي",
+    explanation: "شرح من الكتاب المقدّس",
+    relatedTeaching: "تعليم كنسي ذو صلة",
+    dailyReading: "قراءة اليوم",
     sourceAnswer: "الجواب من المصادر",
     matchingPassage: "المقطع الأقرب إلى سؤالك",
     aiNote: "راجع النصّ والسياق في روابط المصادر.",
     olm: "افتح الروزنامة الليتورجيّة",
-    samples: ["اشرح يوحنّا ١٤:٨", "لماذا نطلب شفاعة القدّيسين؟", "ما هو إنجيل اليوم؟"]
+    samples: ["مين هو يسوع؟", "اشرح يوحنّا ١٤:٨", "اشرح فيلبّي ٤:١٣", "ما هو إنجيل اليوم؟"]
   }
 };
 
@@ -255,20 +261,24 @@ form.addEventListener("submit", async event => {
       "daily-unavailable": "missingDaily",
       "invalid-reference": "missingReference",
       "no-sources": "noSources",
-      found: match.sources.some(source => source.kind === "teaching") ? "found" : "related",
+      found: match.reviewedAnswer ? "found" : "related",
       reading: "found"
     })[match.status];
     current.sources = match.sources;
     current.reviewedAnswer = match.reviewedAnswer;
     renderSources(match.sources, language, message);
-    const reviewed = match.sources.findIndex(source => source.kind === "teaching");
-    if (match.sources.length) {
-      const index = Math.max(0, reviewed);
-      const title = reviewed === -1 ? COPY[language].matchingPassage : COPY[language].sourceAnswer;
+    const copy = COPY[language];
+    if (match.explanation?.length) {
+      showAnswer(match.explanation, copy.explanation);
+    } else if (match.sources.length) {
+      const teaching = match.sources.findIndex(source => source.kind === "teaching");
+      const index = Math.max(0, teaching);
       const source = match.sources[index];
+      const title = source.kind === "reading" ? copy.dailyReading :
+        teaching === -1 ? copy.matchingPassage : (match.reviewedAnswer ? copy.sourceAnswer : copy.relatedTeaching);
       showAnswer([{ source: index + 1, text: source.text, lang: source.lang }], title);
-      aiAnswer.firstElementChild.scrollIntoView({ block: "nearest" });
     }
+    if (!aiAnswer.hidden) aiAnswer.firstElementChild.scrollIntoView({ block: "nearest" });
     maybeExplain();
   } catch (error) {
     if (request !== sequence) return;
