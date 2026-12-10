@@ -274,6 +274,7 @@ jobs:
           python3 scripts/prepare-ask-bible.py _site/ask
           npm pack @mlc-ai/web-llm@0.2.89 --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
           tar -xOzf "$RUNNER_TEMP/mlc-ai-web-llm-0.2.89.tgz" package/lib/index.js > _site/ask/vendor/web-llm.mjs
+          tar -xOzf "$RUNNER_TEMP/mlc-ai-web-llm-0.2.89.tgz" package/LICENSE > _site/ask/vendor/web-llm-LICENSE.txt
           test -s _site/ask/vendor/web-llm.mjs
           node --check _site/ask/vendor/web-llm.mjs
           npm pack @huggingface/transformers@3.8.1 --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
@@ -281,6 +282,7 @@ jobs:
           tar -xzf "$RUNNER_TEMP/huggingface-transformers-3.8.1.tgz" \
             -C _site/ask/vendor/transformers --strip-components=2 --wildcards \
             'package/dist/transformers.min.js' 'package/dist/ort-wasm-simd-threaded*'
+          tar -xOzf "$RUNNER_TEMP/huggingface-transformers-3.8.1.tgz" package/LICENSE > _site/ask/vendor/transformers/LICENSE.txt
           test -s _site/ask/vendor/transformers/transformers.min.js
           node --check _site/ask/vendor/transformers/transformers.min.js
           node scripts/check-ask.mjs _site/ask
@@ -408,8 +410,11 @@ jobs:
             if curl -fsSL --max-time 20 "$base/?verify=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o /tmp/ask-home.html &&
                grep -Fq 'id="ask-form"' /tmp/ask-home.html &&
                grep -Fq 'href="#ask"' /tmp/ask-home.html &&
+               grep -Fq 'src="./ask/app.mjs?v=2"' /tmp/ask-home.html &&
                curl -fsSL --max-time 20 "$base/ask/app.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-app.mjs &&
                grep -Fq 'createSourceLibrary' /tmp/ask-app.mjs &&
+               curl -fsSL --max-time 20 "$base/ask/model-worker.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-model.mjs &&
+               grep -Fq 'loadExtractor' /tmp/ask-model.mjs &&
                curl -fsSL --max-time 20 "$base/ask.html?verify=$GITHUB_RUN_ID" -o /tmp/ask-redirect.html &&
                grep -Fq 'url=./#ask' /tmp/ask-redirect.html &&
                node scripts/check-ask.mjs "$base/ask/"; then
