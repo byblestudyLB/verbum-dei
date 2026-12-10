@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
-import { checkedPoints, prepareEvidence, verifiedExcerpt } from "../ask/answer.mjs";
+import { checkedPoints, prepareEvidence, supportedSpan, verifiedExcerpt } from "../ask/answer.mjs";
 import { createSourceLibrary, normalize } from "../ask/sources.mjs";
 
 const target = process.argv[2];
@@ -17,7 +17,7 @@ async function read(url) {
 const library = createSourceLibrary({
   booksUrl: new URL("books.json", base),
   teachingsUrl: new URL("teachings.json", base),
-  bibleUrl: language => new URL("bible-" + language + ".json", base),
+  bibleUrl: language => new URL("bible-" + language + "-verses.json", base),
   read
 });
 
@@ -38,6 +38,13 @@ assert(arabicAnswer.sources.some(source => source.lang === "ar" && source.url.en
 const deuterocanon = await library.find("Tobit 4:7", "en");
 assert(deuterocanon.sources[0]?.url.endsWith("/TOB04.htm"));
 
+const fish = await library.find("Jonah 1:17", "en");
+assert.match(normalize(fish.sources[0]?.text), /three days and three nights/);
+const jonahPrayer = await library.find("يونان ٢:١", "ar");
+assert.match(normalize(jonahPrayer.sources[0]?.text), /^فصلي يونان الي الرب/);
+const psalm = await library.find("Psalm 3:1", "en");
+assert.match(normalize(psalm.sources[0]?.text), /^(?:lord|yahweh) how my adversaries/);
+
 const forgiveness = await library.find("Why should I forgive others?", "en");
 assert(forgiveness.sources.some(source => source.kind === "teaching" && source.text.includes("forgiveness")));
 
@@ -47,12 +54,24 @@ assert.equal((await library.find("zxqv nonexistentterm unanswerablexyz", "en")).
 const citationEvidence = prepareEvidence(john.sources);
 const first = citationEvidence[0];
 const knownPoint = { text: "Philip asks Jesus to show the Father.", source: first.source, support: first.text.split(" ").slice(0, 13).join(" ") };
-assert.equal(checkedPoints(JSON.stringify({ points: [knownPoint] }), citationEvidence).length, 1);
+const cited = checkedPoints(JSON.stringify({ points: [knownPoint] }), citationEvidence);
+assert.equal(cited.length, 1);
+assert(first.original.includes(cited[0].text));
 assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, source: 100 }] }), citationEvidence).length, 0);
 assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, support: "A made-up quote that is missing from the source." }] }), citationEvidence).length, 0);
+const misleading = { ...knownPoint, text: "Philip promised Zacchaeus a hundred silver coins." };
+assert.deepEqual(checkedPoints(JSON.stringify({ points: [misleading] }), citationEvidence), cited);
+assert.equal(prepareEvidence(unrelatedSample.sources, "How many sisters did Zacchaeus have?").length, 0);
+assert.equal(prepareEvidence(arabicAnswer.sources, "كم أختًا كان لزكّا؟").length, 0);
 assert.equal(verifiedExcerpt("half of my goods", "I give half of my goods to the poor. Another sentence."), "I give half of my goods to the poor.");
 assert.equal(verifiedExcerpt("a hundred silver coins", "I give half of my goods to the poor."), "");
 assert.equal(verifiedExcerpt("ارنا الاب", "أَرِنَا ٱلْآبَ وَكَفَانَا."), "أَرِنَا ٱلْآبَ وَكَفَانَا.");
 
-console.log("Verified English and Arabic lookups, a new Bible question, a Catholic Bible book, a faith topic, and source validation.");
+const tokens = [0, 10, 2, 2, 20, 21, 2];
+const special = new Set([0, 2]);
+assert.equal(supportedSpan(tokens, [9, 0, 0, 0, 4, 0, 0], [9, 0, 0, 0, 0, 4, 0], 2, special), null);
+assert.deepEqual(supportedSpan(tokens, [1, 0, 0, 0, 5, 0, 0], [1, 0, 0, 0, 0, 5, 0], 2, special),
+  { start: 4, end: 5, margin: 8 });
+
+console.log("Verified exact citations, edition numbering, both languages, and abstention on unsupported answers.");
 
