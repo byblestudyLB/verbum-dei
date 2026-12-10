@@ -23,9 +23,33 @@
   font-size: max(16px, 1em);
 }
 
-.ask-composer label,
-#ask-form > label {
+.ask-form-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5em 1em;
+}
+
+.ask-form-options label {
   font-weight: 700;
+}
+
+.ask-language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35em .6em;
+}
+
+.ask-language select {
+  min-height: 44px;
+  padding-inline: .6em;
+  border: 1px solid var(--line);
+  border-radius: .3em;
+  background: var(--night);
+  color: var(--paper);
+  font-size: 1rem;
 }
 
 .ask-composer button {
@@ -36,6 +60,7 @@
 
 #ask button:focus-visible,
 #ask textarea:focus-visible,
+#ask select:focus-visible,
 #ask a:focus-visible {
   outline: 2px solid var(--copper);
   outline-offset: 3px;
