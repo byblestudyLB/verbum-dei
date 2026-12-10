@@ -1,4 +1,4 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=2";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=3";
 
 const COPY = {
   en: {
@@ -25,6 +25,7 @@ const COPY = {
     citations: "Sources",
     ai: "AI explanation",
     excerpt: "AI-selected answer from the source",
+    sourceAnswer: "From the sources",
     aiNote: "Check the source links for the wording and context.",
     olm: "Open the OLM calendar",
     samples: ["Explain John 14:8", "Why do Catholics pray to saints?", "What is today’s Gospel?"]
@@ -53,6 +54,7 @@ const COPY = {
     citations: "المصادر",
     ai: "شرح بالذكاء الاصطناعي",
     excerpt: "جواب اختاره الذكاء الاصطناعي من المصدر",
+    sourceAnswer: "الجواب من المصادر",
     aiNote: "راجع النصّ والسياق في روابط المصادر.",
     olm: "افتح الروزنامة الليتورجيّة",
     samples: ["اشرح يوحنّا ١٤:٨", "لماذا نطلب شفاعة القدّيسين؟", "ما هو إنجيل اليوم؟"]
@@ -95,7 +97,8 @@ function node(tag, text) {
 function updateModelStatus(message, progress = null) {
   modelMessage = message;
   percent = progress;
-  const copy = COPY[interfaceLanguage()];
+  const responseStatus = ["explaining", "unsupported", "answerError"].includes(message);
+  const copy = COPY[(responseStatus && current?.language) || interfaceLanguage()];
   modelStatus.textContent = percent === null ? copy[modelMessage] : copy.loadingPercent + " " + percent + "%";
   modelToggle.textContent = worker ? copy.cancel : copy.enable;
   modelToggle.disabled = !canRunAI;
@@ -137,13 +140,8 @@ function renderSources(sources, language, message) {
   results.hidden = sources.length === 0;
 }
 
-function renderAnswer(points, extracted) {
-  if (!points.length) {
-    updateModelStatus("unsupported");
-    return;
-  }
-  const copy = COPY[current.language];
-  aiAnswer.replaceChildren(node("h3", extracted ? copy.excerpt : copy.ai));
+function showAnswer(points, title) {
+  aiAnswer.replaceChildren(node("h3", title));
   aiAnswer.lang = current.language;
   aiAnswer.dir = current.language === "ar" ? "rtl" : "ltr";
   for (const point of points) {
@@ -152,10 +150,19 @@ function renderAnswer(points, extracted) {
     paragraph.append(linkTo(source.url, "[" + point.source + "] " + source.title));
     aiAnswer.append(paragraph);
   }
+  aiAnswer.hidden = false;
+}
+
+function renderAnswer(points, extracted) {
+  if (!points.length) {
+    updateModelStatus("unsupported");
+    return;
+  }
+  const copy = COPY[current.language];
+  showAnswer(points, extracted ? copy.excerpt : copy.ai);
   const note = node("p", copy.aiNote);
   note.className = "ask-model-note";
   aiAnswer.append(note);
-  aiAnswer.hidden = false;
   updateModelStatus("ready");
 }
 
@@ -180,7 +187,7 @@ modelToggle.addEventListener("click", () => {
     return;
   }
   try {
-    const instance = new Worker(new URL("./model-worker.mjs?v=2", import.meta.url), { type: "module" });
+    const instance = new Worker(new URL("./model-worker.mjs?v=3", import.meta.url), { type: "module" });
     worker = instance;
     updateModelStatus("loading");
     instance.addEventListener("error", () => { if (worker === instance) stopModel("modelError"); });
@@ -241,6 +248,10 @@ form.addEventListener("submit", async event => {
     })[match.status];
     current.sources = match.sources;
     renderSources(match.sources, language, message);
+    const reviewed = match.sources.findIndex(source => source.kind === "teaching");
+    if (reviewed !== -1) {
+      showAnswer([{ source: reviewed + 1, text: match.sources[reviewed].text }], COPY[language].sourceAnswer);
+    }
     maybeExplain();
   } catch (error) {
     if (request !== sequence) return;
