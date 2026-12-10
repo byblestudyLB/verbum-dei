@@ -308,6 +308,7 @@ async function searchBible(bible, names, question, language) {
   const selected = [];
   const usedChapters = new Set();
   for (const hit of hits) {
+    if (hit.score < hits[0].score * .7) break;
     const rare = [...hit.found].some(word => frequencies.get(word) <= 30);
     if (!rare && hit.nearby.size < Math.ceil(terms.length * .45)) continue;
     const key = hit.book + ":" + hit.chapter;
