@@ -31,6 +31,10 @@ assert(arabic.sources.some(source => source.url.includes("/arb-vd/JHN14.htm") &&
 const unrelatedSample = await library.find("Zacchaeus", "en");
 assert(unrelatedSample.sources.some(source => source.url.endsWith("/LUK19.htm")), "Zacchaeus should link to Luke 19");
 
+const arabicAnswer = await library.find("Zacchaeus", "ar");
+assert(arabicAnswer.sources.some(source => source.lang === "ar" && source.url.endsWith("/arb-vd/LUK19.htm")),
+  "An English search with Arabic selected should link to the Arabic passage");
+
 const deuterocanon = await library.find("Tobit 4:7", "en");
 assert(deuterocanon.sources[0]?.url.endsWith("/TOB04.htm"));
 
