@@ -16,10 +16,25 @@ async function read(url) {
 }
 const library = createSourceLibrary({
   booksUrl: new URL("books.json", base),
-  teachingsUrl: new URL("teachings.json", base),
+  teachingsUrl: new URL("teachings.json?v=2", base),
   bibleUrl: language => new URL("bible-" + language + "-verses.json", base),
   read
 });
+
+for (const [question, language, expected, matthew] of [
+  ["who is jesus", "en", "eternal Son of God", "https://ebible.org/eng-web-c/MAT16.htm"],
+  ["Who's Jesus Christ?", "en", "eternal Son of God", "https://ebible.org/eng-web-c/MAT16.htm"],
+  ["مَن هو يسوع المسيح؟", "ar", "ابن الله الأزليّ", "https://ebible.org/arb-vd/MAT16.htm"],
+  ["مين هو يسوع؟", "ar", "ابن الله الأزليّ", "https://ebible.org/arb-vd/MAT16.htm"],
+  ["Who is Jesus?", "ar", "ابن الله الأزليّ", "https://ebible.org/arb-vd/MAT16.htm"]
+]) {
+  const identity = await library.find(question, language);
+  assert.equal(identity.reviewedAnswer, true, question);
+  assert.equal(identity.sources[0]?.kind, "teaching");
+  assert(identity.sources[0].text.includes(expected));
+  assert(identity.sources.some(source => source.url === matthew));
+}
+assert.equal((await library.find("Who is Jesus' mother?", "en")).reviewedAnswer, false);
 
 const john = await library.find("Explain John14:8", "en");
 assert(john.sources.some(source => source.url.endsWith("/JHN14.htm") && source.title.startsWith("John 14:8")));
