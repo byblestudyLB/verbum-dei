@@ -3,8 +3,8 @@ const BIBLE_ORIGIN = "https://ebible.org/";
 const OLM_ORIGIN = new Set(["olm.org.lb", "www.olm.org.lb"]);
 
 const stopWords = new Set((
-  "a an the and as is are am was were be been to for of in by on or with from at me it this that these those they them he her his she i you our your their what why how which who where when did do does can could should would will about teach tell explain mean say says said please meaning bible verse verses christian " +
-  "في من عن على الي هل ما ماذا لماذا كيف اي اين متي هو هي كان كانت حتي اذا هذا هذه هولاء انا انت نحن هم نحن انه انها اشرح معنى معني يقول قال بتقول شو ليش كيف بدي خبرني الكتاب المقدس ايات ايه الايه"
+  "a an the and as is are am was were be been to for of in by on or with from at me it this that these those they them he her his she i you our your their what why how which who where when did do does can could should would will have has had many much about teach tell explain mean say says said please meaning bible verse verses christian " +
+  "في من عن على الي هل ما ماذا لماذا كيف اي اين متي كم هو هي كان كانت حتي اذا هذا هذه هولاء انا انت نحن هم نحن انه انها اشرح معنى معني يقول قال بتقول شو ليش كيف بدي خبرني الكتاب المقدس ايات ايه الايه"
 ).split(" "));
 
 export function normalize(value) {
@@ -32,6 +32,15 @@ function stem(word) {
 
 function words(text) {
   return normalize(text).split(" ").filter(token => token.length > 1 && !stopWords.has(token) && /\p{L}/u.test(token)).map(stem);
+}
+
+export function sourceMatchesQuestion(question, source) {
+  if (source.kind === "reading") return true;
+  const terms = new Set(words(question));
+  if (!terms.size) return true;
+  const sourceTerms = new Set(words(source.title + " " + source.text));
+  const overlap = [...terms].filter(term => sourceTerms.has(term)).length;
+  return overlap >= Math.max(Math.min(2, terms.size), Math.ceil(terms.size * .45));
 }
 
 function refText(text) {
@@ -84,7 +93,7 @@ export function createSourceLibrary({
   booksUrl = new URL("./books.json", import.meta.url),
   teachingsUrl = new URL("./teachings.json", import.meta.url),
   readingsUrl = new URL("../data/daily-readings.json", import.meta.url),
-  bibleUrl = language => new URL("./bible-" + language + ".json", import.meta.url),
+  bibleUrl = language => new URL("./bible-" + language + "-verses.json", import.meta.url),
   read = loadJSON,
   now = () => new Date()
 } = {}) {
