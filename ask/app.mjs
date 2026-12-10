@@ -1,4 +1,4 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=2";
 
 const COPY = {
   en: {
@@ -180,7 +180,7 @@ modelToggle.addEventListener("click", () => {
     return;
   }
   try {
-    const instance = new Worker(new URL("./model-worker.mjs", import.meta.url), { type: "module" });
+    const instance = new Worker(new URL("./model-worker.mjs?v=2", import.meta.url), { type: "module" });
     worker = instance;
     updateModelStatus("loading");
     instance.addEventListener("error", () => { if (worker === instance) stopModel("modelError"); });
