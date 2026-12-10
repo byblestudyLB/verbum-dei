@@ -1,4 +1,4 @@
-import { answerSchema, checkedPoints, prepareEvidence, verifiedExcerpt } from "./answer.mjs";
+import { answerSchema, checkedPoints, prepareEvidence, verifiedExcerpt } from "./answer.mjs?v=2";
 
 let engine;
 let model;
