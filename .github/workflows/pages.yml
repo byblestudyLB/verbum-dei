@@ -410,9 +410,10 @@ jobs:
             if curl -fsSL --max-time 20 "$base/?verify=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o /tmp/ask-home.html &&
                grep -Fq 'id="ask-form"' /tmp/ask-home.html &&
                grep -Fq 'href="#ask"' /tmp/ask-home.html &&
-               grep -Fq 'src="./ask/app.mjs?v=3"' /tmp/ask-home.html &&
+               grep -Fq 'src="./ask/app.mjs?v=4"' /tmp/ask-home.html &&
                curl -fsSL --max-time 20 "$base/ask/app.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-app.mjs &&
                grep -Fq 'createSourceLibrary' /tmp/ask-app.mjs &&
+               grep -Fq 'Best matching passage' /tmp/ask-app.mjs &&
                curl -fsSL --max-time 20 "$base/ask/model-worker.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-model.mjs &&
                grep -Fq 'loadExtractor' /tmp/ask-model.mjs &&
                curl -fsSL --max-time 20 "$base/ask.html?verify=$GITHUB_RUN_ID" -o /tmp/ask-redirect.html &&
