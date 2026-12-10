@@ -1,4 +1,4 @@
-import { normalize } from "./sources.mjs";
+import { normalize } from "./sources.mjs?v=3";
 
 export function prepareEvidence(sources) {
   return sources.slice(0, 4).map((source, index) => ({
@@ -51,8 +51,9 @@ export function checkedPoints(rawAnswer, evidence) {
 export function verifiedExcerpt(answer, context) {
   const phrase = normalize(answer);
   if (phrase.length < 2) return "";
-  return context.split(/(?<=[.!?؟])\s+/u).find(sentence =>
+  const sentences = context.match(/[^.!?؟]+(?:[.!?؟]+[”»"'’]*)?/gu) ?? [context];
+  return sentences.find(sentence =>
     (" " + normalize(sentence) + " ").includes(" " + phrase + " ")
-  ) ?? "";
+  )?.trim() ?? "";
 }
 
