@@ -1,4 +1,4 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=6";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=7";
 
 const COPY = {
   en: {
@@ -175,6 +175,10 @@ function renderAnswer(points) {
 
 function maybeExplain() {
   if (!ready || busy || !current?.sources?.length) return;
+  if (current.reviewedAnswer) {
+    updateModelStatus("ready");
+    return;
+  }
   busy = true;
   updateModelStatus("explaining");
   worker.postMessage({ type: "explain", ...current });
@@ -255,6 +259,7 @@ form.addEventListener("submit", async event => {
       reading: "found"
     })[match.status];
     current.sources = match.sources;
+    current.reviewedAnswer = match.reviewedAnswer;
     renderSources(match.sources, language, message);
     const reviewed = match.sources.findIndex(source => source.kind === "teaching");
     if (match.sources.length) {
