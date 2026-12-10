@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-09",
-  "gospelReference": "متّى 17 / 9 - 13",
-  "model": "Manually reviewed explanation",
-  "generatedAt": "2026-12-09T00:08:06.283Z",
+  "date": "2026-12-10",
+  "gospelReference": "متّى 21 / 23 - 27",
+  "model": "Qwen3 4B · locally run",
+  "generatedAt": "2026-12-10T05:59:41.936Z",
   "english": {
-    "whatHappened": "As Jesus and his disciples descend the mountain after the Transfiguration, he tells them to keep the vision to themselves until the Son of Man rises from the dead. Asked about Elijah, Jesus explains that Elijah has already come and was not recognized. The disciples understand that he is speaking about John the Baptist.",
-    "jesusTeaches": "John the Baptist fulfilled the preparatory mission associated with Elijah. Jesus warns that the Son of Man will also suffer. The glory of the Transfiguration must be understood in the light of Christ’s suffering and resurrection.",
-    "liveToday": "Listen humbly to the call to repentance, even when it challenges your expectations. Trust Christ in difficulties and remember the hope of his resurrection.",
-    "prayer": "Lord Jesus, open our hearts to your word, help us turn toward you, and strengthen our hope in your resurrection. Amen."
+    "whatHappened": "Jesus was teaching in the temple when the chief priests and elders came to him. They asked him, 'By what authority do you do these things? Who gave you this authority?' Jesus challenged them by asking about John the Baptist's baptism—whether it came from heaven or from people. They thought hard and said, 'We don’t know.' Jesus then said he wouldn’t tell them by what authority he did these things.",
+    "jesusTeaches": "Jesus shows that people often struggle to answer hard questions honestly. When faced with a tricky question about authority, the right answer might be too difficult or risky to admit. He teaches that sometimes, we don’t have the answer, and that’s okay.",
+    "liveToday": "When you face a question that feels too big or too hard to answer, pause and ask yourself gently: 'Do I have the answer, or is it better to say, 'I don’t know'?'",
+    "prayer": "Lord, help me to be honest when I don’t know. When I’m unsure, let me say, 'I don’t know,' and trust that you will guide me."
   },
   "arabic": {
-    "whatHappened": "فيما كان يسوع وتلاميذه نازلين من الجبل بعد التجلّي، أوصاهم ألّا يخبروا أحدًا بما رأوه حتى يقوم ابن الإنسان من بين الأموات. وسألوه عن مجيء إيليّا، فأوضح لهم أنّ إيليّا قد جاء ولم يعرفوه. وفهم التلاميذ أنّه كان يكلّمهم عن يوحنّا المعمدان.",
-    "jesusTeaches": "أتمّ يوحنّا المعمدان رسالة التهيئة المرتبطة بإيليّا. ويبيّن يسوع أنّ ابن الإنسان سيتألّم أيضًا. فلا يمكن فهم مجد التجلّي بمعزل عن آلام المسيح وقيامته.",
-    "liveToday": "لنصغِ بتواضع إلى دعوة التوبة، حتى عندما تتحدّى توقّعاتنا. ولنثق بالمسيح في الصعوبات، متذكّرين رجاء قيامته.",
-    "prayer": "يا ربّ يسوع، افتح قلوبنا لكلمتك، وساعدنا على العودة إليك، وثبّت رجاءنا بقيامتك. آمين."
+    "whatHappened": "كانت يسوع يُعلّم في مَزَّة الكنيسة عندما جاؤوا إليه الرؤساء والقُدَّاس. سألوا: 'بِأَيِّ سَبَبٍ تَفعلُ هَذِهِ الأَمْرَ؟ مَنْ أَعْطَى لَكَ هَذِهِ الصَّلاحَة؟' فَسَألَ يسوع عَنِ الْبَطْنِيِّ الْمَعْرُوفِ: 'لَمَّا كَانَ الْبَطْنُ يُغْسَلُ، كَانَ مِنَ السَّمَاءِ أَمْ مِنَ النَّاسِ؟' فَأَجَابُوا: 'لَمْ نَعْرِفْ.' ثُمَّ قَالَ يسوع: 'لَنْ أُعْطِيَكُمْ بِأَيِّ سَبَبٍ أَعْمَلُ هَذِهِ الأَمْرَ.'",
+    "jesusTeaches": "يُعْلِمُ يسوع أنَّ الْإِنْسَانَ يَعْرِضُ أَمْرَاتٍ صَعْبَةٍ يَصْعُدُ فِي الْإِجْمَاعِ. إِذَا سُئِلَتِ الْمَشَاعِرُ الْمَعْرُوفَةُ، لَيْسَ الْجَوابُ مَعْرُوفٌ أَوْ مَعْرُوفٌ. يُعْلِمُ أَنَّ أَحيانًا لَنْ نَعْرِفَ الْجَوابَ، وَهَذَا يَكْفِي.",
+    "liveToday": "إِذَا وَجَدْتَ سَؤَالًا يَظْهَرُ كَمَشَاعِرٍ صَعْبَةٍ لِلْجَوابِ، اسْتَقِمْ وَاسْأَلْ نَفْسَكَ بِالْكَلِمَةِ: 'أَعْرِفُ الْجَوابَ، أَمْ يَكُونُ أَكْثَرُ حِكْمَةً أَنْ أَقُولَ: 'لَمْ أَعْرِفْ'؟'",
+    "prayer": "رَبَّنَا، اسْتَعْمِلْنِي أَنْ أَكُونَ صَادِقًا إِذَا لَمْ أَعْرِفْ. إِذَا كُنْتُ مُحْتَاجًا، اسْتَعْمِلْنِي أَنْ أَقُولَ: 'لَمْ أَعْرِفْ'، وَأَعْرِفْ أَنَّكَ سَتَهْدِيَنِي."
   }
 }
