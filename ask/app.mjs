@@ -19,13 +19,14 @@ const COPY = {
     loadingFallback: "Preparing the compatible AI model",
     ready: "AI answers are ready on this device.",
     explaining: "Writing an explanation from the sources…",
-    unsupported: "The AI couldn’t produce a supported explanation. You can read the sources below.",
-    modelError: "The AI model couldn’t start on this device. You can still read the sources below.",
-    answerError: "The AI explanation couldn’t load. You can still read the sources below.",
+    unsupported: "You can check the matching passage or answer below.",
+    modelError: "The model couldn’t start. Ask still works with the linked sources.",
+    answerError: "The AI explanation couldn’t load. The cited result is below.",
     citations: "Sources",
     ai: "AI explanation",
     excerpt: "AI-selected answer from the source",
     sourceAnswer: "From the sources",
+    matchingPassage: "Best matching passage",
     aiNote: "Check the source links for the wording and context.",
     olm: "Open the OLM calendar",
     samples: ["Explain John 14:8", "Why do Catholics pray to saints?", "What is today’s Gospel?"]
@@ -48,13 +49,14 @@ const COPY = {
     loadingFallback: "جارٍ إعداد نموذج ذكاء اصطناعي متوافق",
     ready: "الشرح بالذكاء الاصطناعي جاهز على جهازك.",
     explaining: "جارٍ كتابة شرح يستند إلى المصادر…",
-    unsupported: "تعذّر إعداد شرح تدعمه المصادر. يمكنك قراءة المصادر أدناه.",
-    modelError: "تعذّر تشغيل نموذج الذكاء الاصطناعي على هذا الجهاز. يمكنك قراءة المصادر أدناه.",
-    answerError: "تعذّر تحميل الشرح. يمكنك قراءة المصادر أدناه.",
+    unsupported: "يمكنك قراءة المقطع أو الجواب الموثّق أدناه.",
+    modelError: "تعذّر تشغيل النموذج. يمكنك طرح أسئلتك وقراءة المصادر.",
+    answerError: "تعذّر تحميل الشرح. يمكنك قراءة النتيجة الموثّقة أدناه.",
     citations: "المصادر",
     ai: "شرح بالذكاء الاصطناعي",
     excerpt: "جواب اختاره الذكاء الاصطناعي من المصدر",
     sourceAnswer: "الجواب من المصادر",
+    matchingPassage: "المقطع الأقرب إلى سؤالك",
     aiNote: "راجع النصّ والسياق في روابط المصادر.",
     olm: "افتح الروزنامة الليتورجيّة",
     samples: ["اشرح يوحنّا ١٤:٨", "لماذا نطلب شفاعة القدّيسين؟", "ما هو إنجيل اليوم؟"]
@@ -233,6 +235,7 @@ form.addEventListener("submit", async event => {
   const language = questionLanguage(question, interfaceLanguage());
   const request = ++sequence;
   current = { question, language, sequence: request };
+  field.blur();
   submit.disabled = true;
   aiAnswer.hidden = true;
   renderSources([], language, "searching");
@@ -249,8 +252,11 @@ form.addEventListener("submit", async event => {
     current.sources = match.sources;
     renderSources(match.sources, language, message);
     const reviewed = match.sources.findIndex(source => source.kind === "teaching");
-    if (reviewed !== -1) {
-      showAnswer([{ source: reviewed + 1, text: match.sources[reviewed].text }], COPY[language].sourceAnswer);
+    if (match.sources.length) {
+      const index = Math.max(0, reviewed);
+      const title = reviewed === -1 ? COPY[language].matchingPassage : COPY[language].sourceAnswer;
+      showAnswer([{ source: index + 1, text: match.sources[index].text }], title);
+      aiAnswer.firstElementChild.scrollIntoView({ block: "nearest" });
     }
     maybeExplain();
   } catch (error) {
