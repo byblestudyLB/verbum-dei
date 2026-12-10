@@ -48,3 +48,11 @@ export function checkedPoints(rawAnswer, evidence) {
   return checked;
 }
 
+export function verifiedExcerpt(answer, context) {
+  const phrase = normalize(answer);
+  if (phrase.length < 2) return "";
+  return context.split(/(?<=[.!?؟])\s+/u).find(sentence =>
+    (" " + normalize(sentence) + " ").includes(" " + phrase + " ")
+  ) ?? "";
+}
+
