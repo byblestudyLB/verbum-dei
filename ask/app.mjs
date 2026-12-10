@@ -1,4 +1,4 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=3";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=5";
 
 const COPY = {
   en: {
@@ -66,6 +66,7 @@ const COPY = {
 const root = document.querySelector("#ask");
 const form = root.querySelector("#ask-form");
 const field = root.querySelector("#ask-question");
+const languageSelect = root.querySelector("#ask-answer-language");
 const submit = form.querySelector("button[type=submit]");
 const exampleList = root.querySelector("#ask-examples");
 const status = root.querySelector("#ask-status");
@@ -88,6 +89,10 @@ const canRunAI = Boolean(window.Worker && window.WebAssembly);
 
 function interfaceLanguage() {
   return document.documentElement.lang === "ar" ? "ar" : "en";
+}
+
+function answerLanguage(question = "") {
+  return languageSelect.value === "auto" ? questionLanguage(question, interfaceLanguage()) : languageSelect.value;
 }
 
 function node(tag, text) {
@@ -149,6 +154,8 @@ function showAnswer(points, title) {
   for (const point of points) {
     const source = current.sources[point.source - 1];
     const paragraph = node("p", point.text + " ");
+    paragraph.lang = point.lang ?? current.language;
+    paragraph.dir = paragraph.lang === "ar" ? "rtl" : "ltr";
     paragraph.append(linkTo(source.url, "[" + point.source + "] " + source.title));
     aiAnswer.append(paragraph);
   }
@@ -232,7 +239,7 @@ form.addEventListener("submit", async event => {
     field.focus();
     return;
   }
-  const language = questionLanguage(question, interfaceLanguage());
+  const language = answerLanguage(question);
   const request = ++sequence;
   current = { question, language, sequence: request };
   field.blur();
@@ -255,7 +262,8 @@ form.addEventListener("submit", async event => {
     if (match.sources.length) {
       const index = Math.max(0, reviewed);
       const title = reviewed === -1 ? COPY[language].matchingPassage : COPY[language].sourceAnswer;
-      showAnswer([{ source: index + 1, text: match.sources[index].text }], title);
+      const source = match.sources[index];
+      showAnswer([{ source: index + 1, text: source.text, lang: source.lang }], title);
       aiAnswer.firstElementChild.scrollIntoView({ block: "nearest" });
     }
     maybeExplain();
@@ -269,7 +277,7 @@ form.addEventListener("submit", async event => {
 });
 
 function updateLanguage() {
-  const language = interfaceLanguage();
+  const language = answerLanguage();
   exampleList.replaceChildren();
   for (const sample of COPY[language].samples) {
     const button = node("button", sample);
@@ -294,6 +302,10 @@ for (const button of document.querySelectorAll("[data-open-ask]")) {
 }
 
 if (!canRunAI) modelMessage = "modelUnavailable";
+languageSelect.addEventListener("change", () => {
+  updateLanguage();
+  if (current && field.value.trim() === current.question) form.requestSubmit();
+});
 updateLanguage();
 new MutationObserver(updateLanguage).observe(document.documentElement, {
   attributes: true,
