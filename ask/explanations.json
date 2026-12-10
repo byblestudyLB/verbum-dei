@@ -1,0 +1,160 @@
+[
+  {
+    "questions": [
+      "Who is Jesus?", "Who's Jesus?", "Who is Jesus Christ?", "Who's Jesus Christ?",
+      "Who is Christ?", "Who is the Lord Jesus?", "Who is Jesus of Nazareth?",
+      "Who was Jesus?", "Who was Jesus Christ?", "Who exactly is Jesus?",
+      "Who is Jesus in the Bible?", "Tell me who Jesus is", "Tell me about Jesus",
+      "What do Christians believe about Jesus?",
+      "Jesus", "Jesus Christ", "يسوع", "يسوع المسيح", "من هو يسوع؟", "من هو يسوع المسيح؟",
+      "من هو المسيح؟", "من هو الرب يسوع؟", "من هو يسوع الناصري؟", "من هو يسوع في الكتاب المقدس؟",
+      "مين هو يسوع؟", "مين يسوع؟", "مين هو يسوع المسيح؟", "مين يسوع المسيح؟",
+      "مين هو المسيح؟", "مين المسيح؟"
+    ],
+    "points": [
+      {
+        "passage": "Matthew 16:15–17",
+        "en": "Jesus is the Christ, the Son of the living God. When Jesus asks the disciples who they say he is, Peter gives this answer.",
+        "ar": "يسوع هو المسيح، ابن الله الحيّ. هذا هو جواب بطرس عندما يسأل يسوع تلاميذه عمّن يقولون إنّه هو."
+      },
+      {
+        "passage": "John 1:1–3",
+        "en": "John begins by calling him the Word. The Word was with God from the beginning and was God. All things came into being through him.",
+        "ar": "يدعوه يوحنّا في بداية إنجيله «الكلمة». كان الكلمة عند الله منذ البدء وكان الكلمة الله، وبه وُجد كلّ شيء."
+      },
+      {
+        "passage": "John 1:14–17",
+        "en": "The Word became human and lived among us. In the same passage John names Jesus Christ as the one through whom grace and truth came.",
+        "ar": "صار الكلمة إنسانًا وسكن بيننا. وفي المقطع نفسه يقول يوحنّا إنّ النعمة والحقّ جاءا بيسوع المسيح."
+      },
+      {
+        "passage": "1 Corinthians 15:3–5",
+        "en": "Paul summarizes the Gospel. Jesus died for our sins, was buried, rose on the third day, and appeared to Cephas and the Twelve.",
+        "ar": "يلخّص بولس بشارة الإنجيل فيقول إنّ يسوع مات من أجل خطايانا، ودُفن وقام في اليوم الثالث، وظهر لصفا ثمّ للاثني عشر."
+      }
+    ]
+  },
+  {
+    "references": ["John 14:8", "John 14:9", "John 14:8–10", "John 14:8–11"],
+    "questions": ["What did Philip ask Jesus about the Father?", "What did Jesus mean by whoever has seen me has seen the Father?", "شو يعني أرنا الآب وكفانا؟", "ماذا يقصد يسوع بقوله الذي رآني فقد رأى الآب؟"],
+    "points": [
+      {
+        "passage": "John 14:8–9",
+        "en": "Philip asks Jesus to show the disciples the Father. Jesus answers that whoever has seen him has seen the Father. Jesus is telling Philip that he already encounters the Father through the Son.",
+        "ar": "يطلب فيلبّس من يسوع أن يُري التلاميذ الآب. فيجيبه يسوع بأنّ مَن رآه فقد رأى الآب. أي إنّ فيلبّس يلتقي الآب من خلال الابن."
+      },
+      {
+        "passage": "John 14:10–11",
+        "en": "Jesus explains this through his relationship with the Father. He says that the Father is in him and directs the disciples to the works the Father does through him.",
+        "ar": "يوضح يسوع كلامه بالإشارة إلى علاقته بالآب. يقول إنّ الآب فيه، ويدعو التلاميذ إلى النظر إلى الأعمال التي يعملها الآب فيه."
+      }
+    ]
+  },
+  {
+    "references": ["John 14:6", "John 14:5–7", "John 14:6–7"],
+    "questions": ["What does I am the way the truth and the life mean?", "What did Jesus mean by I am the way the truth and the life?", "شو يعني أنا هو الطريق والحق والحياة؟", "ما معنى أنا هو الطريق والحق والحياة؟"],
+    "points": [
+      {
+        "passage": "John 14:5–7",
+        "en": "Thomas asks how the disciples can know the way. Jesus points to himself as the way, the truth and the life. He says they come to the Father through him and that knowing him brings them to know the Father.",
+        "ar": "يسأل توما كيف يمكن للتلاميذ أن يعرفوا الطريق. فيعلن يسوع أنّه الطريق والحقّ والحياة. فمن خلاله يصلون إلى الآب، وبمعرفته يعرفون الآب."
+      }
+    ]
+  },
+  {
+    "references": ["John 3:16", "John 3:16–17"],
+    "questions": ["Why did God give his only Son?", "What does for God so loved the world mean?", "شو يعني هكذا أحب الله العالم؟", "لماذا بذل الله ابنه الوحيد؟"],
+    "points": [
+      {
+        "passage": "John 3:16–17",
+        "en": "God gives his Son out of love for the world. John connects faith in Jesus with eternal life and explains that the Son was sent so that the world might be saved through him.",
+        "ar": "بذل الله ابنه محبّةً للعالم. يربط يوحنّا الإيمان بيسوع بالحياة الأبديّة، ويوضح أنّ الله أرسل ابنه لكي يخلُص العالم به."
+      }
+    ]
+  },
+  {
+    "references": ["Philippians 4:13", "Philippians 4:11–13", "Philippians 4:12–13"],
+    "questions": ["What does I can do all things through Christ mean?", "What does I can do all things through Christ who strengthens me mean?", "ما معنى أستطيع كل شيء في المسيح الذي يقويني؟", "شو يعني أستطيع كل شيء في المسيح الذي يقويني؟"],
+    "points": [
+      {
+        "passage": "Philippians 4:11–13",
+        "en": "Paul is describing the strength Christ gives him to face different circumstances. He has learned to be content both when he has plenty and when he is hungry or in need. Those are the circumstances he means when he says he can do all things through Christ.",
+        "ar": "يتحدّث بولس عن القوّة التي يمنحه إيّاها المسيح ليواجه ظروفه المختلفة. فقد تعلّم أن يكتفي في الوفرة كما في الجوع والحاجة. هذه هي الظروف التي يقصدها حين يقول إنّه يستطيع كلّ شيء في المسيح الذي يقوّيه."
+      }
+    ]
+  },
+  {
+    "references": ["Romans 8:28", "Romans 8:28–29", "Romans 8:28–30"],
+    "questions": ["What does all things work together for good mean?", "ما معنى كل الأشياء تعمل معًا للخير؟", "شو يعني كل الأشياء تعمل معا للخير؟"],
+    "points": [
+      {
+        "passage": "Romans 8:28–30",
+        "en": "Paul says that all things work together for good for those who love God and are called according to his purpose. The next verse explains where that purpose leads. God calls them to become like his Son.",
+        "ar": "يقول بولس إنّ كلّ الأشياء تعمل معًا للخير للذين يحبّون الله ويدعوهم بحسب قصده. وتُظهر الآية التالية غاية هذا القصد: أن يصيروا مشابهين لصورة ابنه."
+      },
+      {
+        "passage": "Romans 8:22–27",
+        "en": "The preceding verses describe a creation that groans and believers who wait in hope. Paul writes about that hope in the midst of suffering and says that the Spirit helps us in our weakness.",
+        "ar": "تصف الآيات السابقة خليقةً تئنّ ومؤمنين ينتظرون برجاء. يكتب بولس عن هذا الرجاء وسط الألم، ويقول إنّ الروح يعيننا في ضعفنا."
+      }
+    ]
+  },
+  {
+    "references": ["Matthew 5:44", "Matthew 5:44–45", "Matthew 5:43–48"],
+    "questions": ["What did Jesus mean by love your enemies?", "Why does Jesus tell us to love our enemies?", "ما معنى أحبوا أعداءكم؟", "ليش يسوع قال أحبوا أعداءكم؟"],
+    "points": [
+      {
+        "passage": "Matthew 5:43–45",
+        "en": "Jesus calls his disciples to love their enemies and pray for those who mistreat them. He points to the Father as their example, since God gives sun and rain to both the just and the unjust.",
+        "ar": "يدعو يسوع تلاميذه إلى محبّة أعدائهم والصلاة من أجل الذين يسيئون إليهم. ويعطيهم الآب مثالًا، فهو يشرق شمسه ويرسل المطر على الأبرار والظالمين."
+      },
+      {
+        "passage": "Matthew 5:46–48",
+        "en": "Jesus asks his disciples to extend love beyond those who already love them. He calls them to follow the example of their heavenly Father.",
+        "ar": "يطلب يسوع من تلاميذه أن تمتدّ محبّتهم إلى أبعد من الذين يحبّونهم، ويدعوهم إلى الاقتداء بأبيهم السماويّ."
+      }
+    ]
+  },
+  {
+    "references": ["Psalm 23", "Psalm 23:1", "Psalm 23:1–4", "Psalm 23:1–6"],
+    "questions": ["What does the Lord is my shepherd mean?", "ما معنى الرب راعي فلا يعوزني شيء؟", "شو يعني الرب راعي فلا يعوزني شي؟"],
+    "points": [
+      {
+        "passage": "Psalm 23:1–3",
+        "en": "The psalm pictures the Lord as a shepherd who provides rest, restores the soul, and leads the psalmist along right paths.",
+        "ar": "يصوّر المزمور الربّ راعيًا يوفّر الراحة، وينعش نفس المصلّي، ويهديه في سبل البرّ."
+      },
+      {
+        "passage": "Psalm 23:4–6",
+        "en": "The psalmist can face a dark valley because the Lord is with him and comforts him. The closing verses picture the Lord welcoming him as a host and describe God’s goodness and mercy accompanying him.",
+        "ar": "يستطيع المصلّي أن يعبر وادي الظلمة لأنّ الربّ معه ويعزّيه. وفي الآيات الأخيرة يستقبله الربّ كمضيف يعدّ له مائدة، ويرافقه خيره ورحمته."
+      }
+    ]
+  },
+  {
+    "references": ["Luke 15:11–32"],
+    "questions": ["Explain the prodigal son", "What is the meaning of the prodigal son?", "What does the parable of the prodigal son mean?", "اشرح مثل الابن الضال", "ما معنى مثل الابن الضال؟", "شو يعني مثل الابن الضال؟"],
+    "points": [
+      {
+        "passage": "Luke 15:11–16",
+        "en": "The younger son takes his share of the property and leaves home. After he spends everything, a famine strikes and he finds himself hungry and in need.",
+        "ar": "يأخذ الابن الأصغر نصيبه من المال ويرحل من البيت. وبعد أن ينفق كلّ شيء، تقع مجاعة فيجد نفسه جائعًا ومحتاجًا."
+      },
+      {
+        "passage": "Luke 15:17–21",
+        "en": "The younger son comes to his senses, goes home, and admits his sin. His father sees him while he is still far away and runs to embrace him.",
+        "ar": "يرجع الابن الأصغر إلى نفسه ويعود إلى البيت ويعترف بخطيئته. يراه أبوه وهو ما زال بعيدًا فيركض إليه ويعانقه."
+      },
+      {
+        "passage": "Luke 15:22–24",
+        "en": "The father orders a celebration because his lost son has come home. His welcome gives a picture of God’s mercy toward a person who returns to him.",
+        "ar": "يطلب الأب إقامة احتفال لأنّ ابنه الضال عاد إلى البيت. ويعطي استقباله صورةً عن رحمة الله بالإنسان الذي يرجع إليه."
+      },
+      {
+        "passage": "Luke 15:25–32",
+        "en": "The father goes out to the older son too when he refuses to join. He urges him to share in the joy that his brother, who was lost, has been found.",
+        "ar": "يخرج الأب أيضًا إلى ابنه الأكبر عندما يرفض الدخول. ويدعوه إلى مشاركته الفرح لأنّ أخاه كان ضالًّا فوُجد."
+      }
+    ]
+  }
+]
