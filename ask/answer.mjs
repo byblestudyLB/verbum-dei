@@ -1,14 +1,17 @@
-import { normalize } from "./sources.mjs?v=3";
+import { normalize, sourceMatchesQuestion } from "./sources.mjs?v=6";
 
-export function prepareEvidence(sources) {
-  return sources.slice(0, 4).map((source, index) => ({
-    source: index + 1,
-    title: source.title,
-    text: source.text.slice(0, 720)
-  }));
+export function prepareEvidence(sources, question = "") {
+  return sources.map((source, index) => ({ source, id: index + 1 }))
+    .filter(({ source }) => sourceMatchesQuestion(question, source))
+    .slice(0, 4).map(({ source, id }) => ({
+      source: id,
+      title: source.title,
+      text: source.text.slice(0, 720),
+      original: source.text
+    }));
 }
 
-export function answerSchema(count) {
+export function answerSchema(evidence) {
   return JSON.stringify({
     type: "object",
     additionalProperties: false,
@@ -19,10 +22,9 @@ export function answerSchema(count) {
         items: {
           type: "object",
           additionalProperties: false,
-          required: ["text", "source", "support"],
+          required: ["source", "support"],
           properties: {
-            text: { type: "string" },
-            source: { type: "integer", enum: Array.from({ length: count }, (_, index) => index + 1) },
+            source: { type: "integer", enum: evidence.map(item => item.source) },
             support: { type: "string" }
           }
         }
@@ -37,13 +39,14 @@ export function checkedPoints(rawAnswer, evidence) {
   if (!Array.isArray(payload?.points) || payload.points.length > 3) return [];
   const checked = [];
   for (const point of payload.points) {
-    const { source, support, text } = point ?? {};
+    const { source, support } = point ?? {};
     const input = evidence.find(item => item.source === source);
-    if (!input || typeof text !== "string" || typeof support !== "string" ||
-        !text.trim() || text.length > 650 || /\b(?:https?:|www\.)/i.test(text)) return [];
+    if (!input || typeof support !== "string") return [];
     const quote = normalize(support);
     if (quote.length < 14 || !(" " + normalize(input.text) + " ").includes(" " + quote + " ")) return [];
-    checked.push({ text: text.trim(), source });
+    const text = verifiedExcerpt(support, input.original);
+    if (!text) return [];
+    checked.push({ text, source });
   }
   return checked;
 }
@@ -55,5 +58,23 @@ export function verifiedExcerpt(answer, context) {
   return sentences.find(sentence =>
     (" " + normalize(sentence) + " ").includes(" " + phrase + " ")
   )?.trim() ?? "";
+}
+
+export function supportedSpan(inputs, startScores, endScores, separator, specialTokens) {
+  const tokens = Array.from(inputs, Number);
+  const contextStart = tokens.indexOf(separator) + 1;
+  if (contextStart === 0) return null;
+  const noAnswerScore = startScores[0] + endScores[0];
+  let best = null;
+  for (let start = contextStart; start < tokens.length; start += 1) {
+    if (specialTokens.has(tokens[start])) continue;
+    const endLimit = Math.min(tokens.length, start + 24);
+    for (let end = start; end < endLimit; end += 1) {
+      if (specialTokens.has(tokens[end])) break;
+      const margin = startScores[start] + endScores[end] - noAnswerScore;
+      if (margin >= 2 && (!best || margin > best.margin)) best = { start, end, margin };
+    }
+  }
+  return best;
 }
 
