@@ -27,6 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css?v=20261120-apk3">
+  <link rel="stylesheet" href="./ask/style.css">
 </head>
 <body>
 <div class="page-shell">
@@ -43,6 +44,7 @@
       <button class="nav-link" data-view="prayers" data-i18n="navPrayers">Prayers</button>
       <button class="nav-link" data-view="rosary" data-bilingual-en="Rosary" data-bilingual-ar="المسبحة">Rosary</button>
       <button class="nav-link" data-view="gospel" data-bilingual-en="Gospel" data-bilingual-ar="إنجيل اليوم">Gospel</button>
+      <button class="nav-link" type="button" data-open-ask data-bilingual-en="Ask Verbum Dei" data-bilingual-ar="اسأل في الإيمان">Ask Verbum Dei</button>
       <button class="nav-link" data-view="saint-day" data-bilingual-en="Saint of the Day" data-bilingual-ar="قديس اليوم">Saint of day</button>
       <button class="nav-link" data-view="quiz" data-bilingual-en="Bible Quiz" data-bilingual-ar="مسابقة الكتاب المقدّس">Quiz</button>
       <button class="nav-link" data-view="intentions" data-bilingual-en="Prayer Intentions" data-bilingual-ar="نيّات الصلاة">Intentions</button>
@@ -59,7 +61,7 @@
         <h1 data-i18n="heroTitle">Let the Word<br><em>stay with you.</em></h1>
         <p class="hero-subtitle" data-i18n="heroSubtitle">Scripture for today. Stories rooted in Lebanon. A little space to pause, pray and begin again.</p>
         <p class="arabic-hero" lang="ar" dir="rtl">كلمتك مصباح لخطاي ونور لسبيلي</p>
-        <div class="hero-actions"><button class="primary-button" data-action="daily" data-i18n="heroButton">Read today's Word <span>↗</span></button><button class="quiet-button" data-view="saints" data-i18n="saintsButton">Meet the saints</button></div>
+        <div class="hero-actions"><button class="primary-button" data-action="daily" data-i18n="heroButton">Read today's Word <span>↗</span></button><button class="quiet-button" data-view="saints" data-i18n="saintsButton">Meet the saints</button><a class="ask-home-link" href="#ask" data-bilingual-en="Ask Verbum Dei" data-bilingual-ar="اسأل في الإيمان">Ask Verbum Dei · اسأل في الإيمان</a></div>
         <a class="text-button" href="https://wa.me/?text=Verbum%20Dei%20%E2%80%94%20Daily%20Gospel%20%C2%B7%20%D8%A5%D9%86%D8%AC%D9%8A%D9%84%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%0Ahttps%3A%2F%2Fbyblestudylb.github.io%2Fverbum-dei%2F" target="_blank" rel="noopener noreferrer">Share on WhatsApp · شارك عبر واتساب</a>
       </div>
       <div class="hero-art">
@@ -119,6 +121,7 @@
       <div class="community-grid">
         <button data-view="rosary"><span>✝</span><strong data-bilingual-en="Pray the Rosary" data-bilingual-ar="صلِّ المسبحة">Pray the Rosary</strong><small data-bilingual-en="Follow each prayer step by step" data-bilingual-ar="تابع خطوات الصلاة واحدةً تلو الأخرى">Follow each prayer step by step</small></button>
         <button data-view="gospel"><span>✧</span><strong data-bilingual-en="Gospel of the Day" data-bilingual-ar="إنجيل اليوم">Gospel of the Day</strong><small data-bilingual-en="Read, reflect and respond" data-bilingual-ar="اقرأ وتأمّل واستجب">Read, reflect and respond</small></button>
+        <button type="button" data-open-ask><span aria-hidden="true">?</span><strong data-bilingual-en="Ask Verbum Dei" data-bilingual-ar="اسأل في الإيمان">Ask Verbum Dei</strong><small data-bilingual-en="Ask a faith question and read the sources" data-bilingual-ar="اطرح سؤالًا في الإيمان واقرأ المصادر">Ask a faith question and read the sources</small></button>
         <button data-view="saint-day"><span>◉</span><strong data-bilingual-en="Saint of the Day" data-bilingual-ar="قديس اليوم">Saint of the Day</strong><small data-bilingual-en="Meet a witness of faith" data-bilingual-ar="تعرّف إلى شاهد للإيمان">Meet a witness of faith</small></button>
         <button data-view="quiz"><span>✦</span><strong data-bilingual-en="Bible Quiz" data-bilingual-ar="مسابقة الكتاب المقدّس">Bible Quiz</strong><small data-bilingual-en="Test what you know" data-bilingual-ar="اختبر معلوماتك">Test what you know</small></button>
         <button data-view="intentions"><span>♡</span><strong data-bilingual-en="Prayer Intentions" data-bilingual-ar="نيّات الصلاة">Prayer Intentions</strong><small data-bilingual-en="Keep your intentions privately" data-bilingual-ar="احتفظ بنيّاتك بخصوصية">Keep your intentions privately</small></button>
@@ -131,6 +134,36 @@
       <div class="panel-heading"><div><p class="section-kicker" data-i18n="yourReading">YOUR READING SPACE</p><h2 id="panelTitle" data-i18n="welcomePanelTitle">Begin with Scripture</h2></div><span class="panel-mark">V.</span></div>
       <div id="output" class="output-content"><p class="empty-state" data-i18n="emptyPrompt">Choose a section above to begin your time in the Word.</p></div>
     </section>
+
+    <section class="content-panel" id="ask" aria-labelledby="ask-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="ask-title" data-bilingual-en="Ask Verbum Dei" data-bilingual-ar="اسأل في الإيمان">Ask Verbum Dei · اسأل في الإيمان</h2>
+          <p data-bilingual-en="Ask a question about Scripture or the Christian faith from a Maronite Catholic perspective." data-bilingual-ar="اطرح سؤالًا عن الكتاب المقدّس أو الإيمان المسيحي من منظور كاثوليكي ماروني.">Ask a question about Scripture or the Christian faith from a Maronite Catholic perspective.</p>
+        </div>
+      </div>
+      <div class="output-content">
+        <form id="ask-form">
+          <label for="ask-question" data-bilingual-en="Your question" data-bilingual-ar="سؤالك">Your question · سؤالك</label>
+          <div class="ask-composer">
+            <textarea id="ask-question" name="question" rows="2" maxlength="500" dir="auto" required autocomplete="off"></textarea>
+            <button class="primary-button" type="submit" data-bilingual-en="Ask" data-bilingual-ar="اسأل">Ask</button>
+          </div>
+        </form>
+        <div id="ask-examples" class="ask-examples"></div>
+        <div class="ask-model">
+          <button type="button" id="ask-model-toggle">Enable AI explanations</button>
+          <p class="ask-status" id="ask-model-status" role="status"></p>
+        </div>
+        <p class="ask-status" id="ask-status" role="status"></p>
+        <section id="ask-ai-answer" class="ask-ai-answer" aria-live="polite" hidden></section>
+        <section id="ask-results" class="ask-results" aria-labelledby="ask-source-heading" hidden>
+          <h3 id="ask-source-heading">Sources</h3>
+          <ol id="ask-sources" class="ask-sources"></ol>
+        </section>
+      </div>
+    </section>
+
     <section class="quote-strip"><span>“</span><p data-i18n="quote">Your word is a lamp to my feet and a light to my path.</p><small>PSALM 119:105 · مزمور ١١٩:١٠٥</small></section>
   </main>
   <footer class="site-footer"><a class="footer-brand" href="./">VERBUM DEI</a><p data-i18n="footer">Made to help you read, reflect and grow in faith.</p><small class="disclaimer" data-i18n="disclaimer">Scripture text is provided by Bible SuperSearch. Daily liturgical information is sourced from OLM.</small><small class="credits">Photography credits: Alexandre Bida (Public Domain) · Edgar Beltrán / The Pillar (CC BY-SA 4.0) · مصادر الصور: ألكسندر بيدا (الملكية العامة) · إدغار بلتران / ذا بيلار</small>
@@ -149,6 +182,7 @@
       <a class="side-menu-link" href="./hymns.html" style="text-decoration:none"><span class="side-menu-icon">♫</span><span><strong>Spiritual Hymns</strong><small>تراتيل روحية</small></span></a>
       <a class="side-menu-link" href="./hymns.html#today" style="text-decoration:none"><span class="side-menu-icon">✦</span><span><strong>Your Hymn Today</strong><small>ترتيلة لك اليوم</small></span></a>
       <button class="side-menu-link" data-view="gospel"><span class="side-menu-icon">✝</span><span><strong>Gospel of the Day</strong><small>إنجيل اليوم</small></span></button>
+      <button class="side-menu-link" type="button" data-open-ask><span class="side-menu-icon" aria-hidden="true">?</span><span><strong>Ask Verbum Dei</strong><small>اسأل في الإيمان</small></span></button>
       <button class="side-menu-link" data-view="verse"><span class="side-menu-icon">▤</span><span><strong>Bible & Verses</strong><small>الكتاب المقدّس والآيات</small></span></button>
       <button class="side-menu-link" data-view="reflection"><span class="side-menu-icon">✧</span><span><strong>Daily Reflection</strong><small>تأمّل اليوم</small></span></button>
       <button class="side-menu-link" data-view="saints"><span class="side-menu-icon">◉</span><span><strong>Lebanese Saints</strong><small>القدّيسون اللبنانيون</small></span></button>
@@ -183,4 +217,5 @@
 <dialog id="settingsDialog" class="settings-dialog"><form method="dialog" class="settings-form"><div class="dialog-heading"><div><p class="section-kicker" data-i18n="settingsKicker">MAKE IT YOURS</p><h2 data-i18n="settingsTitle">Settings</h2></div><button class="close-button" value="cancel" aria-label="Close">×</button></div><label for="displayLanguage" data-i18n="languageLabel">Display language</label><select id="displayLanguage"><option value="both">English + العربية</option><option value="en">English</option><option value="ar">العربية</option></select><label for="fontSize" data-i18n="fontLabel">Website text size</label><select id="fontSize"><option value="small">Small · صغير</option><option value="normal">Normal · عادي</option><option value="large">Large · كبير</option><option value="xlarge">Extra large · كبير جدًا</option></select><label for="colorTheme" data-i18n="themeLabel">Color mood</label><select id="colorTheme"><option value="midnight">Midnight & copper · منتصف الليل والنحاس</option><option value="daylight">Daylight · ضوء النهار</option></select><button class="primary-button" id="saveSettings" value="save" data-i18n="saveSettings">Save settings</button></form></dialog>
 <script src="./botData.js" defer></script><script src="./prayers.js?v=20261120-situations1" defer></script><script src="./app.js?v=20261120-situations1" defer></script><script src="./saints.js?v=20261120-saintbio1" defer></script>
 <script src="./pwa.js?v=20261120-apk3" defer></script>
+<script type="module" src="./ask/app.mjs"></script>
 </body></html>
