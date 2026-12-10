@@ -1,0 +1,162 @@
+#ask {
+  scroll-margin-top: 1.5rem;
+}
+
+.ask-composer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .75rem;
+  margin-block: .45em .7em;
+}
+
+.ask-composer textarea {
+  width: 100%;
+  min-height: 3.1em;
+  resize: vertical;
+  padding: .62em .8em;
+  border: 1px solid var(--line);
+  border-radius: .3em;
+  color: var(--paper);
+  background: var(--night);
+  font: inherit;
+  font-size: max(16px, 1em);
+}
+
+.ask-composer label,
+#ask-form > label {
+  font-weight: 700;
+}
+
+.ask-composer button {
+  min-height: 44px;
+  min-width: 5em;
+  font-size: 1em;
+}
+
+#ask button:focus-visible,
+#ask textarea:focus-visible,
+#ask a:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 3px;
+}
+
+#ask [hidden] {
+  display: none !important;
+}
+
+.ask-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45em;
+  margin-block: .5em 1em;
+}
+
+.ask-examples button,
+.ask-model button {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: .3em;
+  padding: .35em .75em;
+  background: transparent;
+  color: var(--paper);
+  font-size: .93em;
+}
+
+.ask-examples button:hover,
+.ask-model button:hover {
+  border-color: var(--copper);
+}
+
+.ask-model {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6em .85em;
+  margin-block: 1em;
+}
+
+.ask-model p, .ask-status {
+  margin: 0;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.ask-status:empty {
+  display: none;
+}
+
+.ask-ai-answer {
+  padding: 1em;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--copper);
+  margin-block: 1em;
+}
+
+.ask-ai-answer h3, .ask-results h3 {
+  margin: 0 0 .6em;
+}
+
+.ask-ai-answer p {
+  margin-block: .55em;
+}
+
+.ask-ai-answer .ask-model-note {
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.ask-results {
+  margin-block: 1.1em 0;
+}
+
+.ask-sources {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ask-sources li {
+  padding: .9em 1em;
+  border: 1px solid var(--line);
+  border-radius: .3em;
+  background: var(--night-2);
+  overflow-wrap: anywhere;
+}
+
+.ask-sources p {
+  margin: .4em 0 0;
+}
+
+.ask-sources a, .ask-ai-answer a {
+  color: var(--copper-light);
+  text-underline-offset: .18em;
+}
+
+.ask-credit {
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.ask-home-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--copper-light);
+  font-weight: 700;
+}
+
+.hero-actions:has(.ask-home-link) {
+  flex-wrap: wrap;
+  row-gap: .25em;
+}
+
+@media (max-width: 43rem) {
+  .ask-sources {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
