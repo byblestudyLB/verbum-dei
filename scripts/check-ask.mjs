@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
-import { checkedPoints, prepareEvidence } from "../ask/answer.mjs";
+import { checkedPoints, prepareEvidence, verifiedExcerpt } from "../ask/answer.mjs";
 import { createSourceLibrary, normalize } from "../ask/sources.mjs";
 
 const target = process.argv[2];
@@ -46,6 +46,8 @@ const knownPoint = { text: "Philip asks Jesus to show the Father.", source: firs
 assert.equal(checkedPoints(JSON.stringify({ points: [knownPoint] }), citationEvidence).length, 1);
 assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, source: 100 }] }), citationEvidence).length, 0);
 assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, support: "A made-up quote that is missing from the source." }] }), citationEvidence).length, 0);
+assert.equal(verifiedExcerpt("half of my goods", "I give half of my goods to the poor. Another sentence."), "I give half of my goods to the poor.");
+assert.equal(verifiedExcerpt("a hundred silver coins", "I give half of my goods to the poor."), "");
 
 console.log("Verified English and Arabic lookups, a new Bible question, a Catholic Bible book, a faith topic, and source validation.");
 
