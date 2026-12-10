@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b24">
+  <title>Ask Verbum Dei</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --night: #101b24;
+      --card: #192832;
+      --surface: #12202a;
+      --paper: #f3eee5;
+      --muted: #b8c0bb;
+      --copper: #dfb58c;
+      --line: #3d4b50;
+      font: 16px/1.65 system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--night); color: var(--paper); }
+    a { color: var(--copper); text-underline-offset: .2em; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 2px solid var(--copper);
+      outline-offset: 4px;
+    }
+    [hidden] { display: none !important; }
+
+    .site-header {
+      border-block-end: 1px solid var(--line);
+    }
+    .topbar, main {
+      width: min(100% - 2.5rem, 66rem);
+      margin-inline: auto;
+    }
+    .topbar {
+      min-height: 4.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .7rem;
+      color: var(--paper);
+      text-decoration: none;
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .19em;
+      white-space: nowrap;
+    }
+    .mark {
+      font: 2rem/1 Georgia, serif;
+      letter-spacing: -.1em;
+      color: var(--copper);
+    }
+    .languages {
+      display: flex;
+      padding: .18rem;
+      border: 1px solid var(--line);
+      border-radius: .45rem;
+      background: var(--surface);
+    }
+    .languages button {
+      min-height: 2.8rem;
+      padding: .3rem .6rem;
+      border: 0;
+      border-radius: .3rem;
+      background: transparent;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    .languages button[aria-pressed="true"] {
+      background: #35434a;
+      color: var(--paper);
+    }
+
+    main { padding-block: clamp(2.6rem, 6vw, 5rem) 4rem; }
+    .intro { max-width: 47rem; margin-block-end: 2rem; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.7rem, 7vw, 5rem);
+      line-height: 1.09;
+      letter-spacing: -.035em;
+    }
+    h2 { margin: 0; font-size: 1.65rem; line-height: 1.3; }
+    p { margin: .7rem 0 0; }
+    .intro p { color: var(--muted); font-size: 1.04rem; }
+    :lang(ar) h1, :lang(ar) h2 { letter-spacing: 0; line-height: 1.3; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+      align-items: start;
+      gap: 1.15rem;
+    }
+    .workspace, .suggestions {
+      border: 1px solid var(--line);
+      border-radius: .7rem;
+      background: var(--card);
+    }
+    .panel {
+      padding: clamp(1rem, 3vw, 1.8rem);
+    }
+    label, .source-heading { display: block; font-weight: 650; }
+    .composer {
+      display: flex;
+      gap: .55rem;
+      margin-block-start: .5rem;
+    }
+    input[type="search"] {
+      width: 100%;
+      min-width: 0;
+      min-height: 3rem;
+      padding: .55rem .75rem;
+      border: 1px solid #596568;
+      border-radius: .35rem;
+      background: var(--surface);
+      color: var(--paper);
+    }
+    input::placeholder { color: #aeb9b8; opacity: 1; }
+    .ask {
+      min-inline-size: 4.75rem;
+      padding: .5rem 1rem;
+      border: 1px solid var(--copper);
+      border-radius: .35rem;
+      background: var(--copper);
+      color: var(--night);
+      font-weight: 750;
+    }
+    .ask:hover { background: #ecc9a7; }
+    .scope { color: var(--muted); font-size: .87rem; }
+
+    .response {
+      border-block-start: 1px solid var(--line);
+      scroll-margin-block-start: 1rem;
+    }
+    .response h2:focus { outline: none; }
+    .response p { max-width: 62ch; }
+    .response p a {
+      display: inline-block;
+      margin-inline-start: .2rem;
+      font-size: .85em;
+      font-weight: 650;
+    }
+    .sources {
+      border-block-start: 1px solid var(--line);
+      margin-block-start: 1.2rem;
+      padding-block-start: .95rem;
+    }
+    .source-heading { font-size: .9rem; margin: 0; }
+    .sources ol {
+      display: grid;
+      gap: .5rem;
+      padding-inline-start: 1.45rem;
+      margin: .55rem 0 0;
+      font-size: .94rem;
+    }
+    .sources li::marker { color: var(--copper); }
+    .source-publisher { color: var(--muted); font-size: .85rem; margin-inline-start: .4rem; }
+
+    .suggestions h2 { font-size: 1.32rem; }
+    .topics { display: grid; gap: .45rem; list-style: none; padding: 0; margin: .9rem 0 0; }
+    .topic {
+      width: 100%;
+      min-height: 2.8rem;
+      padding: .55rem .7rem;
+      border: 1px solid var(--line);
+      border-radius: .35rem;
+      background: var(--surface);
+      color: var(--paper);
+      text-align: start;
+      font-size: .95rem;
+    }
+    .topic:hover, .topic[aria-pressed="true"] { border-color: var(--copper); color: var(--copper); }
+    .readings {
+      display: block;
+      margin-block-start: 1.05rem;
+      padding-block: .55rem;
+      border-block-start: 1px solid var(--line);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 47rem) {
+      main { padding-block-start: 2.5rem; }
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      .suggestions .topics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
+    }
+    @media (max-width: 24rem) {
+      .topbar, main { width: calc(100% - 1.5rem); }
+      .brand { letter-spacing: .11em; }
+      .composer { gap: .4rem; }
+      .ask { min-inline-size: auto; padding-inline: .7rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="https://byblestudyLB.github.io/verbum-dei/" dir="ltr">
+        <span class="mark" aria-hidden="true">V.</span>
+        <span lang="en">Verbum Dei</span>
+      </a>
+      <div class="languages" role="group" aria-label="Language" data-label="language">
+        <button type="button" lang="en" dir="ltr" data-language="en" aria-pressed="true">English</button>
+        <button type="button" lang="ar" dir="rtl" data-language="ar" aria-pressed="false">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1 data-text="title">Ask Verbum Dei</h1>
+      <p data-text="intro">Explore Scripture and the Christian faith from a Maronite Catholic perspective.</p>
+    </div>
+
+    <div class="layout">
+      <div class="workspace">
+        <form class="panel" id="question-form">
+          <label for="question" data-text="question">Your question</label>
+          <div class="composer">
+            <input id="question" type="search" dir="auto" maxlength="280" required autocomplete="off"
+              placeholder="What does John 14:8 mean?" aria-describedby="scope">
+            <button class="ask" type="submit" data-text="ask">Ask</button>
+          </div>
+          <p id="scope" class="scope" data-text="scope">This preview covers five source-checked topics.</p>
+        </form>
+
+        <article class="response panel" aria-labelledby="response-heading">
+          <h2 id="response-heading" tabindex="-1"></h2>
+          <div id="answer"></div>
+          <section class="sources" id="sources" aria-labelledby="source-heading" hidden>
+            <h3 class="source-heading" id="source-heading" data-text="sources">Sources</h3>
+            <ol id="source-list"></ol>
+          </section>
+        </article>
+      </div>
+
+      <aside class="suggestions panel" aria-labelledby="suggestion-heading">
+        <h2 id="suggestion-heading" data-text="suggestions">Try a question</h2>
+        <ul class="topics" id="example-topics"></ul>
+        <a class="readings" data-text="readings" href="https://olm.org.lb/en/liturgical-calendar"
+           target="_blank" rel="noopener noreferrer">Maronite daily readings</a>
+      </aside>
+    </div>
+    <noscript>Turn on JavaScript to try this preview. لتجربة هذه الصفحة، فعّل JavaScript.</noscript>
+  </main>
+
+  <script>
+    const copy = {
+      en: {
+        title: "Ask Verbum Dei",
+        intro: "Explore Scripture and the Christian faith from a Maronite Catholic perspective.",
+        language: "Language",
+        question: "Your question",
+        ask: "Ask",
+        scope: "This preview covers five source-checked topics.",
+        suggestions: "Try a question",
+        sources: "Sources",
+        readings: "Maronite daily readings",
+        related: "Related questions",
+        choose: "Open a question to read the answer and sources.",
+        unavailable: "No verified answer for this question",
+        tryAnother: "This preview covers the questions in the sample list. You can also try a verse reference.",
+        empty: "Enter a question or choose a sample.",
+        source: "Source"
+      },
+      ar: {
+        title: "اسأل في الإيمان",
+        intro: "تعرّف إلى الكتاب المقدّس والإيمان المسيحي من منظور كاثوليكي ماروني.",
+        language: "اللغة",
+        question: "سؤالك",
+        ask: "اسأل",
+        scope: "تضمّ هذه النسخة التجريبية خمسة مواضيع راجعناها بالرجوع إلى المصادر.",
+        suggestions: "جرّب سؤالًا",
+        sources: "المصادر",
+        readings: "القراءات المارونية اليومية",
+        related: "أسئلة ذات صلة",
+        choose: "اختر سؤالًا لقراءة الجواب ومصادره.",
+        unavailable: "لم نجد جوابًا موثّقًا لهذا السؤال",
+        tryAnother: "جرّب أحد الأسئلة المقترحة أو أدخل مرجعًا من الكتاب المقدّس.",
+        empty: "اكتب سؤالًا أو اختر أحد الأسئلة المقترحة.",
+        source: "المصدر"
+      }
+    };
+
+    function bible(chapter, en, ar) {
+      return {
+        title: { en, ar },
+        publisher: { en: "World English Bible (Catholic)", ar: "ترجمة فان دايك" },
+        url: {
+          en: "https://ebible.org/eng-web-c/" + chapter + ".htm",
+          ar: "https://ebible.org/arb-vd/" + chapter + ".htm"
+        }
+      };
+    }
+
+    function catechism(section, url) {
+      return {
+        title: {
+          en: "Catechism of the Catholic Church §" + section,
+          ar: "التعليم المسيحي للكنيسة الكاثوليكية، الفقرة " + section
+        },
+        publisher: { en: "Vatican", ar: "الفاتيكان (بالإنكليزية)" },
+        url: { en: url, ar: url }
+      };
+    }
+
+    const topics = [
+      {
+        id: "john",
+        label: { en: "John 14:8", ar: "يوحنّا ١٤:٨" },
+        question: { en: "What does John 14:8 mean?", ar: "ما معنى يوحنّا ١٤:٨؟" },
+        aliases: ["John 14:8–10", "Explain John 14:8", "Jn 14:8", "Jn 14:8–10", "يو ١٤:٨", "يوحنا ١٤:٨–١٠", "شرح يوحنا ١٤:٨", "شو يعني يوحنا ١٤:٨"],
+        keywords: ["John 14:8", "Jn 14:8", "يوحنا ١٤:٨", "يو ١٤:٨", "أرنا الآب", "show us the Father"],
+        parts: [
+          {
+            en: "Philip asks Jesus to show the disciples the Father. In the next verses, Jesus answers that whoever has seen him has seen the Father, and points to the Father at work in him.",
+            ar: "يطلب فيلبّس من يسوع أن يُري التلاميذ الآب. وفي الآيتين التاليتين، يجيبه يسوع بأنّ من رآه فقد رأى الآب، ويبيّن له أنّ الآب يعمل فيه.",
+            source: bible("JHN14", "John 14:8–10", "يوحنّا ١٤:٨–١٠")
+          },
+          {
+            en: "The Catechism explains that Jesus reveals the Father through his whole life, including his words and actions. When we look at how Jesus speaks and acts, we learn what the Father is like.",
+            ar: "يشرح التعليم المسيحي أنّ يسوع يكشف لنا الآب بحياته كلّها، بما فيها أقواله وأعماله. فعندما نتأمّل كيف يتكلّم يسوع ويعمل، نتعرّف إلى الآب.",
+            source: catechism("516", "https://www.vatican.va/archive/ENG0015/__P1L.HTM")
+          }
+        ]
+      },
+      {
+        id: "eucharist",
+        label: { en: "The Eucharist", ar: "الإفخارستيّا" },
+        question: { en: "What is the Eucharist?", ar: "ما هي الإفخارستيّا؟" },
+        aliases: ["What is Holy Communion?", "Explain the Eucharist", "What is Eucharist?", "ما معنى الإفخارستيا", "شو هي الإفخارستيا"],
+        keywords: ["Eucharist", "Holy Communion", "1 Corinthians 11:23", "الإفخارستيا", "المناولة المقدسة", "القربان المقدس"],
+        parts: [
+          {
+            en: "At the Last Supper, Jesus gave his disciples bread and the cup. He spoke of his body and blood and asked them to do this in memory of him.",
+            ar: "في العشاء الأخير، أعطى يسوع تلاميذه الخبز والكأس. تكلّم عن جسده ودمه وطلب منهم أن يصنعوا ذلك لذكره.",
+            source: bible("1CO11", "1 Corinthians 11:23–26", "١ كورنثوس ١١:٢٣–٢٦")
+          },
+          {
+            en: "The Catholic Church teaches that through consecration the bread and wine become Christ’s body and blood. Under the appearances of bread and wine, Jesus himself is truly present.",
+            ar: "تعلّم الكنيسة الكاثوليكية أنّ الخبز والخمر يصيران جسد المسيح ودمه بالتقديس. ويكون يسوع نفسه حاضرًا حقًّا تحت مظهر الخبز والخمر.",
+            source: catechism("1413", "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/in_brief.html")
+          }
+        ]
+      },
+      {
+        id: "saints",
+        label: { en: "The prayers of the saints", ar: "شفاعة القدّيسين" },
+        question: { en: "Why do Catholics ask saints to pray for them?", ar: "لماذا يطلب الكاثوليك شفاعة القدّيسين؟" },
+        aliases: ["Why do Catholics pray to saints?", "Why ask saints to pray for us?", "What is the intercession of saints?", "ما معنى شفاعة القديسين", "ليش منطلب شفاعة القديسين"],
+        keywords: ["saints", "saint intercession", "شفاعة", "القديسين", "قديسين"],
+        parts: [
+          {
+            en: "Catholics believe that the saints in heaven are united to Christ and continue to pray for us to the Father.",
+            ar: "يؤمن الكاثوليك بأنّ القدّيسين في السماء متّحدون بالمسيح ويواصلون الصلاة من أجلنا إلى الآب.",
+            source: catechism("956", "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.index.html")
+          },
+          {
+            en: "When Catholics ask for a saint’s intercession, they are asking that saint to pray for them, much as they would ask a friend to pray.",
+            ar: "عندما يطلب الكاثوليك شفاعة أحد القدّيسين، فهم يطلبون منه أن يصلّي من أجلهم، كما يطلبون من صديق أن يصلّي لأجلهم.",
+            source: catechism("2683", "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_3/guides_for_prayer.html")
+          }
+        ]
+      },
+      {
+        id: "prodigal",
+        label: { en: "The Prodigal Son", ar: "الابن الضالّ" },
+        question: { en: "What does the Prodigal Son teach us?", ar: "ماذا يعلّمنا مثل الابن الضالّ؟" },
+        aliases: ["Explain the Prodigal Son", "Luke 15:11–32", "Meaning of the Prodigal Son", "لوقا ١٥:١١–٣٢", "شرح مثل الابن الضال", "شو بيعلمنا مثل الإبن الضال"],
+        keywords: ["prodigal son", "Luke 15:11", "ابن الضال", "الابن الضال", "لوقا ١٥:١١"],
+        parts: [
+          {
+            en: "In Jesus’ parable, the younger son leaves home, loses what his father gave him, and decides to return and admit his wrongdoing. His father sees him from a distance, runs to welcome him, and celebrates his return.",
+            ar: "في مثل يسوع، يترك الابن الأصغر بيت أبيه ويبدّد ما أعطاه إيّاه، ثمّ يقرّر الرجوع والاعتراف بخطئه. يراه أبوه من بعيد، فيركض للقائه ويفرح بعودته.",
+            source: bible("LUK15", "Luke 15:11–32", "لوقا ١٥:١١–٣٢")
+          },
+          {
+            en: "The Catechism places the merciful father at the center of the story. The son’s journey pictures repentance, and his welcome shows God’s joy when someone returns to him.",
+            ar: "يضع التعليم المسيحي الأب الرحيم في قلب المثل. فرجوع الابن يصوّر التوبة، واستقبال أبيه له يُظهر فرح الله بعودة الإنسان إليه.",
+            source: catechism("1439", "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html")
+          }
+        ]
+      },
+      {
+        id: "prayer",
+        label: { en: "The Lord’s Prayer", ar: "الصلاة الربّيّة" },
+        question: { en: "How did Jesus teach us to pray?", ar: "كيف علّمنا يسوع أن نصلّي؟" },
+        aliases: ["Explain the Lord’s Prayer", "What is the Our Father?", "Matthew 6:9–13", "متّى ٦:٩–١٣", "ما هي الصلاة الربّية", "شو يعني صلاة أبانا"],
+        keywords: ["Lord's Prayer", "Lords Prayer", "Our Father", "Matthew 6:9", "أبانا", "الصلاة الربّيّة", "متى ٦:٩"],
+        parts: [
+          {
+            en: "Jesus teaches his disciples the Our Father. We pray for the Father’s name to be honored, his kingdom to come, and his will to be done. We ask for what we need each day, for forgiveness as we forgive others, and for help in temptation and protection from evil.",
+            ar: "يعلّم يسوع تلاميذه صلاة «أبانا». نصلّي ليتقدّس اسم الآب ويأتي ملكوته وتتمّ مشيئته. ونطلب ما نحتاج إليه كلّ يوم، وأن يغفر لنا كما نغفر لغيرنا، وأن يعيننا في التجربة وينجّينا من الشرّ.",
+            source: bible("MAT06", "Matthew 6:9–13", "متّى ٦:٩–١٣")
+          },
+          {
+            en: "The Catechism calls the Our Father the fundamental Christian prayer and notes that the Church’s liturgical tradition has kept the wording from Matthew.",
+            ar: "يصف التعليم المسيحي «أبانا» بأنّها الصلاة المسيحيّة الأساسيّة، ويذكر أنّ التقليد الليتورجي للكنيسة احتفظ بصيغتها الواردة في إنجيل متّى.",
+            source: catechism("2759", "https://www.vatican.va/content/catechism/en/part_four/section_two.index.html")
+          }
+        ]
+      }
+    ];
+
+    const form = document.getElementById("question-form");
+    const input = document.getElementById("question");
+    const heading = document.getElementById("response-heading");
+    const answer = document.getElementById("answer");
+    const sources = document.getElementById("sources");
+    const sourceList = document.getElementById("source-list");
+    const exampleTopics = document.getElementById("example-topics");
+    const languageButtons = document.querySelectorAll("[data-language]");
+
+    let locale = "en";
+    let result = { topic: topics[0] };
+    let filledTopic = null;
+
+    function normalize(text) {
+      return text.toLowerCase()
+        .normalize("NFKD")
+        .replace(/[\p{M}\u0640]/gu, "")
+        .replace(/[٠-٩]/g, digit => String("٠١٢٣٤٥٦٧٨٩".indexOf(digit)))
+        .replace(/[۰-۹]/g, digit => String("۰۱۲۳۴۵۶۷۸۹".indexOf(digit)))
+        .replace(/ى/g, "ي")
+        .replace(/ة/g, "ه")
+        .replace(/['’]/g, "")
+        .replace(/\p{L}(?=\p{N})|\p{N}(?=\p{L})/gu, "$& ")
+        .replace(/[^\p{L}\p{N}]+/gu, " ")
+        .trim();
+    }
+
+    function findTopic(question) {
+      const key = normalize(question);
+      if (!key) return { empty: !question.trim() };
+      const exact = topics.find(topic =>
+        [topic.question.en, topic.question.ar, topic.label.en, topic.label.ar, ...topic.aliases]
+          .some(phrase => normalize(phrase) === key)
+      );
+      if (exact) return { topic: exact };
+      const candidates = topics.filter(topic =>
+        topic.keywords.some(keyword => (" " + key + " ").includes(" " + normalize(keyword) + " "))
+      );
+      return { candidates };
+    }
+
+    function makeLink(source, label) {
+      const link = document.createElement("a");
+      link.href = source.url[locale];
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = label;
+      return link;
+    }
+
+    function renderTopicList(list, entries, showFullQuestion) {
+      list.replaceChildren();
+      for (const topic of entries) {
+        const item = document.createElement("li");
+        const button = document.createElement("button");
+        button.className = "topic";
+        button.type = "button";
+        button.textContent = (showFullQuestion ? topic.question : topic.label)[locale];
+        button.setAttribute("aria-pressed", String(result.topic?.id === topic.id));
+        button.addEventListener("click", () => {
+          filledTopic = topic;
+          input.value = topic.question[locale];
+          showResult({ topic }, true);
+        });
+        item.append(button);
+        list.append(item);
+      }
+    }
+
+    function renderResult() {
+      const words = copy[locale];
+      answer.replaceChildren();
+      sourceList.replaceChildren();
+      sources.hidden = !result.topic;
+      if (result.topic) {
+        heading.textContent = result.topic.question[locale];
+        for (const [index, part] of result.topic.parts.entries()) {
+          const number = new Intl.NumberFormat(locale === "ar" ? "ar-u-nu-arab" : "en").format(index + 1);
+          const citation = makeLink(part.source, "[" + number + "]");
+          citation.setAttribute("aria-label", words.source + " " + number + " · " + part.source.title[locale]);
+          const paragraph = document.createElement("p");
+          paragraph.append(part[locale], " ", citation);
+          answer.append(paragraph);
+
+          const item = document.createElement("li");
+          const publisher = document.createElement("span");
+          publisher.className = "source-publisher";
+          publisher.textContent = part.source.publisher[locale];
+          item.append(makeLink(part.source, part.source.title[locale]), " ", publisher);
+          sourceList.append(item);
+        }
+      } else {
+        const message = document.createElement("p");
+        if (result.candidates?.length) {
+          heading.textContent = words.related;
+          message.textContent = words.choose;
+          const list = document.createElement("ul");
+          list.className = "topics";
+          renderTopicList(list, result.candidates, true);
+          answer.append(message, list);
+        } else {
+          heading.textContent = result.empty ? words.question : words.unavailable;
+          message.textContent = result.empty ? words.empty : words.tryAnother;
+          answer.append(message);
+        }
+      }
+      renderTopicList(exampleTopics, topics, false);
+    }
+
+    function showResult(nextResult, focus) {
+      result = nextResult;
+      renderResult();
+      if (focus) {
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView({ block: "nearest" });
+      }
+    }
+
+    function setLanguage(language) {
+      locale = language;
+      const words = copy[locale];
+      const root = document.documentElement;
+      root.lang = locale;
+      root.dir = locale === "ar" ? "rtl" : "ltr";
+      document.title = words.title;
+      document.querySelectorAll("[data-text]").forEach(node => {
+        node.textContent = words[node.dataset.text];
+      });
+      document.querySelector("[data-label='language']").setAttribute("aria-label", words.language);
+      document.querySelector(".readings").href = "https://olm.org.lb/" + locale + "/liturgical-calendar";
+      languageButtons.forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.language === locale));
+      });
+      input.placeholder = topics[0].question[locale];
+      if (filledTopic) input.value = filledTopic.question[locale];
+      renderResult();
+    }
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      showResult(findTopic(input.value), true);
+    });
+    input.addEventListener("input", () => { filledTopic = null; });
+    languageButtons.forEach(button => {
+      button.addEventListener("click", () => setLanguage(button.dataset.language));
+    });
+    setLanguage("en");
+  </script>
+</body>
+</html>
