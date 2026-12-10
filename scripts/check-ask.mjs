@@ -48,6 +48,7 @@ assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, source: 10
 assert.equal(checkedPoints(JSON.stringify({ points: [{ ...knownPoint, support: "A made-up quote that is missing from the source." }] }), citationEvidence).length, 0);
 assert.equal(verifiedExcerpt("half of my goods", "I give half of my goods to the poor. Another sentence."), "I give half of my goods to the poor.");
 assert.equal(verifiedExcerpt("a hundred silver coins", "I give half of my goods to the poor."), "");
+assert.equal(verifiedExcerpt("ارنا الاب", "أَرِنَا ٱلْآبَ وَكَفَانَا."), "أَرِنَا ٱلْآبَ وَكَفَانَا.");
 
 console.log("Verified English and Arabic lookups, a new Bible question, a Catholic Bible book, a faith topic, and source validation.");
 
