@@ -264,8 +264,8 @@ jobs:
       - name: Restore public-domain Bible sources for Ask Verbum Dei
         uses: actions/cache@v4
         with:
-          path: ~/.cache/verbum-ask-bible-v1
-          key: verbum-ask-bible-v1
+          path: ~/.cache/verbum-ask-bible-v2
+          key: verbum-ask-bible-v2
 
       - name: Build and test Ask Verbum Dei
         run: |
@@ -410,14 +410,14 @@ jobs:
             if curl -fsSL --max-time 20 "$base/?verify=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o /tmp/ask-home.html &&
                grep -Fq 'id="ask-form"' /tmp/ask-home.html &&
                grep -Fq 'href="#ask"' /tmp/ask-home.html &&
-               grep -Fq 'src="./ask/app.mjs?v=5"' /tmp/ask-home.html &&
+               grep -Fq 'src="./ask/app.mjs?v=6"' /tmp/ask-home.html &&
                grep -Fq 'id="ask-answer-language"' /tmp/ask-home.html &&
                grep -Fq '<strong>Ask Verbum Dei AI</strong>' /tmp/ask-home.html &&
                curl -fsSL --max-time 20 "$base/ask/app.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-app.mjs &&
                grep -Fq 'createSourceLibrary' /tmp/ask-app.mjs &&
-               grep -Fq 'Best matching passage' /tmp/ask-app.mjs &&
+               grep -Fq 'I couldn’t verify an answer' /tmp/ask-app.mjs &&
                curl -fsSL --max-time 20 "$base/ask/model-worker.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-model.mjs &&
-               grep -Fq 'loadExtractor' /tmp/ask-model.mjs &&
+               grep -Fq 'supportedSpan' /tmp/ask-model.mjs &&
                curl -fsSL --max-time 20 "$base/ask.html?verify=$GITHUB_RUN_ID" -o /tmp/ask-redirect.html &&
                grep -Fq 'url=./#ask' /tmp/ask-redirect.html &&
                node scripts/check-ask.mjs "$base/ask/"; then
