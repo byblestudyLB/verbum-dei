@@ -261,6 +261,23 @@ jobs:
           echo "Could not verify complete OLM readings for today after 4 attempts."
           exit 1
 
+      - name: Restore public-domain Bible archives for Ask Verbum Dei
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/verbum-ask-bible-v1
+          key: verbum-ask-bible-v1
+
+      - name: Build and test Ask Verbum Dei
+        run: |
+          mkdir -p _site/ask/vendor
+          cp ask/*.mjs ask/*.json ask/style.css _site/ask/
+          python3 scripts/prepare-ask-bible.py _site/ask
+          npm pack @mlc-ai/web-llm@0.2.89 --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
+          tar -xOzf "$RUNNER_TEMP/mlc-ai-web-llm-0.2.89.tgz" package/lib/index.js > _site/ask/vendor/web-llm.mjs
+          test -s _site/ask/vendor/web-llm.mjs
+          node --check _site/ask/vendor/web-llm.mjs
+          node scripts/check-ask.mjs _site/ask
+
       - name: Save today's explanation so later visitors reuse it
         run: |
           if [ -f data/gospel-explanation.json ]; then
@@ -377,13 +394,19 @@ jobs:
           exit 1
 
 
-      - name: Verify live Ask Verbum Dei preview
+      - name: Verify live Ask Verbum Dei section
         run: |
+          base="https://byblestudylb.github.io/verbum-dei"
           for attempt in {1..8}; do
-            if curl -fsSL --max-time 20 "https://byblestudylb.github.io/verbum-dei/ask.html?verify=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" -o /tmp/ask-live.html &&
-               grep -Fq '<title>Ask Verbum Dei</title>' /tmp/ask-live.html &&
-               grep -Fq 'id="question-form"' /tmp/ask-live.html; then
-              echo "Verified live Ask Verbum Dei preview."
+            if curl -fsSL --max-time 20 "$base/?verify=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o /tmp/ask-home.html &&
+               grep -Fq 'id="ask-form"' /tmp/ask-home.html &&
+               grep -Fq 'href="#ask"' /tmp/ask-home.html &&
+               curl -fsSL --max-time 20 "$base/ask/app.mjs?verify=$GITHUB_RUN_ID" -o /tmp/ask-app.mjs &&
+               grep -Fq 'createSourceLibrary' /tmp/ask-app.mjs &&
+               curl -fsSL --max-time 20 "$base/ask.html?verify=$GITHUB_RUN_ID" -o /tmp/ask-redirect.html &&
+               grep -Fq 'url=./#ask' /tmp/ask-redirect.html &&
+               node scripts/check-ask.mjs "$base/ask/"; then
+              echo "Verified live Ask Verbum Dei on the homepage and source lookups in both languages."
               exit 0
             fi
             sleep 15
