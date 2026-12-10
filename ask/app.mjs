@@ -10,19 +10,21 @@ const COPY = {
     partial: "I found some references. Check the spelling or verse numbers of any that are missing.",
     missingDaily: "Today’s Maronite reading isn’t available yet. You can check the OLM calendar.",
     sourceFailure: "The sources couldn’t load. Please try again.",
-    enable: "Enable AI explanations",
+    enable: "Enable AI answers",
     cancel: "Cancel AI",
-    off: "First use downloads a model. AI runs on this device.",
-    noGpu: "This browser can search the sources. AI explanations need a browser with WebGPU.",
+    off: "First use downloads a large model. AI runs on this device.",
+    modelUnavailable: "This browser can search the sources. The AI model needs WebAssembly and web workers.",
     loading: "Preparing the AI model…",
     loadingPercent: "Preparing the AI model",
-    ready: "AI explanations are ready on this device.",
+    loadingFallback: "Preparing the compatible AI model",
+    ready: "AI answers are ready on this device.",
     explaining: "Writing an explanation from the sources…",
     unsupported: "The AI couldn’t produce a supported explanation. You can read the sources below.",
     modelError: "The AI model couldn’t start on this device. You can still read the sources below.",
     answerError: "The AI explanation couldn’t load. You can still read the sources below.",
     citations: "Sources",
     ai: "AI explanation",
+    excerpt: "AI-selected answer from the source",
     aiNote: "Check the source links for the wording and context.",
     olm: "Open the OLM calendar",
     samples: ["Explain John 14:8", "Why do Catholics pray to saints?", "What is today’s Gospel?"]
@@ -36,12 +38,13 @@ const COPY = {
     partial: "وجدت بعض المراجع. تحقّق من كتابة المراجع الناقصة وأرقام آياتها.",
     missingDaily: "قراءة اليوم المارونيّة غير متاحة بعد. يمكنك الرجوع إلى الروزنامة الليتورجيّة.",
     sourceFailure: "تعذّر تحميل المصادر. حاول مرّة أخرى.",
-    enable: "فعّل الشرح بالذكاء الاصطناعي",
+    enable: "فعّل الأجوبة بالذكاء الاصطناعي",
     cancel: "أوقف الذكاء الاصطناعي",
     off: "يُنزَّل النموذج عند الاستخدام الأوّل ويعمل على جهازك.",
-    noGpu: "يمكنك البحث في المصادر. يحتاج الشرح إلى متصفّح يدعم WebGPU.",
+    modelUnavailable: "يمكنك البحث في المصادر. يحتاج نموذج الذكاء الاصطناعي إلى متصفّح يدعم WebAssembly.",
     loading: "جارٍ إعداد نموذج الذكاء الاصطناعي…",
     loadingPercent: "جارٍ إعداد نموذج الذكاء الاصطناعي",
+    loadingFallback: "جارٍ إعداد نموذج ذكاء اصطناعي متوافق",
     ready: "الشرح بالذكاء الاصطناعي جاهز على جهازك.",
     explaining: "جارٍ كتابة شرح يستند إلى المصادر…",
     unsupported: "تعذّر إعداد شرح تدعمه المصادر. يمكنك قراءة المصادر أدناه.",
@@ -49,6 +52,7 @@ const COPY = {
     answerError: "تعذّر تحميل الشرح. يمكنك قراءة المصادر أدناه.",
     citations: "المصادر",
     ai: "شرح بالذكاء الاصطناعي",
+    excerpt: "جواب اختاره الذكاء الاصطناعي من المصدر",
     aiNote: "راجع النصّ والسياق في روابط المصادر.",
     olm: "افتح الروزنامة الليتورجيّة",
     samples: ["اشرح يوحنّا ١٤:٨", "لماذا نطلب شفاعة القدّيسين؟", "ما هو إنجيل اليوم؟"]
@@ -76,6 +80,7 @@ let ready = false;
 let busy = false;
 let modelMessage = "off";
 let percent = null;
+const canRunAI = Boolean(window.Worker && window.WebAssembly);
 
 function interfaceLanguage() {
   return document.documentElement.lang === "ar" ? "ar" : "en";
@@ -93,7 +98,7 @@ function updateModelStatus(message, progress = null) {
   const copy = COPY[interfaceLanguage()];
   modelStatus.textContent = percent === null ? copy[modelMessage] : copy.loadingPercent + " " + percent + "%";
   modelToggle.textContent = worker ? copy.cancel : copy.enable;
-  modelToggle.disabled = !navigator.gpu || !window.Worker;
+  modelToggle.disabled = !canRunAI;
 }
 
 function linkTo(url, label) {
@@ -132,13 +137,13 @@ function renderSources(sources, language, message) {
   results.hidden = sources.length === 0;
 }
 
-function renderAnswer(points) {
+function renderAnswer(points, extracted) {
   if (!points.length) {
     updateModelStatus("unsupported");
     return;
   }
   const copy = COPY[current.language];
-  aiAnswer.replaceChildren(node("h3", copy.ai));
+  aiAnswer.replaceChildren(node("h3", extracted ? copy.excerpt : copy.ai));
   aiAnswer.lang = current.language;
   aiAnswer.dir = current.language === "ar" ? "rtl" : "ltr";
   for (const point of points) {
@@ -183,7 +188,9 @@ modelToggle.addEventListener("click", () => {
       if (worker !== instance) return;
       if (data.type === "progress") {
         const fraction = Number.isFinite(data.fraction) ? data.fraction : 0;
-        updateModelStatus("loading", Math.round(100 * Math.min(1, Math.max(0, fraction))));
+        updateModelStatus(data.cpu ? "loadingFallback" : "loading", Math.round(100 * Math.min(1, Math.max(0, fraction))));
+      } else if (data.type === "extraction-mode") {
+        updateModelStatus("loadingFallback");
       } else if (data.type === "ready") {
         ready = true;
         updateModelStatus("ready");
@@ -194,11 +201,12 @@ modelToggle.addEventListener("click", () => {
           updateModelStatus("ready");
           maybeExplain();
         } else if (data.type === "answer") {
-          renderAnswer(data.points);
+          renderAnswer(data.points, data.extracted);
         } else {
           updateModelStatus("answerError");
         }
       } else if (data.type === "error") {
+        console.error("Ask Verbum Dei model:", data.message);
         stopModel("modelError");
       }
     });
@@ -268,7 +276,7 @@ for (const button of document.querySelectorAll("[data-open-ask]")) {
   });
 }
 
-if (!navigator.gpu || !window.Worker) modelMessage = "noGpu";
+if (!canRunAI) modelMessage = "modelUnavailable";
 updateLanguage();
 new MutationObserver(updateLanguage).observe(document.documentElement, {
   attributes: true,
