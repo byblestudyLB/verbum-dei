@@ -91,7 +91,7 @@ function loadJSON(url) {
 
 export function createSourceLibrary({
   booksUrl = new URL("./books.json", import.meta.url),
-  teachingsUrl = new URL("./teachings.json", import.meta.url),
+  teachingsUrl = new URL("./teachings.json?v=2", import.meta.url),
   readingsUrl = new URL("../data/daily-readings.json", import.meta.url),
   bibleUrl = language => new URL("./bible-" + language + "-verses.json", import.meta.url),
   read = loadJSON,
@@ -134,7 +134,8 @@ export function createSourceLibrary({
       }
     }
 
-    const entries = matchTeachings(normalized, teachings);
+    const reviewed = teachings.find(entry => entry.questions?.some(value => normalize(value) === normalized));
+    const entries = reviewed ? [reviewed] : matchTeachings(normalized, teachings);
     const bible = await loadBible(language);
     const sources = [];
     let unknownReference = false;
@@ -163,7 +164,7 @@ export function createSourceLibrary({
         )))) continue;
       sources.push(teachingEvidence(entry, language));
       if (!references.length) {
-        for (const passage of (entry.passages ?? []).slice(0, 2)) {
+        for (const passage of (entry.passages ?? []).slice(0, 3)) {
           const [reference] = parser.parse(passage);
           if (reference) sources.push(...passagesFor(reference, bible, parser.names, language));
         }
@@ -184,7 +185,12 @@ export function createSourceLibrary({
     }
 
     const distinct = [...new Map(sources.map(source => [source.key, source])).values()];
-    return { sources: distinct.slice(0, 5), status: distinct.length ? "found" : "no-sources", unknownReference };
+    return {
+      sources: distinct.slice(0, 5),
+      status: distinct.length ? "found" : "no-sources",
+      unknownReference,
+      reviewedAnswer: Boolean(reviewed)
+    };
   }
 
   return { find };
@@ -193,7 +199,7 @@ export function createSourceLibrary({
 function matchTeachings(normalized, entries) {
   const queryWords = new Set(words(normalized));
   return entries.map(entry => {
-    const rank = Math.max(0, ...entry.terms.map(term => {
+    const rank = Math.max(0, ...(entry.terms ?? []).map(term => {
       const phrase = normalize(term);
       if ((" " + normalized + " ").includes(" " + phrase + " ")) return 4 + phrase.split(" ").length * 2;
       const tokens = words(phrase);
