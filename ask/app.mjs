@@ -1,4 +1,4 @@
-import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=5";
+import { createSourceLibrary, questionLanguage } from "./sources.mjs?v=6";
 
 const COPY = {
   en: {
@@ -18,15 +18,14 @@ const COPY = {
     loadingPercent: "Preparing the AI model",
     loadingFallback: "Preparing the compatible AI model",
     ready: "AI answers are ready on this device.",
-    explaining: "Writing an explanation from the sources…",
-    unsupported: "You can check the matching passage or answer below.",
+    explaining: "Checking the sources for an answer…",
+    unsupported: "I couldn’t verify an answer. You can read the related sources below.",
     modelError: "The model couldn’t start. Ask still works with the linked sources.",
-    answerError: "The AI explanation couldn’t load. The cited result is below.",
+    answerError: "The AI couldn’t check the answer. The related sources are below.",
     citations: "Sources",
-    ai: "AI explanation",
     excerpt: "AI-selected answer from the source",
     sourceAnswer: "From the sources",
-    matchingPassage: "Best matching passage",
+    matchingPassage: "Related passage",
     aiNote: "Check the source links for the wording and context.",
     olm: "Open the OLM calendar",
     samples: ["Explain John 14:8", "Why do Catholics pray to saints?", "What is today’s Gospel?"]
@@ -48,12 +47,11 @@ const COPY = {
     loadingPercent: "جارٍ إعداد نموذج الذكاء الاصطناعي",
     loadingFallback: "جارٍ إعداد نموذج ذكاء اصطناعي متوافق",
     ready: "الشرح بالذكاء الاصطناعي جاهز على جهازك.",
-    explaining: "جارٍ كتابة شرح يستند إلى المصادر…",
-    unsupported: "يمكنك قراءة المقطع أو الجواب الموثّق أدناه.",
+    explaining: "جارٍ التحقّق من الجواب في المصادر…",
+    unsupported: "لم أستطع التحقّق من جواب. يمكنك مراجعة المصادر ذات الصلة أدناه.",
     modelError: "تعذّر تشغيل النموذج. يمكنك طرح أسئلتك وقراءة المصادر.",
-    answerError: "تعذّر تحميل الشرح. يمكنك قراءة النتيجة الموثّقة أدناه.",
+    answerError: "تعذّر التحقّق من الجواب. يمكنك مراجعة المصادر ذات الصلة أدناه.",
     citations: "المصادر",
-    ai: "شرح بالذكاء الاصطناعي",
     excerpt: "جواب اختاره الذكاء الاصطناعي من المصدر",
     sourceAnswer: "الجواب من المصادر",
     matchingPassage: "المقطع الأقرب إلى سؤالك",
@@ -162,13 +160,13 @@ function showAnswer(points, title) {
   aiAnswer.hidden = false;
 }
 
-function renderAnswer(points, extracted) {
+function renderAnswer(points) {
   if (!points.length) {
     updateModelStatus("unsupported");
     return;
   }
   const copy = COPY[current.language];
-  showAnswer(points, extracted ? copy.excerpt : copy.ai);
+  showAnswer(points, copy.excerpt);
   const note = node("p", copy.aiNote);
   note.className = "ask-model-note";
   aiAnswer.append(note);
@@ -196,7 +194,7 @@ modelToggle.addEventListener("click", () => {
     return;
   }
   try {
-    const instance = new Worker(new URL("./model-worker.mjs?v=3", import.meta.url), { type: "module" });
+    const instance = new Worker(new URL("./model-worker.mjs?v=6", import.meta.url), { type: "module" });
     worker = instance;
     updateModelStatus("loading");
     instance.addEventListener("error", () => { if (worker === instance) stopModel("modelError"); });
@@ -217,7 +215,7 @@ modelToggle.addEventListener("click", () => {
           updateModelStatus("ready");
           maybeExplain();
         } else if (data.type === "answer") {
-          renderAnswer(data.points, data.extracted);
+          renderAnswer(data.points);
         } else {
           updateModelStatus("answerError");
         }
