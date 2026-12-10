@@ -12,7 +12,7 @@ export function normalize(value) {
     .replace(/[\p{M}\u0640]/gu, "")
     .replace(/[٠-٩]/g, digit => String("٠١٢٣٤٥٦٧٨٩".indexOf(digit)))
     .replace(/[۰-۹]/g, digit => String("۰۱۲۳۴۵۶۷۸۹".indexOf(digit)))
-    .replace(/ى/g, "ي").replace(/ة/g, "ه")
+    .replace(/ٱ/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
     .replace(/['’]/g, "")
     .replace(/\p{L}(?=\p{N})|\p{N}(?=\p{L})/gu, "$& ")
     .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
