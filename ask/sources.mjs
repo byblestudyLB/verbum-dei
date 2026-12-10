@@ -79,7 +79,31 @@ export function createReferenceParser(rows) {
       to: to === undefined ? null : Number(to)
     })).filter(reference => reference.book);
   }
-  return { names, parse };
+  return { names, parse, withoutReferences: text => refText(text).replace(pattern, " ") };
+}
+
+const explanationRequests = new Set([
+  "", "explain", "please explain", "explain verse", "explain the verse", "explain to me",
+  "what does mean", "what does the verse mean", "what does mean in context", "what is the meaning of",
+  "meaning", "meaning of", "اشرح", "اشرح لي", "اشرحلي", "اشرح الايه", "فسر", "فسر لي", "شرح", "تفسير", "بدي شرح",
+  "ما معني", "ما معني الايه", "ما هو معني", "ما تفسير", "شو يعني", "شو معنا", "ماذا يعني", "ماذا تعني"
+]);
+
+function referenceKey({ book, chapter, from, endChapter, to }) {
+  return [book, chapter, from, endChapter, to].join(":");
+}
+
+function indexExplanations(entries, parser) {
+  const questions = new Map();
+  const references = new Map();
+  for (const entry of entries) {
+    for (const question of entry.questions ?? []) questions.set(normalize(question), entry);
+    for (const text of entry.references ?? []) {
+      const [reference] = parser.parse(text);
+      if (reference) references.set(referenceKey(reference), entry);
+    }
+  }
+  return { questions, references };
 }
 
 function loadJSON(url) {
@@ -91,7 +115,8 @@ function loadJSON(url) {
 
 export function createSourceLibrary({
   booksUrl = new URL("./books.json", import.meta.url),
-  teachingsUrl = new URL("./teachings.json?v=2", import.meta.url),
+  teachingsUrl = new URL("./teachings.json?v=3", import.meta.url),
+  explanationsUrl = new URL("./explanations.json?v=1", import.meta.url),
   readingsUrl = new URL("../data/daily-readings.json", import.meta.url),
   bibleUrl = language => new URL("./bible-" + language + "-verses.json", import.meta.url),
   read = loadJSON,
@@ -102,8 +127,11 @@ export function createSourceLibrary({
 
   function loadMetadata() {
     if (!metadata) {
-      metadata = Promise.all([read(booksUrl), read(teachingsUrl)])
-        .then(([rows, teachings]) => ({ parser: createReferenceParser(rows), teachings }))
+      metadata = Promise.all([read(booksUrl), read(teachingsUrl), read(explanationsUrl)])
+        .then(([rows, teachings, entries]) => {
+          const parser = createReferenceParser(rows);
+          return { parser, teachings, explanations: indexExplanations(entries, parser) };
+        })
         .catch(error => { metadata = undefined; throw error; });
     }
     return metadata;
@@ -117,7 +145,7 @@ export function createSourceLibrary({
   }
 
   async function find(question, language) {
-    const { parser, teachings } = await loadMetadata();
+    const { parser, teachings, explanations } = await loadMetadata();
     const references = parser.parse(question);
     const normalized = normalize(question);
     const reading = askedForToday(normalized);
@@ -134,9 +162,19 @@ export function createSourceLibrary({
       }
     }
 
+    let explanation = explanations.questions.get(normalized);
+    if (!explanation && references.length === 1 && explanationRequests.has(normalize(parser.withoutReferences(question)))) {
+      explanation = explanations.references.get(referenceKey(references[0]));
+    }
+
+    const bible = await loadBible(language);
+    if (explanation) {
+      const checked = explanationEvidence(explanation, bible, parser, language);
+      if (checked) return { ...checked, status: "found", reviewedAnswer: true };
+    }
+
     const reviewed = teachings.find(entry => entry.questions?.some(value => normalize(value) === normalized));
     const entries = reviewed ? [reviewed] : matchTeachings(normalized, teachings);
-    const bible = await loadBible(language);
     const sources = [];
     let unknownReference = false;
 
@@ -194,6 +232,26 @@ export function createSourceLibrary({
   }
 
   return { find };
+}
+
+function explanationEvidence(entry, bible, parser, language) {
+  const sources = [];
+  const explanation = [];
+  for (const point of entry.points) {
+    const [reference] = parser.parse(point.passage);
+    if (!point[language] || !reference || reference.from === null || reference.chapter !== reference.endChapter) return null;
+    const { book, chapter, from, to } = reference;
+    const last = to ?? from;
+    const verses = bible.books[book]?.[chapter];
+    if (!verses || last < from) return null;
+    for (let verse = from; verse <= last; verse += 1) {
+      if (!verses[verse]) return null;
+    }
+    const source = makeExcerpt(book, chapter, from, last, bible, parser.names, language);
+    sources.push({ ...source, url: source.url + "#V" + from });
+    explanation.push({ source: sources.length, text: point[language], lang: language });
+  }
+  return explanation.length ? { sources, explanation } : null;
 }
 
 function matchTeachings(normalized, entries) {
