@@ -1,4 +1,4 @@
-import { answerSchema, checkedPoints, prepareEvidence, verifiedExcerpt } from "./answer.mjs?v=2";
+import { answerSchema, checkedPoints, prepareEvidence, verifiedExcerpt } from "./answer.mjs?v=3";
 
 let engine;
 let model;
@@ -58,10 +58,17 @@ async function generatedPoints(question, language, evidence) {
   return checkedPoints(response.choices[0]?.message?.content, evidence);
 }
 
-async function extractedPoints(question, evidence) {
+function readingText(value, language) {
+  if (language !== "ar") return value;
+  // Keep the edition's spelling for citations while putting the question and
+  // passage into the unvowelled Arabic expected by the answer tokenizer.
+  return value.replace(/[\u0640\u064b-\u065f\u0670]/g, "").replace(/ٱ/g, "ا");
+}
+
+async function extractedPoints(question, language, evidence) {
   let best;
   for (const item of evidence.slice(0, 3)) {
-    const prediction = await extractor(question, item.text);
+    const prediction = await extractor(readingText(question, language), readingText(item.text, language));
     const text = verifiedExcerpt(prediction?.answer, item.text);
     const score = (prediction?.score ?? 0) / (1 + 0.12 * (item.source - 1));
     if (text && score >= 0.08 && (!best || score > best.score)) best = { text, source: item.source, score };
@@ -85,7 +92,7 @@ self.addEventListener("message", async ({ data }) => {
       const evidence = prepareEvidence(data.sources);
       const points = engine
         ? await generatedPoints(data.question, data.language, evidence)
-        : await extractedPoints(data.question, evidence);
+        : await extractedPoints(data.question, data.language, evidence);
       self.postMessage({ type: "answer", sequence: data.sequence, points, extracted: !engine });
     }
   } catch (error) {
