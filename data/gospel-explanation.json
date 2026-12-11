@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
-  "gospelReference": "متّى 21 / 23 - 27",
+  "date": "2026-12-11",
+  "gospelReference": "متَّى 11 / 16 - 19",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-10T05:59:41.936Z",
+  "generatedAt": "2026-12-11T11:21:38.275Z",
   "english": {
-    "whatHappened": "Jesus was teaching in the temple when the chief priests and elders came to him. They asked him, 'By what authority do you do these things? Who gave you this authority?' Jesus challenged them by asking about John the Baptist's baptism—whether it came from heaven or from people. They thought hard and said, 'We don’t know.' Jesus then said he wouldn’t tell them by what authority he did these things.",
-    "jesusTeaches": "Jesus shows that people often struggle to answer hard questions honestly. When faced with a tricky question about authority, the right answer might be too difficult or risky to admit. He teaches that sometimes, we don’t have the answer, and that’s okay.",
-    "liveToday": "When you face a question that feels too big or too hard to answer, pause and ask yourself gently: 'Do I have the answer, or is it better to say, 'I don’t know'?'",
-    "prayer": "Lord, help me to be honest when I don’t know. When I’m unsure, let me say, 'I don’t know,' and trust that you will guide me."
+    "whatHappened": "In this passage, Jesus compares his generation to children playing in the marketplace. These children call their friends and say, 'We played music for you, but you didn’t dance. We felt sad for you, but you didn’t cry.' Then Jesus mentions that John the Baptist came without eating or drinking, but people called him possessed. Later, Jesus came eating and drinking, but people called him a glutton and a drunkard who hangs out with tax collectors and sinners. Finally, Jesus says that wisdom is proven by its children.",
+    "jesusTeaches": "Jesus shows that people often don’t understand those who are different from them. Just like the children who tried to help but were ignored, some people reject Jesus because he acts differently from what they expect—like John the Baptist who didn’t eat or drink, or Jesus who eats and drinks with sinners. Wisdom is shown when people accept and follow those who are wise.",
+    "liveToday": "Today, try to listen gently to others who are different from you. When someone shares their struggles or joys with you, respond with kindness instead of judgment. Also, be open to sharing meals or conversations with people who might seem different from you.",
+    "prayer": "Lord Jesus, help us see others with kindness. When we feel others are different, remind us to listen and share with them as you did. May we be your wise children who follow your love."
   },
   "arabic": {
-    "whatHappened": "كانت يسوع يُعلّم في مَزَّة الكنيسة عندما جاؤوا إليه الرؤساء والقُدَّاس. سألوا: 'بِأَيِّ سَبَبٍ تَفعلُ هَذِهِ الأَمْرَ؟ مَنْ أَعْطَى لَكَ هَذِهِ الصَّلاحَة؟' فَسَألَ يسوع عَنِ الْبَطْنِيِّ الْمَعْرُوفِ: 'لَمَّا كَانَ الْبَطْنُ يُغْسَلُ، كَانَ مِنَ السَّمَاءِ أَمْ مِنَ النَّاسِ؟' فَأَجَابُوا: 'لَمْ نَعْرِفْ.' ثُمَّ قَالَ يسوع: 'لَنْ أُعْطِيَكُمْ بِأَيِّ سَبَبٍ أَعْمَلُ هَذِهِ الأَمْرَ.'",
-    "jesusTeaches": "يُعْلِمُ يسوع أنَّ الْإِنْسَانَ يَعْرِضُ أَمْرَاتٍ صَعْبَةٍ يَصْعُدُ فِي الْإِجْمَاعِ. إِذَا سُئِلَتِ الْمَشَاعِرُ الْمَعْرُوفَةُ، لَيْسَ الْجَوابُ مَعْرُوفٌ أَوْ مَعْرُوفٌ. يُعْلِمُ أَنَّ أَحيانًا لَنْ نَعْرِفَ الْجَوابَ، وَهَذَا يَكْفِي.",
-    "liveToday": "إِذَا وَجَدْتَ سَؤَالًا يَظْهَرُ كَمَشَاعِرٍ صَعْبَةٍ لِلْجَوابِ، اسْتَقِمْ وَاسْأَلْ نَفْسَكَ بِالْكَلِمَةِ: 'أَعْرِفُ الْجَوابَ، أَمْ يَكُونُ أَكْثَرُ حِكْمَةً أَنْ أَقُولَ: 'لَمْ أَعْرِفْ'؟'",
-    "prayer": "رَبَّنَا، اسْتَعْمِلْنِي أَنْ أَكُونَ صَادِقًا إِذَا لَمْ أَعْرِفْ. إِذَا كُنْتُ مُحْتَاجًا، اسْتَعْمِلْنِي أَنْ أَقُولَ: 'لَمْ أَعْرِفْ'، وَأَعْرِفْ أَنَّكَ سَتَهْدِيَنِي."
+    "whatHappened": "في هذا النص، يُقارن يسوع جيله بطفول يلعبون في سوق. يُنادون أصدقائهم ويقولون: 'لقد لعبنا الموسيقى لـك، لكنك لم تُرَحَّل. لقد شعرنا بالحزن لـك، لكنك لم تُبَكِّي'. ثم يُشير يسوع إلى أن يوحنا المُعَلَّق لم يَأكل أو يَشرب، لكن الناس قاموا بِتَوْجيهُ كأنه مُعَلَّق. لاحقًا، يسوع يَأكل ويَشرب، لكن الناس قاموا بِتَوْجيهُ كأنه مُغْتَلِب وَمُتَخَلِّف مع المُعَلَّقين وَالذين يَعْملون في الخَطَأ. في النهاية، يُقول يسوع: 'الحكمة تُثبت من خلال أطفالها'.",
+    "jesusTeaches": "يسوع يُظهر أن الناس غالبًا ما لا يفهمون من يختلفون عنهم. مثل الأطفال الذين حاولوا مساعدة لكنهم تم إهمالهم، يُرفض بعض الناس يسوع لأن يسوع يُعَمل بِطَرِيقٍ تَختلف عن ما يَتَوقعونه، مثل يوحنا المُعَلَّق الذي لم يَأكل أو يَشرب، أو يسوع الذي يَأكل ويَشرب مع المُعَلَّقين وَالذين يَعْملون في الخَطَأ. الحكمة تُظهر عندما يُقبل الناس ويَتبعون من يَعْملون بالحكمة.",
+    "liveToday": "اليوم، حاول أن تُستمع بِصَبْرٍ إلى من يختلفون عنك. عندما يُشارك معك في مُصَرَّفات أو سعادة، اجب بِنَعْمَةٍ بدلًا من الْقَضَاء. أيضًا، افتح لِتَشْرَك في وَقْتٍ مع من يَبدو أنهم يختلفون عنك.",
+    "prayer": "اللَّهُ يسوع، اجعلنا نُعْرِف الآخرين بِنَعْمَة. عندما نشعر أن الآخرين يختلفون عننا، اجعلنا نُستمع ونُشارك معهم كما فعلت. اجعلنا أطفالك الحكمة الذين يَتبعون حبك."
   }
 }
