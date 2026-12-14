@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-12",
-  "gospelReference": "يو 5 / 31 - 36",
+  "date": "2026-12-14",
+  "gospelReference": "يو 7 / 1 - 10",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-12T04:28:20.267Z",
+  "generatedAt": "2026-12-14T00:03:48.740Z",
   "english": {
-    "whatHappened": "Jesus says that if he testifies about himself, his words won't be accepted. But another person (John the Baptist) testifies about him, and Jesus knows this testimony is true. The people sent John to Jesus, and John spoke the truth. Jesus' own work (the things he does) is the real proof that God sent him, and this proof is greater than John's. The people were happy to enjoy John's light for a short time, but Jesus' work shows they were saved.",
-    "jesusTeaches": "Jesus explains that his actions (the things he does) are the best proof that God sent him. This proof is stronger than what John the Baptist said. Jesus' work shows people they are saved, not just that they heard John's words.",
-    "liveToday": "When you do something kind or helpful, remember it might be God's work helping others. Share your actions with others gently, so they see how God is at work in your life.",
-    "prayer": "Jesus, thank you for the light you bring through your actions. Help me see how your work saves people and how I can be part of that light today."
+    "whatHappened": "After Jesus left Judea because the Jews wanted to kill him, he walked in Galilee. The Jewish Feast of Booths was coming soon. His brothers told him to go to Judea so his disciples could see his works. But they didn’t believe in him. Jesus said his time hadn’t come yet, but their time was ready. He also said the world wouldn’t hate his disciples but would hate him because he spoke about their evil actions. Then he stayed in Galilee while his brothers went to the feast, and later he went to the feast secretly.",
+    "jesusTeaches": "Jesus shows that his time for public action hasn’t come yet, but his brothers’ time for recognition is now. He explains that the world will not hate his followers but will reject him because he reveals their true nature.",
+    "liveToday": "When you feel others are trying to hide your work, share your actions gently with those who need to see them. When you are being misunderstood, remember that your actions may be seen as good by others even if they don’t understand.",
+    "prayer": "Lord Jesus, help me to share my work with others in a way that brings them closer to you. When I feel misunderstood, remind me that your love is stronger than the world’s judgment."
   },
   "arabic": {
-    "whatHappened": "يقول يسوع: إذا أخبرتُ عن نفسي، لن يُقَبَّلَ كلامي. لكن شخص آخر (يوحنا المُعَلَّق) يُخبرُ عنِّي، ويسوع يعلم أن هذا الإثبات صادق. أرسل الناس يوحنا إلى يسوع، ويوحنا أخبر الحقيقة. عمل يسوع (الأشياء التي يفعلها) هو الإثبات الحقيقي أن الله أرسله، و هذا الإثبات أقوى من ما أخبره يوحنا. كان الناس سعداء يُمْلِكُونَ ضوء يوحنا لفترة قصيرة، لكن عمل يسوع يُظهر أنهم أُنْقِذُوا.",
-    "jesusTeaches": "يسوع يشرح أن أعماله (الأشياء التي يفعلها) هي أفضل إثبات أن الله أرسله. هذا الإثبات أقوى من ما أخبره يوحنا المُعَلَّق. عمل يسوع يُظهر أن الناس أُنْقِذُوا، وليس فقط أنهم سمعوا كلام يوحنا.",
-    "liveToday": "عندما تفعل شيئًا جيدًا أو مفيدًا، تذكّر أن هذا قد يكون عمل الله يُساعِد الآخرين. شارك أفعالك مع الآخرين برفق، لكي يُرَى كيف يُعَمِّل الله في حياتك.",
-    "prayer": "يسوع، شكرًا لك على الضوء الذي تُنْقِذُهُ في أعمالك. اساعدني أرى كيف يُنْقِذُكَ الناس و كيف أكون جزءًا من هذا الضوء اليوم."
+    "whatHappened": "بعد أن غادر يسوع من يُدِيَة لأن اليهود كانوا يريدون قتله، انتقل إلى غَلِيلَة. كان عيد اليهود لِلْمَزَارِيَةِ قريباً. أخوهُم أخبره أن يذهب إلى يُدِيَةَ لكي يُرَى عَمَلُهُ لِلْمَدَّةِ. لكنهم لم يؤمنوا به. قال يسوع: 'لَمْ يَكُنْ وقتي قد حَدَثَ بعد، لكن وقتك قد وصل'. كما قال: 'العالم لن يُضِلَّ عُمَّالِي، بل سَيُضِلُّنِي لأنّي أَعْلَنُ عَيْبَهُمْ'. ثم ابقى في غَلِيلَةَ بينما أخوهُم يذهبون إلى العيد، وعندما أُكْملَ العيد، ذهب سرّاً.",
+    "jesusTeaches": "يسوع يُظهر أن وقته لِلْعَمَلِ العَلَوِيِّ لم يَكُنْ قد حَدَثَ بعد، لكن وقته لِلْإِعْرَافِ أخوهُم قد وصل. يُفسِّر أن العالَمَ لن يُضِلَّ عُمَّالِهِ، بل سَيُضِلُّهُ لأنّه يُعْرِفُ عَيْبَهُمْ.",
+    "liveToday": "إذا شعرت أن الآخرين يحاولون إخفاء عملك، شارك عملك بلطف مع من يحتاجون ليرى. إذا كنت تُعْرَضُ لِلْفَهمِ الخاطئ، اذكُر أن أعمالك قد تُعْرَضُ كَخَيْرٍ حتى لو لم يفهموا.",
+    "prayer": "اللَّهُ يسوع، اساعدي لي أن أُشارك عملِي مع الآخرين بِطَرِيقَةٍ تُقَرِّبُهم إلىك. إذا شعرت أنك تُعْرَضُ لِلْفَهمِ الخاطئ، اذكُر أن حُبَّكَ أقوى من حُكمِ العالم."
   }
 }
