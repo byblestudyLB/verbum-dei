@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-14",
-  "gospelReference": "يو 7 / 1 - 10",
+  "date": "2026-12-15",
+  "gospelReference": "يو 7 / 11 - 18",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-14T00:03:48.740Z",
+  "generatedAt": "2026-12-15T03:39:06.841Z",
   "english": {
-    "whatHappened": "After Jesus left Judea because the Jews wanted to kill him, he walked in Galilee. The Jewish Feast of Booths was coming soon. His brothers told him to go to Judea so his disciples could see his works. But they didn’t believe in him. Jesus said his time hadn’t come yet, but their time was ready. He also said the world wouldn’t hate his disciples but would hate him because he spoke about their evil actions. Then he stayed in Galilee while his brothers went to the feast, and later he went to the feast secretly.",
-    "jesusTeaches": "Jesus shows that his time for public action hasn’t come yet, but his brothers’ time for recognition is now. He explains that the world will not hate his followers but will reject him because he reveals their true nature.",
-    "liveToday": "When you feel others are trying to hide your work, share your actions gently with those who need to see them. When you are being misunderstood, remember that your actions may be seen as good by others even if they don’t understand.",
-    "prayer": "Lord Jesus, help me to share my work with others in a way that brings them closer to you. When I feel misunderstood, remind me that your love is stronger than the world’s judgment."
+    "whatHappened": "At the feast, the Jews looked for Jesus and asked where he was. Many people were talking about him—some said he was a good person, others said he was leading people astray. No one spoke openly about him because of fear. Later, when it was the middle of the feast, Jesus went to the temple and taught. The Jews were amazed that he knew the Scriptures without being educated, so Jesus explained that his teaching comes from God, not himself.",
+    "jesusTeaches": "Jesus shows that his teaching is not his own but comes from God. If someone follows God’s will, they will know if Jesus’ words are from God or not. He who seeks God’s glory, not his own, is true and does no wrong.",
+    "liveToday": "When you hear different opinions about someone, try to understand their perspective without judgment. In your daily life, ask yourself: 'Is this teaching coming from God or from my own desires?'",
+    "prayer": "Lord Jesus, help me to listen to your voice and not my own. Show me how to follow your will, so I may know your truth and live without pride."
   },
   "arabic": {
-    "whatHappened": "بعد أن غادر يسوع من يُدِيَة لأن اليهود كانوا يريدون قتله، انتقل إلى غَلِيلَة. كان عيد اليهود لِلْمَزَارِيَةِ قريباً. أخوهُم أخبره أن يذهب إلى يُدِيَةَ لكي يُرَى عَمَلُهُ لِلْمَدَّةِ. لكنهم لم يؤمنوا به. قال يسوع: 'لَمْ يَكُنْ وقتي قد حَدَثَ بعد، لكن وقتك قد وصل'. كما قال: 'العالم لن يُضِلَّ عُمَّالِي، بل سَيُضِلُّنِي لأنّي أَعْلَنُ عَيْبَهُمْ'. ثم ابقى في غَلِيلَةَ بينما أخوهُم يذهبون إلى العيد، وعندما أُكْملَ العيد، ذهب سرّاً.",
-    "jesusTeaches": "يسوع يُظهر أن وقته لِلْعَمَلِ العَلَوِيِّ لم يَكُنْ قد حَدَثَ بعد، لكن وقته لِلْإِعْرَافِ أخوهُم قد وصل. يُفسِّر أن العالَمَ لن يُضِلَّ عُمَّالِهِ، بل سَيُضِلُّهُ لأنّه يُعْرِفُ عَيْبَهُمْ.",
-    "liveToday": "إذا شعرت أن الآخرين يحاولون إخفاء عملك، شارك عملك بلطف مع من يحتاجون ليرى. إذا كنت تُعْرَضُ لِلْفَهمِ الخاطئ، اذكُر أن أعمالك قد تُعْرَضُ كَخَيْرٍ حتى لو لم يفهموا.",
-    "prayer": "اللَّهُ يسوع، اساعدي لي أن أُشارك عملِي مع الآخرين بِطَرِيقَةٍ تُقَرِّبُهم إلىك. إذا شعرت أنك تُعْرَضُ لِلْفَهمِ الخاطئ، اذكُر أن حُبَّكَ أقوى من حُكمِ العالم."
+    "whatHappened": "في الحفلة، ابحث الجُمَّة عن يسوع وسألوا أين هو. كان هناك من يتحدثون عنه: بعضهم يقول إنه شخص جيد، وآخرون يعتقدون أنه يُوجّه الناس إلى الضلالة. لم يُتحدث أحد علنًا عنه لخوف. لاحقًا، في منتصف الحفلة، ذهب يسوع إلى المسجد وعلّم. أدهش الناس أنه يعلم الكتب دون تدريب، فشرح يسوع أن تعلمه يُنَبَّأ من الله، وليس من نفسه.",
+    "jesusTeaches": "يسوع يُظهر أن تعلمه ليس من نفسه، بل من الله. إذا اتبعَ الله، سَيَعْرِفُ ما إذا كانت كلماته من الله أو لا. من يبحث عن عُلُوِّ الله، وليس عُلُوِّه، هو صادق ولا يُضِلُّ.",
+    "liveToday": "عندما تسمع آراء مختلفة عن شخص، حاول فهم وجهة نظره دون حكم. في حياتك اليومية، اسأل نفسك: 'هل هذه الكلمات تأتي من الله أم من رغباتي؟'",
+    "prayer": "اللَّهُ يسوع، اسْمَعْ صوتي واقبلني. أظهر لي كيف أتبع وصاياك، لكي أعرف الحقيقة و أعيش دون فخر."
   }
 }
