@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-15",
-  "gospelReference": "يو 7 / 11 - 18",
+  "date": "2026-12-16",
+  "gospelReference": "يو 7 / 25 - 30",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-15T03:39:06.841Z",
+  "generatedAt": "2026-12-16T12:24:11.242Z",
   "english": {
-    "whatHappened": "At the feast, the Jews looked for Jesus and asked where he was. Many people were talking about him—some said he was a good person, others said he was leading people astray. No one spoke openly about him because of fear. Later, when it was the middle of the feast, Jesus went to the temple and taught. The Jews were amazed that he knew the Scriptures without being educated, so Jesus explained that his teaching comes from God, not himself.",
-    "jesusTeaches": "Jesus shows that his teaching is not his own but comes from God. If someone follows God’s will, they will know if Jesus’ words are from God or not. He who seeks God’s glory, not his own, is true and does no wrong.",
-    "liveToday": "When you hear different opinions about someone, try to understand their perspective without judgment. In your daily life, ask yourself: 'Is this teaching coming from God or from my own desires?'",
-    "prayer": "Lord Jesus, help me to listen to your voice and not my own. Show me how to follow your will, so I may know your truth and live without pride."
+    "whatHappened": "Some people from Jerusalem said, 'Isn't this the one they want to kill? He speaks openly, and they don't say anything to him. Do the leaders really know this is the Messiah? But we know where he comes from, though when the Messiah comes, no one will know where he comes from.' Jesus then spoke in the temple, saying, 'You know me and where I come from. I didn't come by myself, but the one who sent me is true. You don't know him, but I know him because I come from him and he sent me.' They tried to take him, but no one touched him because his time hadn't come yet.",
+    "jesusTeaches": "Jesus shows that he is the Messiah sent by God, not by himself. He explains that he knows the true sender because he comes from God. The people don't know the sender, but Jesus does, and this shows his connection to God.",
+    "liveToday": "When you feel misunderstood, remember that God sends people who are true. Try to be open about your beliefs without fear, just like Jesus was.",
+    "prayer": "Lord, help me to know who I come from and who sends me. May I be open to your truth, even when others don't understand me."
   },
   "arabic": {
-    "whatHappened": "في الحفلة، ابحث الجُمَّة عن يسوع وسألوا أين هو. كان هناك من يتحدثون عنه: بعضهم يقول إنه شخص جيد، وآخرون يعتقدون أنه يُوجّه الناس إلى الضلالة. لم يُتحدث أحد علنًا عنه لخوف. لاحقًا، في منتصف الحفلة، ذهب يسوع إلى المسجد وعلّم. أدهش الناس أنه يعلم الكتب دون تدريب، فشرح يسوع أن تعلمه يُنَبَّأ من الله، وليس من نفسه.",
-    "jesusTeaches": "يسوع يُظهر أن تعلمه ليس من نفسه، بل من الله. إذا اتبعَ الله، سَيَعْرِفُ ما إذا كانت كلماته من الله أو لا. من يبحث عن عُلُوِّ الله، وليس عُلُوِّه، هو صادق ولا يُضِلُّ.",
-    "liveToday": "عندما تسمع آراء مختلفة عن شخص، حاول فهم وجهة نظره دون حكم. في حياتك اليومية، اسأل نفسك: 'هل هذه الكلمات تأتي من الله أم من رغباتي؟'",
-    "prayer": "اللَّهُ يسوع، اسْمَعْ صوتي واقبلني. أظهر لي كيف أتبع وصاياك، لكي أعرف الحقيقة و أعيش دون فخر."
+    "whatHappened": "بعض الناس من يرُوْسَلِمَ قالوا: 'لَيْسَ هَذَا الَّذِي يَرِيدُونَ قَتْلَهُ؟ يَتَكَلَّمُ صَادِقًا وَلَمْ يَقُلْ لَهُمْ شَيْءٌ. لَيْسَ الْأَعْمَالُ يَعْرِفُونَهُ الْمَسِيحَ؟ أَنَّا نَعْرِفُ مِنْ أَيْ مَكَانٍ يَأْتِي، لَكِنَّ لَمَّا يَأْتِي الْمَسِيحُ، لَنْ يَعْرِفَ أَحَدٌ مِنْ أَيْ مَكَانٍ يَأْتِي.' فَقَالَ يَسُوْسُ فِي الْمَسْجِدِ: 'أَنْتُمْ تَعْرِفُونَنِي وَمِنْ أَيْ مَكَانٍ أَأْتِي. لَمْ أَأْتِي بِذَاتِي، لَكِنَّ الَّذِي أَرْسَلَنِي هُوَ الْحَقُّ. لَمْ تَعْرِفُونَهُ، لَكِنِّي أَعْرِفُهُ لِأَنِّي أَأْتِي مِنْهُ وَأَرْسَلَنِي.' فَحَاولُوا أَنْ يَأْخُذُوهُ، لَكِنْ لَمْ يَلْمَسْهُ أَحَدٌ لِأَنَّ وَقْتَهُ لَمْ يَأْتِي بعدَ.'",
+    "jesusTeaches": "يُعْلِنُ يَسُوْسُ أَنَّهُ الْمَسِيحُ الَّذِي أَرْسَلَهُ اللهُ، لَا يَأْتِي بِذَاتِهِ. يُعَلِّمُ أَنَّهُ يَعْرِفُ الْمَرْسِلَ الْحَقِّ لِأَنَّهُ يَأْتِي مِنَ اللهِ. لَمْ يَعْرِفُ الْأَعْمَالُ الْمَرْسِلَ، لَكِنَّ يَسُوْسُ يَعْرِفُهُ، وَهَذَا يُشَارِكُهُ بِاللَّهِ.",
+    "liveToday": "إِذَا شَعُورُكَ بِالْمَفْهُومِ، تَذَكَّرْ أَنَّ اللهَ يُرْسِلُ أَحَدًا يَعْرِفُ الْحَقَّ. حاولْ أَنْ تَكْتُبَ فِي أَفْكَارِكَ بِالْإِيمَانِ بِلَمْ يَخْفَى، كَمَا كَانَ يَسُوْسُ.",
+    "prayer": "رَبِّ، اِعْلَمْ لِي أَنَّ مِنْ أَيْ مَكَانٍ أَأْتِي وَمَنْ يَأْرْسِلُنِي. اِجْعَلْ لِي أَنْ أَكُونَ مُفَرِّقًا لِحَقِّكَ، وَلَكِنَّ أَحَدًا لَيْسَ يَعْرِفُنِي."
   }
 }
