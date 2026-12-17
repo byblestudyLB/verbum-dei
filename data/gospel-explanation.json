@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
-  "gospelReference": "يو 7 / 25 - 30",
+  "date": "2026-12-17",
+  "gospelReference": "يو 7 / 31 - 36",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-16T12:24:11.242Z",
+  "generatedAt": "2026-12-17T02:25:39.411Z",
   "english": {
-    "whatHappened": "Some people from Jerusalem said, 'Isn't this the one they want to kill? He speaks openly, and they don't say anything to him. Do the leaders really know this is the Messiah? But we know where he comes from, though when the Messiah comes, no one will know where he comes from.' Jesus then spoke in the temple, saying, 'You know me and where I come from. I didn't come by myself, but the one who sent me is true. You don't know him, but I know him because I come from him and he sent me.' They tried to take him, but no one touched him because his time hadn't come yet.",
-    "jesusTeaches": "Jesus shows that he is the Messiah sent by God, not by himself. He explains that he knows the true sender because he comes from God. The people don't know the sender, but Jesus does, and this shows his connection to God.",
-    "liveToday": "When you feel misunderstood, remember that God sends people who are true. Try to be open about your beliefs without fear, just like Jesus was.",
-    "prayer": "Lord, help me to know who I come from and who sends me. May I be open to your truth, even when others don't understand me."
+    "whatHappened": "Many people believed in Jesus. They asked, 'When the Christ comes, will he do more miracles than this man?' The Pharisees and chief priests sent officers to arrest Jesus. Jesus said, 'I will stay with you a little longer, then I go to the Father. You will look for me and not find me. You can’t come where I am.' The Jews wondered where Jesus was going and if he would teach the Greeks.",
+    "jesusTeaches": "Jesus shows that he will leave his followers temporarily to return to God. He teaches that his followers will search for him but won’t find him in the way they expect. This is because he is going to the Father, where he is not accessible to people.",
+    "liveToday": "When you feel like you’re missing someone or something, try to share your hope with others. Remember that sometimes what we seek is not where we expect it to be.",
+    "prayer": "Lord, help us to understand that you are with us now, even when you seem far away. Teach us to trust your plan and to look for you in the places we might not expect."
   },
   "arabic": {
-    "whatHappened": "بعض الناس من يرُوْسَلِمَ قالوا: 'لَيْسَ هَذَا الَّذِي يَرِيدُونَ قَتْلَهُ؟ يَتَكَلَّمُ صَادِقًا وَلَمْ يَقُلْ لَهُمْ شَيْءٌ. لَيْسَ الْأَعْمَالُ يَعْرِفُونَهُ الْمَسِيحَ؟ أَنَّا نَعْرِفُ مِنْ أَيْ مَكَانٍ يَأْتِي، لَكِنَّ لَمَّا يَأْتِي الْمَسِيحُ، لَنْ يَعْرِفَ أَحَدٌ مِنْ أَيْ مَكَانٍ يَأْتِي.' فَقَالَ يَسُوْسُ فِي الْمَسْجِدِ: 'أَنْتُمْ تَعْرِفُونَنِي وَمِنْ أَيْ مَكَانٍ أَأْتِي. لَمْ أَأْتِي بِذَاتِي، لَكِنَّ الَّذِي أَرْسَلَنِي هُوَ الْحَقُّ. لَمْ تَعْرِفُونَهُ، لَكِنِّي أَعْرِفُهُ لِأَنِّي أَأْتِي مِنْهُ وَأَرْسَلَنِي.' فَحَاولُوا أَنْ يَأْخُذُوهُ، لَكِنْ لَمْ يَلْمَسْهُ أَحَدٌ لِأَنَّ وَقْتَهُ لَمْ يَأْتِي بعدَ.'",
-    "jesusTeaches": "يُعْلِنُ يَسُوْسُ أَنَّهُ الْمَسِيحُ الَّذِي أَرْسَلَهُ اللهُ، لَا يَأْتِي بِذَاتِهِ. يُعَلِّمُ أَنَّهُ يَعْرِفُ الْمَرْسِلَ الْحَقِّ لِأَنَّهُ يَأْتِي مِنَ اللهِ. لَمْ يَعْرِفُ الْأَعْمَالُ الْمَرْسِلَ، لَكِنَّ يَسُوْسُ يَعْرِفُهُ، وَهَذَا يُشَارِكُهُ بِاللَّهِ.",
-    "liveToday": "إِذَا شَعُورُكَ بِالْمَفْهُومِ، تَذَكَّرْ أَنَّ اللهَ يُرْسِلُ أَحَدًا يَعْرِفُ الْحَقَّ. حاولْ أَنْ تَكْتُبَ فِي أَفْكَارِكَ بِالْإِيمَانِ بِلَمْ يَخْفَى، كَمَا كَانَ يَسُوْسُ.",
-    "prayer": "رَبِّ، اِعْلَمْ لِي أَنَّ مِنْ أَيْ مَكَانٍ أَأْتِي وَمَنْ يَأْرْسِلُنِي. اِجْعَلْ لِي أَنْ أَكُونَ مُفَرِّقًا لِحَقِّكَ، وَلَكِنَّ أَحَدًا لَيْسَ يَعْرِفُنِي."
+    "whatHappened": "كثير من الناس اعتقدوا في يسوع. سألوا: \"عندما يجي المسيح، سيفعل أكثر ملاحم من هذا الرجل؟\" أرسلت الفرسين والقادة إلى احتجاز يسوع. قال يسوع: \"سأبقى معكم قليلًا، ثم أذهب إلى والدي. سيرىكم يبحثون عنّي ولا يجدونني. لا يمكنكم الذهاب إلى حيث أكون.\" سألت اليهود حيث يذهب يسوع وهل سيعلّم اليهود؟",
+    "jesusTeaches": "يسوع يُظهر أنّه سيرجع إلى الله لفترة قصيرة. يعلّم أنّ متابعيه سيرجعون عنه لكنّهم لن يجدواه في المكان الذي ينتظرونه. هذا لأنّه يذهب إلى والدي، حيث لا يُمكن للناس الاتصال به.",
+    "liveToday": "عندما تشعر أنك تفتقر إلى شخص أو شيء، حاول مشاركة أملك مع الآخرين. تذكّر أنّ ما نبحث عنه قد لا يكون في المكان الذي نتوقعه.",
+    "prayer": "اللّه، اساعدنّا فنُعْرِف أنّك معنا الآن، حتى لو ظننا أنّك بعيد. اعلّمنا أن نثق في خطةك ونبحث عنك في الأماكن التي قد لا نتوقعها."
   }
 }
