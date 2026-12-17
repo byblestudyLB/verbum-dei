@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-17",
-  "gospelReference": "يو 7 / 31 - 36",
+  "date": "2026-12-18",
+  "gospelReference": "يو 7 / 37 - 44",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-17T02:25:39.411Z",
+  "generatedAt": "2026-12-17T22:53:02.057Z",
   "english": {
-    "whatHappened": "Many people believed in Jesus. They asked, 'When the Christ comes, will he do more miracles than this man?' The Pharisees and chief priests sent officers to arrest Jesus. Jesus said, 'I will stay with you a little longer, then I go to the Father. You will look for me and not find me. You can’t come where I am.' The Jews wondered where Jesus was going and if he would teach the Greeks.",
-    "jesusTeaches": "Jesus shows that he will leave his followers temporarily to return to God. He teaches that his followers will search for him but won’t find him in the way they expect. This is because he is going to the Father, where he is not accessible to people.",
-    "liveToday": "When you feel like you’re missing someone or something, try to share your hope with others. Remember that sometimes what we seek is not where we expect it to be.",
-    "prayer": "Lord, help us to understand that you are with us now, even when you seem far away. Teach us to trust your plan and to look for you in the places we might not expect."
+    "whatHappened": "On the last day of the feast, Jesus called people who were thirsty to come to him and drink. He said that those who believe in him will have living water flowing from within them, like rivers. Jesus explained this was about the Holy Spirit, which believers would receive later. Many people heard this and said Jesus was the prophet or the Christ, but some questioned if he came from Galilee, as the Bible said the Messiah should come from Bethlehem.",
+    "jesusTeaches": "Jesus invites anyone who is thirsty to find life in him. Believing in him brings inner renewal and spiritual strength, like living water flowing from the heart. He also shows that the Holy Spirit, which gives this life, will come after Jesus is glorified.",
+    "liveToday": "When you feel thirsty or empty, reach out to Jesus with trust. Share your need for spiritual renewal with someone who can help you find hope.",
+    "prayer": "Lord Jesus, when I feel thirsty, help me to come to you. Give me the strength to believe in you and to find living water within me."
   },
   "arabic": {
-    "whatHappened": "كثير من الناس اعتقدوا في يسوع. سألوا: \"عندما يجي المسيح، سيفعل أكثر ملاحم من هذا الرجل؟\" أرسلت الفرسين والقادة إلى احتجاز يسوع. قال يسوع: \"سأبقى معكم قليلًا، ثم أذهب إلى والدي. سيرىكم يبحثون عنّي ولا يجدونني. لا يمكنكم الذهاب إلى حيث أكون.\" سألت اليهود حيث يذهب يسوع وهل سيعلّم اليهود؟",
-    "jesusTeaches": "يسوع يُظهر أنّه سيرجع إلى الله لفترة قصيرة. يعلّم أنّ متابعيه سيرجعون عنه لكنّهم لن يجدواه في المكان الذي ينتظرونه. هذا لأنّه يذهب إلى والدي، حيث لا يُمكن للناس الاتصال به.",
-    "liveToday": "عندما تشعر أنك تفتقر إلى شخص أو شيء، حاول مشاركة أملك مع الآخرين. تذكّر أنّ ما نبحث عنه قد لا يكون في المكان الذي نتوقعه.",
-    "prayer": "اللّه، اساعدنّا فنُعْرِف أنّك معنا الآن، حتى لو ظننا أنّك بعيد. اعلّمنا أن نثق في خطةك ونبحث عنك في الأماكن التي قد لا نتوقعها."
+    "whatHappened": "في اليوم الأخير من العُرْض، دعى يسوع من يعانون جفافًا ليأتوا إليه ويتناولوا الماء. قال إن من يؤمن به سيحصلون على ماء حي يتدفق من داخليهم، كأنه نهر. أوضح يسوع أن هذا يشير إلى الروح المُقدَّس الذي سيتلقاه المؤمنون لاحقًا. وعندما سمع الناس هذا، قال بعضهم إن يسوع هو الرّجُل المُعَلَّق أو المسيح، لكن البعض سألوا هل يَنْبَغِي أن يَعْمَلَ من غَلِيلَة، كما قال الكتاب أن المسيح يَعْمَلُ من بيت لحم.",
+    "jesusTeaches": "يسوع يُعْطِي كل من يعاني الجفاف حياة في نفسه. الإيمان به يُعيد تَجْدِيدَهُ ويدفع قوة روحية، كأن الماء الحي يتدفق من القلب. كما يُظهر يسوع أن الروح المُقدَّس، الذي يُعْطِي هذه الحياة، سيأتي بعد أن يُعْلَن يسوع.",
+    "liveToday": "عندما تشعر بالجفاف أو الفراغ، ابحث عن يسوع بثقة. شارك احتياجك للإعادة الروحية مع شخص يُساعِدك على العثور على الأمل.",
+    "prayer": "اللَّهُ يسوع، عندما أشعر بالجفاف، اساعدي لي أتى إليك. أعطِني القوة للايمان بك وعِدَّني ماء حي من داخلي."
   }
 }
