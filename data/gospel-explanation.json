@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-19",
-  "gospelReference": "يو 7 / 45 - 53",
+  "date": "2026-12-20",
+  "gospelReference": "متَّى 1 / 1 - 17",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-19T00:07:40.349Z",
+  "generatedAt": "2026-12-20T06:19:53.482Z",
   "english": {
-    "whatHappened": "The officers returned to the chief priests and Pharisees, who asked why they had not brought Jesus. The officers replied that no one had ever spoken like him. The Pharisees condemned the crowd for believing, but Nicodemus reminded them that their law should hear a person and examine what he does before judging. They dismissed Nicodemus with a remark about Galilee, and everyone went home.",
-    "jesusTeaches": "Jesus is not speaking directly in this scene; the reactions to him reveal the heart of the debate. The officers recognize the force of his words, while the leaders dismiss him and the crowd without fair hearing. Nicodemus calls them back to justice: listen first and examine the facts. The passage warns against prejudice and invites honest discernment.",
-    "liveToday": "Before judging someone, listen carefully and check the facts. Be willing to question your assumptions, and speak up respectfully when someone is denied a fair hearing.",
-    "prayer": "Lord Jesus, give me a fair and humble heart. Help me listen before judging, seek the truth with courage, and treat every person with justice and kindness."
+    "whatHappened": "This passage lists the genealogy of Jesus Christ, starting from Abraham through David and continuing to the exile in Babylon, and finally to Jesus. It shows a long line of people, each person being the father of the next, ending with Jesus being born to Mary. The passage explains that there are fourteen generations from Abraham to David, fourteen from David to the exile in Babylon, and fourteen from the exile to Jesus.",
+    "jesusTeaches": "Jesus’ family tree shows how he connects to all people through the line of Abraham. This genealogy reminds us that Jesus is part of a long story of God’s plan for humanity, reaching back to the beginning and continuing through history.",
+    "liveToday": "Today, we can think about how Jesus is part of a long story that includes all people. We can try to see our own lives as part of this story, helping others feel connected to God’s plan.",
+    "prayer": "Lord, you are the beginning and the end of all things. Help us see how you connect us to every person through your love. May we walk with you in this long story of hope."
   },
   "arabic": {
-    "whatHappened": "عاد الحرّاس إلى رؤساء الكهنة والفريسيين، فسألوهم لماذا لم يأتوا بيسوع. فأجاب الحرّاس: «لم يتكلّم إنسان قط مثل هذا الإنسان». ولام الفريسيون الجمع لأنّه يؤمن بيسوع، لكنّ نيقوديموس ذكّرهم بأنّ الشريعة تقتضي أن يُسمَع للإنسان ويُعرَف ما يفعل قبل الحكم عليه. فردّوا عليه باستهزاء بسبب انتمائه إلى الجليل، ثم عاد كلّ واحد إلى بيته.",
-    "jesusTeaches": "يسوع لا يتكلّم مباشرة في هذا المقطع، لكنّ ردود الناس على كلامه تكشف مواقفهم. فالحرّاس يعترفون بقوّة كلامه، أمّا القادة فيرفضونه ويحكمون على الجمع من دون إنصاف. ويذكّرهم نيقوديموس بضرورة سماع الإنسان وفحص الأمر قبل إصدار الحكم. يدعونا النصّ إلى رفض الأحكام المسبقة والبحث عن الحقّ بإنصاف وتواضع.",
-    "liveToday": "قبل أن تحكم على أحد، أصغِ إليه وتحقّق من الوقائع. راجع أحكامك المسبقة، ودافع باحترام عن حقّ كلّ إنسان في أن يُسمَع ويُعامَل بإنصاف.",
-    "prayer": "يا ربّ يسوع، امنحني قلبًا متواضعًا ومنصفًا. ساعدني أن أُصغي قبل أن أحكم، وأن أطلب الحقّ بشجاعة، وأن أُعامل كلّ إنسان بالعدل والمحبّة."
+    "whatHappened": "هذا النص يُظهر سلالة يسوع المسيح، تبدأ من آدم وتمتد إلى داود، ثم إلى الاحتفال في بابل، ونهايةً بولادة يسوع مع مريم. يُوضح أن هناك 14 سلالة من آدم إلى داود، 14 من داود إلى الاحتفال في بابل، و14 من الاحتفال إلى يسوع.",
+    "jesusTeaches": "سلالة يسوع تُظهر كيف يرتبط يسوع بجميع الناس عبر سلالة آدم. هذا النص يذكّرنا بأن يسوع جزء من قصة واسعة لخطة الله للكون، تبدأ من البداية وتستمر في التاريخ.",
+    "liveToday": "اليوم، يمكننا التفكير في أن يسوع جزء من قصة تشمل جميع الناس. يمكننا محاولة رؤية حياتنا كجزء من هذه القصة، ومساعدة الآخرين على الشعور بأنهم مرتبطون بخطة الله.",
+    "prayer": "اللهم، أنت البداية والنهاية لجميع الأشياء. اجعلنا نرى كيف تربطنا بجميع الناس عبر حبك. اجعلنا نمشي معك في هذه القصة الواسعة لل надى."
   }
 }
