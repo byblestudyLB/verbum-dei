@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-20",
-  "gospelReference": "متَّى 1 / 1 - 17",
+  "date": "2026-12-21",
+  "gospelReference": "يو 8 / 1 - 11",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-20T06:19:53.482Z",
+  "generatedAt": "2026-12-21T06:49:34.687Z",
   "english": {
-    "whatHappened": "This passage lists the genealogy of Jesus Christ, starting from Abraham through David and continuing to the exile in Babylon, and finally to Jesus. It shows a long line of people, each person being the father of the next, ending with Jesus being born to Mary. The passage explains that there are fourteen generations from Abraham to David, fourteen from David to the exile in Babylon, and fourteen from the exile to Jesus.",
-    "jesusTeaches": "Jesus’ family tree shows how he connects to all people through the line of Abraham. This genealogy reminds us that Jesus is part of a long story of God’s plan for humanity, reaching back to the beginning and continuing through history.",
-    "liveToday": "Today, we can think about how Jesus is part of a long story that includes all people. We can try to see our own lives as part of this story, helping others feel connected to God’s plan.",
-    "prayer": "Lord, you are the beginning and the end of all things. Help us see how you connect us to every person through your love. May we walk with you in this long story of hope."
+    "whatHappened": "Jesus went to the Mount of Olives early in the morning. He sat down in the temple and taught people. Then, the scribes and Pharisees brought a woman caught in the act of adultery and asked Jesus what his law says about her. Jesus wrote on the ground with his finger, then looked up and said, 'He who is without sin among you, let him throw the first stone.' When they heard this, they left one by one, starting with the oldest, and Jesus spoke gently to the woman, telling her to go home without being condemned.",
+    "jesusTeaches": "Jesus shows that no one is perfect, and if someone is guilty, they should not judge others. He teaches that true justice comes from humility and self-reflection, not from harsh punishment. By not directly answering the question, Jesus helps the accusers see their own sin and leave.",
+    "liveToday": "When you feel tempted to judge someone else, pause and ask yourself if you are also guilty. Try to speak gently and offer help instead of blame.",
+    "prayer": "Lord, help me see my own mistakes before I judge others. May I be kind and patient, just as you were with this woman. Amen."
   },
   "arabic": {
-    "whatHappened": "هذا النص يُظهر سلالة يسوع المسيح، تبدأ من آدم وتمتد إلى داود، ثم إلى الاحتفال في بابل، ونهايةً بولادة يسوع مع مريم. يُوضح أن هناك 14 سلالة من آدم إلى داود، 14 من داود إلى الاحتفال في بابل، و14 من الاحتفال إلى يسوع.",
-    "jesusTeaches": "سلالة يسوع تُظهر كيف يرتبط يسوع بجميع الناس عبر سلالة آدم. هذا النص يذكّرنا بأن يسوع جزء من قصة واسعة لخطة الله للكون، تبدأ من البداية وتستمر في التاريخ.",
-    "liveToday": "اليوم، يمكننا التفكير في أن يسوع جزء من قصة تشمل جميع الناس. يمكننا محاولة رؤية حياتنا كجزء من هذه القصة، ومساعدة الآخرين على الشعور بأنهم مرتبطون بخطة الله.",
-    "prayer": "اللهم، أنت البداية والنهاية لجميع الأشياء. اجعلنا نرى كيف تربطنا بجميع الناس عبر حبك. اجعلنا نمشي معك في هذه القصة الواسعة لل надى."
+    "whatHappened": "جاء يسوع إلى جبل الهيل في الصباح المبكر. جلس في المَزَّة ودَّى الناس. ثم أتى السcribes والpherisees بامرأة مُعَرَّضة في فعل زنا وسألوا يسوع ما يُعْلَنُ في قانونه عن هذه الأمّة. فكَتَّب يسوع على الأرض بِصِفَّةٍ ثم رَفَعَ عَينَيْهِ وَقَالَ: 'مَنْ لَا يَعْرِضُ سَيِّدًا فَلْيَلْقَى الصَّحْرَاءَ'. فَهَرَبُوا كُلُّهُمْ بَعْدَمَنْ يَعْرِضُ سَيِّدًا، وَقَالَ يسوع لِلْمَرْأَةِ بِكَرَمٍ: 'اِرْجِعِي لِلْبَيْتِ لَمْ تُعْرَضِي'.",
+    "jesusTeaches": "يسوع يُعْلِن أن لا أحد يَعْرِضُ سَيِّدًا، وَإِنْ كَانَ مَرْجَعًا فَلَا يَعْرِضُ أَحَدًا. يُعْلِن أن العدالة الحقيقية تَكُونُ مِنَ التَّواضعِ وَالْتَّفَكُّرِ، لَا مِنَ الْقَسْوَةِ. بِلَا تَجَبِّرُ يسوع يَسْتَعْمِلُ الْمُعَرَّضِينَ يَرَوُونَ سَيِّدَهُمْ وَيَهْرَبُونَ.",
+    "liveToday": "إذا شعرت بِالْتَّوْجِيهِ لِيُعْرَضَ أَحَدًا، اسْتَقِلْ وَاسْأَلْ نَفْسَكَ: أَلَا أَنْتَ مَرْجَعٌ؟ حاول أَنْ تَقُولَ بِكَرَمٍ وَتَعْرِضَ مَسَاعِدَةً بِلَا تَعْرِضَ مَسَاعِدَةً.",
+    "prayer": "اللَّهُمَّ اسْتَعْمِلْ لِأَنْ أَرَى أَنَّنِي مَرْجَعٌ قَبْلَ أَنْ أَعْرِضَ أَحَدًا. اسْتَعْمِلْ لِأَنْ أَكُونَ مَرْحَمًا وَمَعْرَضًا، كَمَا أَنْتَ كَانَتِ لِهَذِهِ الْمَرْأَةِ. آمِينَ."
   }
 }
