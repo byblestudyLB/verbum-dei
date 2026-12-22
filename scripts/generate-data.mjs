@@ -200,7 +200,7 @@ if (
   await fs.copyFile(explanationPath, path.join(outputDir, "gospel-explanation.json"));
   console.log("Published a Gospel explanation matching today's OLM date and reference.");
 } else {
-  console.warn("No Gospel explanation matching today's OLM date and reference will be published.");
+  throw new Error("Refusing to publish without an explanation matching the verified OLM date and Gospel reference. Explanation date: " + (savedExplanation?.date || "missing") + "; reference: " + (savedExplanation?.gospelReference || "missing") + "; expected: " + beirutDate + " / " + readings.gospel.reference + ".");
 }
 
 
