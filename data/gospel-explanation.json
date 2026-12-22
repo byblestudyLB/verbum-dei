@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-22",
-  "gospelReference": "يو 8 / 12 - 20",
+  "date": "2026-12-23",
+  "gospelReference": "يو 8 / 21 - 24",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-22T11:48:03.397Z",
+  "generatedAt": "2026-12-22T23:42:09.819Z",
   "english": {
-    "whatHappened": "Jesus says he is the light of the world. People who follow him will not walk in darkness but have the light of life. The Pharisees challenge him, saying his testimony isn't valid because he testifies about himself. Jesus explains that he knows where he comes from and where he's going, but they don't know. He says they judge by human standards, but he judges truthfully because he is with the Father. They ask where his Father is, but Jesus says if they knew him, they would know his Father too. He speaks this while teaching in the temple, and no one arrests him because his time hasn't come yet.",
-    "jesusTeaches": "Jesus is the light that guides people to life. He shows that his truth comes from God, not from human opinions. He says he knows his path and purpose, but people often misunderstand because they judge by their own limited views. He is with God the Father, so his judgment is true and trustworthy.",
-    "liveToday": "Try to see others through God's love, not just your own opinions. When you feel confused about someone's actions, ask yourself: 'What does God's light show me here?'",
-    "prayer": "Jesus, you are the light that shows us the way. Help me to follow you, even when I don't understand. Teach me to see your truth in others, and let me walk with you in the light."
+    "whatHappened": "Jesus tells his followers he will leave them, and they will search for him but die in their sins because they don't believe him. The Jews ask if he is trying to kill himself by saying he will not be reached where he goes. Jesus explains he is from above, not of this world, and they must believe in him to avoid dying in sin.",
+    "jesusTeaches": "Jesus shows that he is not part of the world's system but comes from a higher place. He warns that without believing in him, people will die in their sins because they are stuck in the world's way of thinking.",
+    "liveToday": "When you feel confused about life's direction, ask yourself: 'Do I trust Jesus more than my own ideas?' Try to share his message of hope with someone who is struggling.",
+    "prayer": "Jesus, you are the light beyond our world. Help us see your truth clearly and believe in you when we feel lost. Amen."
   },
   "arabic": {
-    "whatHappened": "يقول يسوع: أنا ضوء العالم. من يلتزمون بي لن يمشوا في الظلام بل سيحصلون على ضوء الحياة. يُحَدِّدُ الفَرِيسَةُونَ أنَّ شهادته غير صحيحة لأنَّه يُشهِدُ على نفسه. يُوضِّح يسوع أنَّه يعلم أين يبدأ وَأين يُهَدِّد، لكنَّهم لا يعلمون. يُقول إنَّهم يُقَدِّمون قراراتهم البشرية، لكنَّه يُقَدِّم الحقيقة لأنَّه مع الآب. يُسَألون أين آبُه، فَيُقول: لو عرفتمي، لعرفتم آبَه أيضًا. يُتحدث يسوع هذا بينما يُعلِّم في الكنيسة، ولا يُحَدَّدُه أحد لأنَّ وقتَه لم يَحْدُث بعد.",
-    "jesusTeaches": "يسوع هو الضوء الذي يُوجِدُ الناس في الحياة. يُظهر أنَّ صِحَّتِه تأتي من الله، لا من آراء الناس. يُقول إنَّه يعلم مساره وغايته، لكنَّ الناس يُفَهمونه خاطئًا لأنَّهم يُقَدِّمون رأيَهم المحدود. هو مع الآب، لذا قراراته صحيحة وموثوقة.",
-    "liveToday": "حاول أن تُرَى الآخرون من حب الله، وليس من رأيك. عندما تشعر بضباب في سلوك شخص ما، اسأل نفسك: 'ما الذي يُظهره ضوء الله هنا؟'",
-    "prayer": "يسوع، أنت الضوء الذي يُرشدنا. اساعدني على اتباعك حتى لو لم أفهم. أعلِّمَني كيف أرى صِحَّتك في الآخرين، واجعلني أمشي معك في الضوء."
+    "whatHappened": "يقول يسوع لعُمَّاله إنه سَيَغْلِبُهُم، وَسَيَحْتَجُّون لِيَعْرِفُوهُ، فَيَمُوتُونَ فِي خَطَأِهِمْ لِلْمَعْرَضِ عَلَى أَنَّهُمْ لَا يُؤْمِنُونَ بِهِ. وَيَهُودِيُّونَ يَسْأَلُونَ: لَمَ يَحْتَاجُ يَسْعَدُ لِيَتَوَجَّهَ إِلَى مَكَانِهِ؟ يُعَلِّمُ يَسْعَدُ أَنَّهُ مِنَ الْعُلُوِّ لَا مِنَ الدُّنْيَا، وَلَيْسَ لِيَجْمَعَهُمْ عَلَى أَنْ يُؤْمِنُوا بِهِ لِيَحْيَوُوا مِنَ الْخَطَأِ.",
+    "jesusTeaches": "يُعَلِّمُ يَسْعَدُ أَنَّهُ لَا يَنْتَقِدُ مِنَ الدُّنْيَا، بَلْ يَأْتِي مِنْ مَكَانٍ أَعْلَى. وَيَحْذَرُ أَنَّ الَّذِينَ لَا يُؤْمِنُونَ بِهِ يَمُوتُونَ فِي خَطَأِهِمْ لِأَنَّهُمْ يَحْتَاجُونَ لِلْدُّنْيَا فِي طَرِيقِ التَّفْكِيرِ.",
+    "liveToday": "إِذَا اِسْتَعْمَلْتَ فِي الْحَيَاةِ الْمَرْحَلَةِ، سَأَلْكَ: أَنْ أَعْرِفُ يَسْعَدَ أَكْثَرَ مِنْ أَفْكَارِي؟ حاول أَنْ تَشَرِّكَ سَمْعَهُمْ بِالْحَيَاةِ الْمُنْتَظَرَةِ لِمَنْ يَعْرِفُونَ.",
+    "prayer": "يَسْعَدُ، أَنْتَ النُّورُ الَّذِي يَفْرَغُ عَلَى الدُّنْيَا. اِحْفَظْ لَنَا أَنْ نَرَى صِحَّتَكَ بِالْعَيْنِ، وَنَعْرِفُكَ وَنَعْرِفُ أَنَّنَا نَعْرِفُكَ لِيَعْرِفَنَا. آمِينَ."
   }
 }
