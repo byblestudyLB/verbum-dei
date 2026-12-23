@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-23",
-  "gospelReference": "يو 8 / 21 - 24",
+  "date": "2026-12-24",
+  "gospelReference": "يو 8 / 25 - 30",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-22T23:42:09.819Z",
+  "generatedAt": "2026-12-23T23:43:47.562Z",
   "english": {
-    "whatHappened": "Jesus says he is going away, and that his listeners will look for him but remain in their sins. They misunderstand where he is going and wonder about his words. Jesus explains that he comes from above and does not belong to this world; he warns them that they must believe in him.",
-    "jesusTeaches": "Jesus reveals that his origin and mission are from God, beyond the limits of this world. He calls people to believe in him, because refusing him leaves them in their sins.",
-    "liveToday": "When Jesus’ words are difficult to understand, pause and ask for light rather than judging too quickly. Examine your choices honestly and seek to trust him and turn away from sin.",
-    "prayer": "Jesus, you come from the Father and speak the truth. Open our hearts to understand your words, believe in you, and turn away from sin. Amen."
+    "whatHappened": "People asked Jesus, 'Who are you?' He replied that he was saying what he had always been saying, and he had much to say about them. He said that the one who sent him is true, and what he heard from that person he speaks to the world. They didn’t understand that he was talking about God the Father. Then Jesus explained that when people lift up the Son of Man (himself), they will know he is the one. He also said he does not act on his own but as his Father taught him, and the Father is with him.",
+    "jesusTeaches": "Jesus shows that he is the one sent by God, and he speaks what God has given him. He does not act alone but follows God’s will. When people recognize him as the Son of Man, they will know he is the true one.",
+    "liveToday": "When you feel confused about who you are or what you should do, ask God for guidance. Try to follow what you know is right, even when it’s hard.",
+    "prayer": "Jesus, you are the one sent by God. Help me to know you better and to follow your will, just as you did. Amen."
   },
   "arabic": {
-    "whatHappened": "يقول يسوع إنه ذاهب، وإن الذين يسمعونه سيبحثون عنه لكنهم سيبقون في خطاياهم. يسيء بعضهم فهم كلامه ويتساءلون إلى أين سيذهب. يوضح يسوع أنه آتٍ من عند الله، وأنه ليس من هذا العالم، ويدعوهم إلى الإيمان به.",
-    "jesusTeaches": "يكشف يسوع أن مصدره ورسالته من عند الله، وأنه لا يخضع لمقاييس هذا العالم. ويدعو الناس إلى الإيمان به، لأن رفضه يُبقي الإنسان في خطيئته.",
-    "liveToday": "عندما يصعب علينا فهم كلام يسوع، نتوقف ونطلب منه أن ينيرنا بدل أن نحكم بسرعة. نراجع اختياراتنا بصدق، ونثق به، ونسعى إلى الابتعاد عن الخطيئة.",
-    "prayer": "يا يسوع، يا الآتي من عند الآب والمتكلّم بالحق، افتح قلوبنا لنفهم كلامك ونؤمن بك ونبتعد عن الخطيئة. آمين."
+    "whatHappened": "الناس سألوا يسوع: 'من أنت؟' فقال: 'أنا أقول ما أقوله دائمًا، وأدّي كثيرًا عنهم. أقول أن الذي أرسلني صادق، وأنا أقول ما سمعته منه إلى العالم. لم يفهموا أنّه يتحدث عن الله الآب. ثمّ قال يسوع: عندما يرفع الناس الابن الإنسان (ذاتي)، سَيَعْرِفُونَ أنّي أنا الابن الحقيقي. وأنا لا أعملُ بذاتي، بل أعملُ كما تعلّمَني الآب، وآبُّكَ معّي.'",
+    "jesusTeaches": "يسوع يُظهر أنّه الابن الذي أرسله الله، ويُقول ما أعطاه الله. لا يعملُ بذاتِه، بل يلتزم بوعود الله. عندما يعترف الناس بِه كـالابن الإنسان، سَيَعْرِفُونَ أنّه الابن الحقيقي.",
+    "liveToday": "إذا شعرتَ بِالضَّيّة في هويتك أو في ما يجب أن تفعله، اطلب من الله الإرشاد. حاول أن تلتزم بما تعرف أنه صحيح، حتى لو كان صعبًا.",
+    "prayer": "يسوع، أنت الابن الذي أرسله الله. اساعدني على أن أعرفك جيدًا واتباع وعدي، كما فعلتَ. آمين."
   }
 }
