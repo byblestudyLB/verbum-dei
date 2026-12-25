@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-25",
-  "gospelReference": "لو 2 / 1 - 20",
+  "date": "2026-12-26",
+  "gospelReference": "لو 1 / 46 - 55",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-25T04:13:45.819Z",
+  "generatedAt": "2026-12-25T22:10:26.539Z",
   "english": {
-    "whatHappened": "A decree from Caesar Augustus required everyone to register for enrollment. Joseph and Mary traveled to Bethlehem to register, but there was no room in the inn, so they stayed in a feeding trough. Shepherds in the field heard an angel announce the birth of Jesus, and they went to see the baby.",
-    "jesusTeaches": "Jesus was born to bring peace and hope to all people. His birth shows that God’s love reaches everyone, especially those who are poor or without a home.",
-    "liveToday": "Share kindness with someone who is struggling. Offer a warm place or help when you see people in need.",
-    "prayer": "Lord, thank you for the gift of peace you bring to all people. Help us to see your love in the smallest moments and share it with others."
+    "whatHappened": "Mary says that her soul magnifies the Lord and her spirit rejoices in God her Savior because he has looked at her humble state. She explains that from now on, all generations will call her blessed because the mighty has done great things for her. She mentions God’s mercy that lasts forever for those who fear him, how he has scattered the proud, put down princes, exalted the lowly, filled the hungry, and sent the rich away empty. She also says God has helped Israel, remembering his mercy for Abraham and his descendants forever.",
+    "jesusTeaches": "Jesus teaches through Mary’s words that God’s mercy and power are shown in humble actions. He blesses the humble, the hungry, and the lowly while scattering the proud and the rich. God’s mercy is for those who trust in him and lasts through generations.",
+    "liveToday": "Today, you can try to see God’s mercy in small acts of kindness for someone who is humble or hungry. You can also reflect on how God’s mercy has helped you and others in your life.",
+    "prayer": "Dear God, help me see your mercy in the humble and hungry around me. May I be a blessing to others as you have blessed me. Amen."
   },
   "arabic": {
-    "whatHappened": "أصدرت إمبراطور أورغوس قرارًا يطلب من الجميع التسجيل. سافر يوسف وماري إلى بيت لحم للتسجيل، لكن لم يكن هناك مكان في المَزْدَرَة، فاستخدموا مَرْجَةَ الحَيَّة. وسمع شباب في الحقل نجوم يُعلِّقون وفَرَّغوا لرؤية الطفل.",
-    "jesusTeaches": "وُلد يسوع ليرجع السلام وال надَى لجميع الناس. وُلدُه يُظهر أن حب الله يُصلِّي لجميع الناس، خاصةً من يعانون من فقر أو لا يملكون منزلاً.",
-    "liveToday": "شارك في صداق مع من يعانون من صعوبة. اقدم مكان دافئ أو مساعدة عندما ترى الناس في حاجة.",
-    "prayer": "اللهم شكرًا لك على هدية السلام الذي تُعْطِي لجميع الناس. اجعلنا نرى حبك في اللحظات الصغيرة ونشاركه مع الآخرين."
+    "whatHappened": "مريم تقول: نفسي تُعَظِّمُ الربَّ وَروحي تَرْحَمُ في رَبِّي المُحَبِّي، لِأَنَّهُ رَأَى حَدِيثَيَّةِي. وَمِنْذَذَاتِي، سَيُحَبُّ كُلُّ جَيْشٍ لِي، لِأَنَّ الْمَجْدَ عَلَى مَجْدِي. وَيُذَكِّرُ الْعَطْفُ الْمُتَّقِي لِلَّهِ، وَأَنَّهُ أَطْلَقَ الْمُتَفَرِّجَينَ، وَأَرْفَقَ الْأَمْرَاءَ، وَأَعْلَى الْفَقِيرَ، وَأَعْطَى الْجَائِعَ، وَأَعْطَى الْمَلُوكَ فَرْغًا. وَيُذَكِّرُ الْلَّهُ بِمَسَاءِلَتِهِ لِإِسْرَائِيلَ، وَيُذَكِّرُ بِعَطْفِهِ لِعَبْرَةِ أَبِي وَأَنْسَابِهِ لِأَبْدَاعِهِ.",
+    "jesusTeaches": "يُعَلِّمُ يَسُوُّسُ أنَّ رَحْمَةَ الْلَّهِ وَقُوَّتَهُ تُعْرَضُ فِي أَعْمَالِ الْحَدِيثِ. يُعَلِّمُ الْمُتَّقِينَ، الْجَائِعِينَ، وَالْفَقِيرِينَ، وَيُعَلِّمُ أَنَّ الْمُتَفَرِّجَينَ وَالْمَلُوكَ يُنْقَلُونَ. رَحْمَةُ الْلَّهِ لِمَنْ يُعَلِّمُهُ، وَتَمَدُّ لِلْأَعْوَامِ.",
+    "liveToday": "أَحْدَثُ لِلْلَّهِ رَحْمَةٌ فِي أَعْمَالِ خَيْرٍ لِمَنْ يَعْرِفُهُ. وَأَحْدَثُ لِلْلَّهِ رَحْمَةٌ فِي أَعْمَالِكَ لِمَنْ يَعْرِفُهُ.",
+    "prayer": "رَبَّنَا، اِعْلَمْ لِي رَحْمَتَكَ فِي الْمُتَّقِينَ وَالْجَائِعِينَ. اِعْلَمْ لِي أَنْ أَكُونَ بَرَكَةً لِلْأَحْدَادِ كَمَا بَرَكْتَ لِي. آمِينَ."
   }
 }
