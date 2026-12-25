@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-24",
-  "gospelReference": "يو 8 / 25 - 30",
+  "date": "2026-12-25",
+  "gospelReference": "لو 2 / 1 - 20",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-23T23:43:47.562Z",
+  "generatedAt": "2026-12-25T04:13:45.819Z",
   "english": {
-    "whatHappened": "People asked Jesus, 'Who are you?' He replied that he was saying what he had always been saying, and he had much to say about them. He said that the one who sent him is true, and what he heard from that person he speaks to the world. They didn’t understand that he was talking about God the Father. Then Jesus explained that when people lift up the Son of Man (himself), they will know he is the one. He also said he does not act on his own but as his Father taught him, and the Father is with him.",
-    "jesusTeaches": "Jesus shows that he is the one sent by God, and he speaks what God has given him. He does not act alone but follows God’s will. When people recognize him as the Son of Man, they will know he is the true one.",
-    "liveToday": "When you feel confused about who you are or what you should do, ask God for guidance. Try to follow what you know is right, even when it’s hard.",
-    "prayer": "Jesus, you are the one sent by God. Help me to know you better and to follow your will, just as you did. Amen."
+    "whatHappened": "A decree from Caesar Augustus required everyone to register for enrollment. Joseph and Mary traveled to Bethlehem to register, but there was no room in the inn, so they stayed in a feeding trough. Shepherds in the field heard an angel announce the birth of Jesus, and they went to see the baby.",
+    "jesusTeaches": "Jesus was born to bring peace and hope to all people. His birth shows that God’s love reaches everyone, especially those who are poor or without a home.",
+    "liveToday": "Share kindness with someone who is struggling. Offer a warm place or help when you see people in need.",
+    "prayer": "Lord, thank you for the gift of peace you bring to all people. Help us to see your love in the smallest moments and share it with others."
   },
   "arabic": {
-    "whatHappened": "الناس سألوا يسوع: 'من أنت؟' فقال: 'أنا أقول ما أقوله دائمًا، وأدّي كثيرًا عنهم. أقول أن الذي أرسلني صادق، وأنا أقول ما سمعته منه إلى العالم. لم يفهموا أنّه يتحدث عن الله الآب. ثمّ قال يسوع: عندما يرفع الناس الابن الإنسان (ذاتي)، سَيَعْرِفُونَ أنّي أنا الابن الحقيقي. وأنا لا أعملُ بذاتي، بل أعملُ كما تعلّمَني الآب، وآبُّكَ معّي.'",
-    "jesusTeaches": "يسوع يُظهر أنّه الابن الذي أرسله الله، ويُقول ما أعطاه الله. لا يعملُ بذاتِه، بل يلتزم بوعود الله. عندما يعترف الناس بِه كـالابن الإنسان، سَيَعْرِفُونَ أنّه الابن الحقيقي.",
-    "liveToday": "إذا شعرتَ بِالضَّيّة في هويتك أو في ما يجب أن تفعله، اطلب من الله الإرشاد. حاول أن تلتزم بما تعرف أنه صحيح، حتى لو كان صعبًا.",
-    "prayer": "يسوع، أنت الابن الذي أرسله الله. اساعدني على أن أعرفك جيدًا واتباع وعدي، كما فعلتَ. آمين."
+    "whatHappened": "أصدرت إمبراطور أورغوس قرارًا يطلب من الجميع التسجيل. سافر يوسف وماري إلى بيت لحم للتسجيل، لكن لم يكن هناك مكان في المَزْدَرَة، فاستخدموا مَرْجَةَ الحَيَّة. وسمع شباب في الحقل نجوم يُعلِّقون وفَرَّغوا لرؤية الطفل.",
+    "jesusTeaches": "وُلد يسوع ليرجع السلام وال надَى لجميع الناس. وُلدُه يُظهر أن حب الله يُصلِّي لجميع الناس، خاصةً من يعانون من فقر أو لا يملكون منزلاً.",
+    "liveToday": "شارك في صداق مع من يعانون من صعوبة. اقدم مكان دافئ أو مساعدة عندما ترى الناس في حاجة.",
+    "prayer": "اللهم شكرًا لك على هدية السلام الذي تُعْطِي لجميع الناس. اجعلنا نرى حبك في اللحظات الصغيرة ونشاركه مع الآخرين."
   }
 }
