@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-28",
-  "gospelReference": "متَّى 2 / 1 - 12",
+  "date": "2026-12-29",
+  "gospelReference": "متَّى 2 / 13 - 18",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-28T07:27:02.164Z",
+  "generatedAt": "2026-12-28T23:25:54.324Z",
   "english": {
-    "whatHappened": "When Jesus was born in Bethlehem, wise men from the east traveled to Jerusalem to find him. They saw a star in the east and believed it was a sign of the King of the Jews. King Herod became worried and asked religious leaders where the Messiah would be born. They told him Bethlehem, as the Bible said. Herod secretly asked the wise men when the star appeared and sent them to Bethlehem to find the child. The star led them to Jesus, and they worshiped him while offering gifts of gold, frankincense, and myrrh. Then, warned in a dream not to return to Herod, they left by a different route.",
-    "jesusTeaches": "Jesus shows that God’s plan for the world is revealed through signs and guidance. The wise men, though not Jewish, followed God’s signs to find him. This teaches that people from all backgrounds can seek God with faith and humility.",
-    "liveToday": "Today, you can look for signs of God’s presence in your life, like kindness or hope. You can also share gifts of love and generosity with others, just as the wise men gave Jesus gifts.",
-    "prayer": "Lord, help us see the signs of your love in the world. Guide us to find you in the small things and share gifts of kindness with others. Amen."
+    "whatHappened": "After the wise men left, an angel appeared to Joseph in a dream. The angel told him to take the child Jesus and his mother and flee to Egypt immediately. They went there by night and stayed until Herod died, so that the prophecy about Jesus being called from Egypt would come true. When Herod saw the wise men were mocking him, he got very angry and ordered the killing of all young boys in Bethlehem and nearby areas under two years old, as he thought Jesus was there.",
+    "jesusTeaches": "Jesus shows that God protects his children from danger through unexpected help. Even when people try to harm them, God’s plan works out to save them. The wise men’s guidance helped Joseph escape, but Herod’s actions were a warning about how people who are angry can cause harm.",
+    "liveToday": "When you feel unsafe, trust God’s guidance to find safety. If someone is angry and might hurt others, gently talk to them to help them see the bigger picture.",
+    "prayer": "Lord, help us see your protection in small moments. When we feel lost, guide us to find safe places. Keep us safe from harm and help us understand how to love others even when we are scared."
   },
   "arabic": {
-    "whatHappened": "عندما ولد يسوع في بيت لحم، سافر أشخاص ذكيون من الشرق إلى يرُوسَلَم لعثور عليه. رأوا نجمة في الشرق واعتقدوا أنها علامة على ملك اليهود. أصبح هرودي قلقًا وطلب من الأكاديمين أين سيُولَد المسيح. أخبروه بيت لحم، كما قال الكتاب. ثم سأل هرودي سرًا من الأشخاص ذكيين وعندما رأوا النجمة، أرسلواهم إلى بيت لحم لعثور على الطفل. أشارت النجمة إلى يسوع، وعبَّدُوه وقدموا هدايا من ذهب وعطر ونَجَم. ثم، بعد أن أُذِّنَ لهم في حلم لعدم العودة إلى هرودي، هم رجعوا بمسار آخر.",
-    "jesusTeaches": "يسوع يُظهر أن خطة الله للعالم تُعلَّم عبر علامات وارشاد. الأشخاص ذكيون، رغم أنهم لَم يَكُنوا يهوداً، اتبعوا علامات الله لعثور عليه. هذا يُعلِّم أن الأشخاص من جميع الخلفيات يمكنهم البحث عن الله بالثقة والانسجام.",
-    "liveToday": "اليوم، يمكنك البحث عن علامات حضور الله في حياتك، مثل اللطف أو الأمل. يمكنك أيضًا مشاركة هدايا حب و Generosity مع الآخرين، كما قدم الأشخاص ذكيون هدايا ليسوع.",
-    "prayer": "اللهم، اجعلنا نرى علامات حبك في العالم. ارشدنا لعثور علىك في الأشياء الصغيرة وشاركنا هدايا اللطف مع الآخرين. آمين."
+    "whatHappened": "بعد أن غادرت الأعْلَى، ظهر روح مُعَلَّقٌ ليوسف في حلم. قال له: اذهب فورًا مع الطفل يسوع ووالدته إلى مصر. ذهبوا ليلاً واقتدموا حتى مات هرودي، لكي يتحقق الوعيد الذي قال عنه يسوع أن يُعْرَض من مصر. وعندما رأى هرودي أن الأعْلَى يُضِلُّه، اضطرب وطلب قتل جميع الأطفال الصغار في بيت لحم وحوله الذين يقلون عن عامين، لأنهم يعتقدون أن يسوع هناك.",
+    "jesusTeaches": "يسوع يُظهر أن الله يحمي أبنائه من الخطر عبر مساعدة غير متوقعة. حتى عندما يحاول الناس إصابةهم، يُنَجِّي الله خطةً تُحَفَّزهم. ورشاد الأعْلَى ساعد يوسيف على الهروب، لكن تصرف هرودي كان تحذيرًا عن كيف يُسبب الناس الضرر عندما يُضِلُّون.",
+    "liveToday": "عندما تشعر بالخطر، اعتمد على إرشاد الله لعثور على الأمان. إذا كان شخصٌ يُضِلُّ ويُمكنه إصابة الآخرين، اتحدث معه بلطف لمساعدته على رؤية الصورة الكبيرة.",
+    "prayer": "اللَّهُ، اجعلنا نرى حمايتك في اللحظات الصغيرة. عندما نشعر بالضياع، ارشدنا إلى أماكن آمنة. احفظنا من الضرر وساعدنا على فهم كيف نُحب الآخرين حتى عندما نشعر بالخوف."
   }
 }
