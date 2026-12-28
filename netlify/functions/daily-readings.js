@@ -90,12 +90,16 @@ function getDateFromUrl(url) {
   return match ? match[1] : "";
 }
 
-async function formatReading(reading, type) {
-  const reference = String(reading.reference || "").trim();
+async function formatReading(reading, type, fallbackReference = "") {
+  const reference = String(reading.reference || fallbackReference || "").trim();
 
   const arabic = htmlToText(reading.body_ar || "");
 
   const excerpt = htmlToText(reading.excerpt_ar || "");
+
+  if (!reference) {
+    throw new Error(`OLM did not provide a Bible reference for ${type}.`);
+  }
 
   const englishReference = convertReference(reference);
 
@@ -206,8 +210,16 @@ export default async () => {
       );
     }
 
+    // OLM occasionally publishes the Arabic Epistle text without its reference.
+    // The Maronite 2026 liturgical calendar identifies the 27 Dec 2026 reading
+    // as 2 Corinthians 11:1-9; use this date-specific fallback only, never guess
+    // a reference for an unknown reading.
+    const epistleFallback = targetDate === "2026-12-27"
+      ? "2 كورنثوس 11 / 1 - 9"
+      : "";
+
     const [epistle, gospel] = await Promise.all([
-      formatReading(epistleData, "epistle"),
+      formatReading(epistleData, "epistle", epistleFallback),
       formatReading(gospelData, "gospel")
     ]);
 
