@@ -7,6 +7,7 @@ export function convertReference(reference) {
     .replace(/^\s*1\s*صموئيل\s*/g, "1 Samuel ")
     .replace(/تك\s*/g, "Genesis ")
     .replace(/عب\s*/g, "Hebrews ")
+    .replace(/^\s*2\s*كور(?:نثوس)?\s*/g, "2 Corinthians ")
     .replace(/يو\s*/g, "John ")
     .replace(/^متى?\s*/g, "Matthew ")
     .replace(/مر\s*/g, "Mark ")
