@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-26",
-  "gospelReference": "لو 1 / 46 - 55",
+  "date": "2026-12-28",
+  "gospelReference": "متَّى 2 / 1 - 12",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-25T22:10:26.539Z",
+  "generatedAt": "2026-12-28T07:27:02.164Z",
   "english": {
-    "whatHappened": "Mary says that her soul magnifies the Lord and her spirit rejoices in God her Savior because he has looked at her humble state. She explains that from now on, all generations will call her blessed because the mighty has done great things for her. She mentions God’s mercy that lasts forever for those who fear him, how he has scattered the proud, put down princes, exalted the lowly, filled the hungry, and sent the rich away empty. She also says God has helped Israel, remembering his mercy for Abraham and his descendants forever.",
-    "jesusTeaches": "Jesus teaches through Mary’s words that God’s mercy and power are shown in humble actions. He blesses the humble, the hungry, and the lowly while scattering the proud and the rich. God’s mercy is for those who trust in him and lasts through generations.",
-    "liveToday": "Today, you can try to see God’s mercy in small acts of kindness for someone who is humble or hungry. You can also reflect on how God’s mercy has helped you and others in your life.",
-    "prayer": "Dear God, help me see your mercy in the humble and hungry around me. May I be a blessing to others as you have blessed me. Amen."
+    "whatHappened": "When Jesus was born in Bethlehem, wise men from the east traveled to Jerusalem to find him. They saw a star in the east and believed it was a sign of the King of the Jews. King Herod became worried and asked religious leaders where the Messiah would be born. They told him Bethlehem, as the Bible said. Herod secretly asked the wise men when the star appeared and sent them to Bethlehem to find the child. The star led them to Jesus, and they worshiped him while offering gifts of gold, frankincense, and myrrh. Then, warned in a dream not to return to Herod, they left by a different route.",
+    "jesusTeaches": "Jesus shows that God’s plan for the world is revealed through signs and guidance. The wise men, though not Jewish, followed God’s signs to find him. This teaches that people from all backgrounds can seek God with faith and humility.",
+    "liveToday": "Today, you can look for signs of God’s presence in your life, like kindness or hope. You can also share gifts of love and generosity with others, just as the wise men gave Jesus gifts.",
+    "prayer": "Lord, help us see the signs of your love in the world. Guide us to find you in the small things and share gifts of kindness with others. Amen."
   },
   "arabic": {
-    "whatHappened": "مريم تقول: نفسي تُعَظِّمُ الربَّ وَروحي تَرْحَمُ في رَبِّي المُحَبِّي، لِأَنَّهُ رَأَى حَدِيثَيَّةِي. وَمِنْذَذَاتِي، سَيُحَبُّ كُلُّ جَيْشٍ لِي، لِأَنَّ الْمَجْدَ عَلَى مَجْدِي. وَيُذَكِّرُ الْعَطْفُ الْمُتَّقِي لِلَّهِ، وَأَنَّهُ أَطْلَقَ الْمُتَفَرِّجَينَ، وَأَرْفَقَ الْأَمْرَاءَ، وَأَعْلَى الْفَقِيرَ، وَأَعْطَى الْجَائِعَ، وَأَعْطَى الْمَلُوكَ فَرْغًا. وَيُذَكِّرُ الْلَّهُ بِمَسَاءِلَتِهِ لِإِسْرَائِيلَ، وَيُذَكِّرُ بِعَطْفِهِ لِعَبْرَةِ أَبِي وَأَنْسَابِهِ لِأَبْدَاعِهِ.",
-    "jesusTeaches": "يُعَلِّمُ يَسُوُّسُ أنَّ رَحْمَةَ الْلَّهِ وَقُوَّتَهُ تُعْرَضُ فِي أَعْمَالِ الْحَدِيثِ. يُعَلِّمُ الْمُتَّقِينَ، الْجَائِعِينَ، وَالْفَقِيرِينَ، وَيُعَلِّمُ أَنَّ الْمُتَفَرِّجَينَ وَالْمَلُوكَ يُنْقَلُونَ. رَحْمَةُ الْلَّهِ لِمَنْ يُعَلِّمُهُ، وَتَمَدُّ لِلْأَعْوَامِ.",
-    "liveToday": "أَحْدَثُ لِلْلَّهِ رَحْمَةٌ فِي أَعْمَالِ خَيْرٍ لِمَنْ يَعْرِفُهُ. وَأَحْدَثُ لِلْلَّهِ رَحْمَةٌ فِي أَعْمَالِكَ لِمَنْ يَعْرِفُهُ.",
-    "prayer": "رَبَّنَا، اِعْلَمْ لِي رَحْمَتَكَ فِي الْمُتَّقِينَ وَالْجَائِعِينَ. اِعْلَمْ لِي أَنْ أَكُونَ بَرَكَةً لِلْأَحْدَادِ كَمَا بَرَكْتَ لِي. آمِينَ."
+    "whatHappened": "عندما ولد يسوع في بيت لحم، سافر أشخاص ذكيون من الشرق إلى يرُوسَلَم لعثور عليه. رأوا نجمة في الشرق واعتقدوا أنها علامة على ملك اليهود. أصبح هرودي قلقًا وطلب من الأكاديمين أين سيُولَد المسيح. أخبروه بيت لحم، كما قال الكتاب. ثم سأل هرودي سرًا من الأشخاص ذكيين وعندما رأوا النجمة، أرسلواهم إلى بيت لحم لعثور على الطفل. أشارت النجمة إلى يسوع، وعبَّدُوه وقدموا هدايا من ذهب وعطر ونَجَم. ثم، بعد أن أُذِّنَ لهم في حلم لعدم العودة إلى هرودي، هم رجعوا بمسار آخر.",
+    "jesusTeaches": "يسوع يُظهر أن خطة الله للعالم تُعلَّم عبر علامات وارشاد. الأشخاص ذكيون، رغم أنهم لَم يَكُنوا يهوداً، اتبعوا علامات الله لعثور عليه. هذا يُعلِّم أن الأشخاص من جميع الخلفيات يمكنهم البحث عن الله بالثقة والانسجام.",
+    "liveToday": "اليوم، يمكنك البحث عن علامات حضور الله في حياتك، مثل اللطف أو الأمل. يمكنك أيضًا مشاركة هدايا حب و Generosity مع الآخرين، كما قدم الأشخاص ذكيون هدايا ليسوع.",
+    "prayer": "اللهم، اجعلنا نرى علامات حبك في العالم. ارشدنا لعثور علىك في الأشياء الصغيرة وشاركنا هدايا اللطف مع الآخرين. آمين."
   }
 }
