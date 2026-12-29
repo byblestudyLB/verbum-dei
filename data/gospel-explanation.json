@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
-  "gospelReference": "متَّى 2 / 13 - 18",
+  "date": "2026-12-30",
+  "gospelReference": "متَّى 2 / 19 - 23",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-28T23:25:54.324Z",
+  "generatedAt": "2026-12-29T23:54:17.371Z",
   "english": {
-    "whatHappened": "After the wise men left, an angel appeared to Joseph in a dream. The angel told him to take the child Jesus and his mother and flee to Egypt immediately. They went there by night and stayed until Herod died, so that the prophecy about Jesus being called from Egypt would come true. When Herod saw the wise men were mocking him, he got very angry and ordered the killing of all young boys in Bethlehem and nearby areas under two years old, as he thought Jesus was there.",
-    "jesusTeaches": "Jesus shows that God protects his children from danger through unexpected help. Even when people try to harm them, God’s plan works out to save them. The wise men’s guidance helped Joseph escape, but Herod’s actions were a warning about how people who are angry can cause harm.",
-    "liveToday": "When you feel unsafe, trust God’s guidance to find safety. If someone is angry and might hurt others, gently talk to them to help them see the bigger picture.",
-    "prayer": "Lord, help us see your protection in small moments. When we feel lost, guide us to find safe places. Keep us safe from harm and help us understand how to love others even when we are scared."
+    "whatHappened": "After Herod died, an angel appeared to Joseph in a dream in Egypt. The angel told him to take Jesus and his mother and go to Israel because those who wanted to kill Jesus were dead. But when Joseph heard Archelaus was ruling Judea instead of Herod, he was afraid to go there. So he went into Galilee and lived in Nazareth, as the prophets had said.",
+    "jesusTeaches": "Jesus’ family was safe because God protected them through a dream warning. Joseph trusted God’s guidance even when he had to leave Egypt. God’s plan for Jesus to be called 'the Nazarene' was already written in the Bible.",
+    "liveToday": "When you feel unsafe, trust God’s guidance through prayer or dreams. Be open to moving where God wants you to go, even if it seems risky.",
+    "prayer": "Lord, thank you for protecting us when we are in danger. Help us follow your guidance, even when it’s hard. May we trust you in every step of life."
   },
   "arabic": {
-    "whatHappened": "بعد أن غادرت الأعْلَى، ظهر روح مُعَلَّقٌ ليوسف في حلم. قال له: اذهب فورًا مع الطفل يسوع ووالدته إلى مصر. ذهبوا ليلاً واقتدموا حتى مات هرودي، لكي يتحقق الوعيد الذي قال عنه يسوع أن يُعْرَض من مصر. وعندما رأى هرودي أن الأعْلَى يُضِلُّه، اضطرب وطلب قتل جميع الأطفال الصغار في بيت لحم وحوله الذين يقلون عن عامين، لأنهم يعتقدون أن يسوع هناك.",
-    "jesusTeaches": "يسوع يُظهر أن الله يحمي أبنائه من الخطر عبر مساعدة غير متوقعة. حتى عندما يحاول الناس إصابةهم، يُنَجِّي الله خطةً تُحَفَّزهم. ورشاد الأعْلَى ساعد يوسيف على الهروب، لكن تصرف هرودي كان تحذيرًا عن كيف يُسبب الناس الضرر عندما يُضِلُّون.",
-    "liveToday": "عندما تشعر بالخطر، اعتمد على إرشاد الله لعثور على الأمان. إذا كان شخصٌ يُضِلُّ ويُمكنه إصابة الآخرين، اتحدث معه بلطف لمساعدته على رؤية الصورة الكبيرة.",
-    "prayer": "اللَّهُ، اجعلنا نرى حمايتك في اللحظات الصغيرة. عندما نشعر بالضياع، ارشدنا إلى أماكن آمنة. احفظنا من الضرر وساعدنا على فهم كيف نُحب الآخرين حتى عندما نشعر بالخوف."
+    "whatHappened": "بعد موت هيرود، ظهر روح ملائكة ليوسف في حلم في مصر. قال لهم أن يأخذ يسوع ووالدته ويذهب إلى إسرائيل لأن من أرادوا قتل يسوع قد ماتوا. لكن عندما سمع يوسيف أن أرخيلوس يحكم على يهودا بدل هيرود، ارتجف وذهب إلى غاليليا وسكن في نزارة كما قال الرسل.",
+    "jesusTeaches": "عُرف عائلة يسوع بسلام لأن الله حفظهم عبر حلم وحذار. يوسيف اعتمدت على إرشاد الله حتى لو كان يضطر لترك مصر. وتم تأكيد أن يسوع سيُسمى 'النزراني' كما ورد في الكتب المقدسة.",
+    "liveToday": "عندما تشعر بالخطر، اعتمد على إرشاد الله عبر الصلاة أو الحلم. افتح للاستقبال في موضع يريده الله، حتى لو كان يبدئ مخاطر.",
+    "prayer": "اللهم شكرنا على حفظنا عندما نكون في خطر. اجعلنا نتبع إرشادك حتى لو كان صعبًا. اجعلنا نثق بك في كل خطوة من الحياة."
   }
 }
