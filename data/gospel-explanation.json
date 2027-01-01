@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-30",
-  "gospelReference": "متَّى 2 / 19 - 23",
+  "date": "2027-01-02",
+  "gospelReference": "لو2 / 22 - 24",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2026-12-29T23:54:17.371Z",
+  "generatedAt": "2027-01-01T23:25:31.878Z",
   "english": {
-    "whatHappened": "After Herod died, an angel told Joseph in a dream to return to Israel with Jesus and his mother, because those who sought the child’s life had died. Joseph returned, but he was afraid when he learned that Archelaus ruled Judea. After another warning in a dream, he went to Galilee and settled in Nazareth.",
-    "jesusTeaches": "God cared for Jesus’ family and guided Joseph through a difficult time. Joseph responded thoughtfully to the warnings and chose a safer place to live. Matthew connects Jesus’ life in Nazareth with words spoken by the prophets.",
-    "liveToday": "When facing uncertainty, pray for wisdom, seek advice from someone trustworthy, and take safe, responsible steps. Faith does not mean ignoring danger or treating every dream as a message from God.",
-    "prayer": "Lord, guide us through uncertain times. Give us wisdom and courage to choose what is good and safe. Stay close to everyone who feels afraid or unprotected. Amen."
+    "whatHappened": "After their purification period according to Jewish law, Mary and Joseph took Jesus to Jerusalem to present him to God as required by the law. They brought a pair of turtledoves or two young pigeons as a sacrifice, as the law said.",
+    "jesusTeaches": "Jesus shows that he was always part of God’s plan from the beginning. Even when he was a baby, he was set apart for a special purpose by God’s law.",
+    "liveToday": "Today, we can remember that God has a special plan for each of us. We can try to be open to God’s will in small ways, like listening to what he might be saying through our daily choices.",
+    "prayer": "Lord, thank you for the way you have always been with me. Help me to see your plan in my life and to trust you with my choices today."
   },
   "arabic": {
-    "whatHappened": "بعد موت هيرودس، ظهر ملاك الرب ليوسف في حلم وهو في مصر، وقال له أن يعود إلى أرض إسرائيل مع الطفل وأمه، لأن الذين كانوا يطلبون حياة الطفل ماتوا. لكن يوسف خاف عندما علم أن أرخيلاوس يحكم اليهودية خلفًا لأبيه. وبعد تحذير آخر في حلم، ذهب إلى الجليل وأقام في مدينة الناصرة.",
-    "jesusTeaches": "اعتنى الله بعائلة يسوع وأرشد يوسف في وقت صعب. استجاب يوسف للتحذيرات بحكمة، واختار مكانًا أكثر أمانًا للعيش. ويربط متى إقامة يسوع في الناصرة بما ورد على لسان الأنبياء.",
-    "liveToday": "عندما نواجه أمرًا غير واضح، نصلي طالبين الحكمة، ونستشير شخصًا موثوقًا، ونتخذ خطوات مسؤولة تحافظ على سلامتنا. الإيمان لا يعني تجاهل الخطر أو اعتبار كل حلم رسالة من الله.",
-    "prayer": "يا رب، أرشدنا في الأوقات الصعبة. امنحنا الحكمة والشجاعة لنختار ما هو صالح وآمن. وكن قريبًا من كل من يشعر بالخوف أو بأنه غير محمي. آمين."
+    "whatHappened": "بعد انتهاء فترة التصفيات التي يُطلبها القانون اليهودي، أخذ مريم ويوسف يسوع إلى يَرُوسَلَم لتقديمه إلى الله وفقًا للقانون. وآتَى كَلَمَةً من دجاجة صغيرة أو جَرَّةٍ صغيرَة كذَبَاتٍ وفقًا للقانون.",
+    "jesusTeaches": "يسوع يُظهر أنَّه كان جزءًا من خطة الله منذ البداية. حتى عندما كان طفلًا، كان مُعَيَّنًا لغرض خاص من قبل قانون الله.",
+    "liveToday": "اليوم، نستطيع أن نتذكر أن الله يُعَيِّن خطة خاصة لكلّنا. نستطيع أن نحاول أن نكون مفتوحين لخطة الله في أشياء صغيرة، مثل الاستماع إلى ما يُريد الله من خلال خياراتنا اليومية.",
+    "prayer": "اللهم شكرًا لطريقة تَحَمَّلَكَ دائمًا. اجعلني أرى خطة الله في حياتي وآمن بخياري اليوم."
   }
 }
