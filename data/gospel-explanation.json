@@ -2,17 +2,17 @@
   "date": "2027-01-02",
   "gospelReference": "لو2 / 22 - 24",
   "model": "Qwen3 4B · locally run",
-  "generatedAt": "2027-01-01T23:25:31.878Z",
+  "generatedAt": "2027-01-02T04:05:00.000Z",
   "english": {
-    "whatHappened": "After their purification period according to Jewish law, Mary and Joseph took Jesus to Jerusalem to present him to God as required by the law. They brought a pair of turtledoves or two young pigeons as a sacrifice, as the law said.",
-    "jesusTeaches": "Jesus shows that he was always part of God’s plan from the beginning. Even when he was a baby, he was set apart for a special purpose by God’s law.",
-    "liveToday": "Today, we can remember that God has a special plan for each of us. We can try to be open to God’s will in small ways, like listening to what he might be saying through our daily choices.",
-    "prayer": "Lord, thank you for the way you have always been with me. Help me to see your plan in my life and to trust you with my choices today."
+    "whatHappened": "After the days of Mary's purification prescribed by the Law of Moses, Mary and Joseph brought the child Jesus to Jerusalem to present him to the Lord. They offered the sacrifice of a pair of turtledoves or two young pigeons, as the Law provided.",
+    "jesusTeaches": "This scene shows Jesus entering the life and worship of his people. Mary and Joseph faithfully observe the Law, and the child is presented to the Lord.",
+    "liveToday": "We can bring our ordinary family life and responsibilities before God. Like Mary and Joseph, we can seek to act faithfully, with humility and trust.",
+    "prayer": "Lord, help us to offer our lives to you with faithful and humble hearts. Guide our families and teach us to trust in your care. Amen."
   },
   "arabic": {
-    "whatHappened": "بعد انتهاء فترة التصفيات التي يُطلبها القانون اليهودي، أخذ مريم ويوسف يسوع إلى يَرُوسَلَم لتقديمه إلى الله وفقًا للقانون. وآتَى كَلَمَةً من دجاجة صغيرة أو جَرَّةٍ صغيرَة كذَبَاتٍ وفقًا للقانون.",
-    "jesusTeaches": "يسوع يُظهر أنَّه كان جزءًا من خطة الله منذ البداية. حتى عندما كان طفلًا، كان مُعَيَّنًا لغرض خاص من قبل قانون الله.",
-    "liveToday": "اليوم، نستطيع أن نتذكر أن الله يُعَيِّن خطة خاصة لكلّنا. نستطيع أن نحاول أن نكون مفتوحين لخطة الله في أشياء صغيرة، مثل الاستماع إلى ما يُريد الله من خلال خياراتنا اليومية.",
-    "prayer": "اللهم شكرًا لطريقة تَحَمَّلَكَ دائمًا. اجعلني أرى خطة الله في حياتي وآمن بخياري اليوم."
+    "whatHappened": "بعد انقضاء أيّام تطهير مريم بحسب شريعة موسى، أخذت مريم ويوسف الطفل يسوع إلى أورشليم ليقدّماه للرب. وقدّما ذبيحة زوج من اليمام أو فرخين من الحمام، كما تنصّ الشريعة.",
+    "jesusTeaches": "يُظهر هذا المشهد أنّ يسوع دخل في حياة شعبه وعبادته. وقد التزمت مريم ويوسف بالشريعة بأمانة، وقدّما الطفل للرب.",
+    "liveToday": "يمكننا أن نضع حياتنا العائلية ومسؤوليّاتنا اليوميّة أمام الله. وعلى مثال مريم ويوسف، نسعى إلى الأمانة والتواضع والثقة بعنايته.",
+    "prayer": "يا ربّ، ساعدنا أن نقدّم لك حياتنا بقلوب أمينة ومتواضعة. بارك عائلاتنا وعلّمنا أن نثق بعنايتك. آمين."
   }
 }
